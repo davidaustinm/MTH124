@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout>
+  <title>Section 5.1 - 5.2: Power Functions, Polynomials, Infinity, Limits</title>
+<p>
+  <alert>MTH 124</alert>
+</p>
+
+<definition >
+    <title>Definition 5.1.5</title>
+    <statement>
+      <p>A function of the form <m>f(x)=x^p</m> where <m>p</m> is any real number is a <term>power function</term>.</p>
+    </statement>
+  </definition>
+
+ <p><term>Negative powers</term>
+<md>x^{-n} = \frac1{x^n}</md></p>
+
+  <activity >
+    <title>Activity 5.1.4. Power functions with negative powers</title>
+    <introduction>
+      <p>Point your browser to the Desmos worksheet at <url href="https://gvsu.edu/s/0zv">gvsu.edu/s/0zv</url>. In what follows, we explore the behavior of power functions of the form <m>y=x^n</m>
+ where <m>n\le -1</m>.</p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>Press the <q>play</q> button next to the slider labeled <q>n.</q> Watch at least two loops of the 
+        animation and then discuss the trends that you observe. 
+        Write a careful sentence each for at least two different trends.</p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>Click the icons next to each of the following 8 functions so that you can see all of <m>y=x^{-1}</m>,
+ <m>y=x^{-2}</m>,
+ <m>y=x^{-3}</m>, ...,  <m>y=x^{-8}</m>
+ graphed at once. On the interval <m>1&lt;x \lt \infty</m>,
+ how do the graphs of <m>x^a</m>
+ and <m>x^b</m>? </p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>How do your answers change on the interval <m>0&lt;x&lt;1</m>?</p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to <m>-10\le x \le 10</m>
+ and <m>-10,000 \le y \le 10,000</m>.
+ Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.</p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>Explain what happens to <m>x^{-n}=\frac1{x^n}</m> for <m>n=1,2,3,...</m> as <m>x\rightarrow \infty</m>.</p>
+      </statement>
+    </task>
+    </activity>
+
+
+     <definition workspace="0in">
+    <title>Definition 5.1.3.</title>
+    <statement>
+      <p><term>Limit Notation.</term></p>
+      <p><md>\lim_{x\rightarrow\infty} f(x) = L</md> 
+ <q>the <term>limit of <m>f</m>
+ as <m>x</m>
+ goes to infinity is <m>L</m></term>.</q></p>
+      <p>** If <m>f</m>
+ doesn’t increase without bound, doesn’t decrease without bound, and doesn’t approach a single value <m>L</m>
+ as <m>x\rightarrow\infty</m>,
+ we say that <term><m>f</m>
+ does not have a limit as <m>{x\rightarrow\infty}</m></term>.</p>
+    </statement>
+  </definition>
+
+  <p>
+    So the last problem can be written as <m>\lim\limits_{x\rightarrow\infty}\frac{1}{x^n} = 0</m>.
+  </p>
+
+
+
+  <activity workspace="1in">
+    <title>Activity 5.1.3. Power functions with positive integer powers</title>
+    <introduction>
+      <p>Point your browser to the Desmos worksheet at <url href="https://gvsu.edu/s/0zu">gvsu.edu/s/0zu</url>. In what follows, we explore the behavior of power functions of the form <m>y=x^n</m>
+ where <m>n\ge 1</m>.</p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>Press the <q>play</q> button next to the slider labeled "n." Watch at least two loops of the 
+        animation and then discuss the trends that you observe. Write a careful sentence each for at 
+        least two different trends.</p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>Click the icons next to each of the following 8 functions so that you can see all of <m>y=x</m>,
+ <m>y=x^2</m>,
+ <m>y=x^3</m>, ..., <m>y=x^8</m>
+ graphed at once. On the interval <m>{0&lt;x&lt;1}</m>,
+ how do the graphs of <m>x^a</m>
+ and <m>x^b</m>
+ compare?</p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to <m>-10\le x \le 10</m>
+ and <m>-10,000 \le y \le 10,000</m>.
+ Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.</p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>Click the icons next to each of the following 8 functions so that you can see all of <m>y=x</m>,
+ <m>y=x^2</m>,
+ <m>y=x^3</m>, ..., <m>y=x^8</m>
+ graphed at once. On the interval <m>x&gt;1</m>,
+ how do the graphs of <m>x^a</m>
+ and <m>x^b</m>
+ compare?</p>
+      </statement>
+    </task>
+    <task workspace="1cm">
+      <statement>
+        <p>
+          What is <m>\lim\limits_{x\rightarrow\infty} x^n</m> for <m>n=1, 2, 3, ...</m>?
+        </p>
+      </statement>
+    </task>
+    <task workspace="1cm">
+      <statement>
+        <p>
+          What happens to <m>\lim\limits_{x\rightarrow -\infty} x^n</m> for <m>n=1, 2, 3, ...</m>?
+        </p>
+      </statement>
+    </task>
+  </activity>
+
+
+  <definition workspace="0.15in">
+    <title>Definition 5.2.1</title>
+    <statement>
+      <p><term>Polynomial of degree 
+<m>n</m></term>
+<md>p(x)=a_n x^n+a_{n-1}x^{n-1}+ \cdots + a_2x^2+a_1x+a_0</md></p>
+      <p>
+        <ul>
+          <li><p><term>coefficients</term></p></li>
+          <li><p><term>terms</term></p></li>
+          <li><p workspace="0.8cm"><term>degree</term></p></li>
+          <li><p workspace="0.8cm"><term>zeros/roots</term></p></li>
+          <li><p workspace="2cm"><term>turning points</term></p></li>
+        </ul>
+      </p>
+    </statement>
+  </definition>
+  <example>
+    <p>
+      <m>p(x) = 5x^7 + 3x^4 - 2x^2 + 1</m>
+      <ul>
+        <li>
+          <p>
+            degree:
+          </p>
+        </li>
+        <li>
+          <p>
+            coefficient of <m>x^7</m>:
+          </p>
+        </li>
+        <li>
+          <p>
+            coefficient of <m>x^4</m>:
+          </p>
+        </li>
+        <li>
+          <p>
+            coefficient of <m>x^3</m>:
+          </p>
+        </li>
+        <li>
+          <p>
+            <m>\ds \lim\limits_{x\rightarrow \infty} p(x) = </m>
+          </p>
+        </li>
+        <li>
+          <p>
+            <m>\ds \lim\limits_{x\rightarrow -\infty} p(x) = </m>
+          </p>
+        </li>
+        <li>
+          <p>
+            zeros/roots:
+          </p>
+        </li>
+        <li>
+          <p>
+            turning points:
+          </p>
+        </li>
+      </ul>
+    </p>
+  </example>
+
+  <assemblage xml:id="assemblage-factored-poly-form">
+    <title>Factored form of polynomials</title>
+    <p workspace="1cm">
+      If we have a degree <m>n</m> polynomial with real roots/zeros <m>r_1, r_2, \ldots, r_n</m>, then for some <m>{a\ne 0}</m> we can 
+      write 
+      <md>p(x)=a(x-r_1)(x-r_2)\cdots (x-r_n)</md> since:
+    </p>
+  </assemblage>
+
+  <!--<p workspace="1in">Sign Chart Example as a Class: <m>p(x) = k(x-1)(x-2)(x-b)</m>, with <m>b&gt;2, k&lt;0</m>.</p>-->
+
+  <activity>
+    <title>Activity 5.2.2</title>
+    <introduction>
+      <p>By experimenting with coefficients in Desmos, find a formula for a polynomial function that has the stated properties, or explain why no such polynomial exists. 
+      (If you enter <md>p(x)=ax^5+bx^4+cx^3+dx^2+fx+g</md> in Desmos, you’ll 
+      get prompted to add sliders that make it easy to explore a 
+      degree <m>5</m> polynomial.)</p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>A polynomial <m>p</m>
+ of degree 5
+ with exactly 3 
+ real zeros, 4
+ turning points, and such that <m>{\lim\limits_{x\rightarrow -\infty} p(x) = +\infty}</m>
+ and <m>{\lim\limits_{x\rightarrow\infty} p(x) = -\infty}</m>.</p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>A polynomial <m>p</m>
+ of degree 4
+ with exactly 4 
+ real zeros, 3
+ turning points, and such that <m>{\lim\limits_{x\rightarrow -\infty} p(x) = +\infty}</m>
+ and <m>{\lim\limits_{x\rightarrow\infty} p(x) = -\infty}</m>.</p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>A polynomial <m>p</m>
+ of degree 6
+ with exactly 2 
+ real zeros, 3
+ turning points, and such that <m>{\lim\limits_{x\rightarrow -\infty} p(x) = -\infty}</m>
+ and <m>{\lim\limits_{x\rightarrow\infty} p(x) = -\infty}</m>.</p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>A polynomial <m>p</m>
+ of degree 5
+ with exactly 5 
+ real zeros, 3
+ turning points, and such that <m>{\lim\limits_{x\rightarrow -\infty} p(x) = +\infty}</m>
+ and <m>{\lim\limits_{x\rightarrow\infty} p(x) = -\infty}</m>.</p>
+      </statement>
+    </task>
+  </activity>
+
+  <activity workspace="1in">
+    <title>Activity 5.2.3</title>
+    <introduction>
+      <p>Consider the polynomial function given by
+<md>p(x)=4692(x+1520)(x^2+10000)(x-3471)^2(x-9738)</md></p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>What is the degree of <m>p(x)</m>?
+ How can you tell without fully expanding the factored form of the function?</p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>What is the end behavior of <m>p(x)</m>?  That is, what are 
+        <m>\lim\limits_{x\rightarrow\infty} p(x)</m> and <m>\lim\limits_{x\rightarrow -\infty} p(x)</m>?
+ How can you tell without fully expanding the factored form of the function?</p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>What can you always say about the sign of the factor <m>(x^2+10000)</m>? (Positive, negative, either, can you tell?)</p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>What are the zeros of the polynomial <m>p(x)</m>?</p>
+      </statement>
+    </task>
+    <!--<task workspace="1in">
+      <statement>
+        <p>Construct a sign chart for <m>p(x)</m> 
+ by using the zeros you identified in (c) and then analyzing the sign of each factor of <m>p(x)</m>.</p>
+      </statement>
+    </task>-->
+    <task workspace="1in">
+      <statement>
+        <p>Without using a graphing utility, draw what you think the graph of <m>p(x)</m> might look like,
+        making sure your graph has the correct zeros and the correct end behavior. (Make an educated guess.)</p>
+      </statement>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>Use a graphing utility to check your earlier work. What is challenging or misleading when using technology to graph ?</p>
+      </statement>
+    </task>
+  </activity>
+
+  <assemblage xml:id="assemblage-multiplicities">
+    <title>Multiplicities (as a class)</title>
+    <p>
+      Look at the zeros for each of the following polynomials.  Are they each the same degree?
+    </p>
+    <sidebyside widths="35% 35%">
+      <image >
+      <shortdescription>
+        The graph of a polynomial of degree 4.
+      </shortdescription>
+      <prefigure xmlns="https://prefigure.org" label="prefigure-124-5-2a">
+      
+        <diagram dimensions="(300,150)" margins="5">
+          <definition>f(x)=(x+1)*x*(x-1)*(x-2)</definition>
+          <coordinates bbox="(-2,-2,3,1.2)">
+            <axes  />
+            <graph function="f" />
+            <label anchor="(0.3,-1.7)" clear-background="yes" ><m>m(x)=(x+1) x (x-1) (x-2)</m></label>
+
+          </coordinates>
+        </diagram>
+      </prefigure>
+    </image>
+
+    <image >
+      <shortdescription>
+        The graph of a polynomial of degree 4.
+      </shortdescription>
+      <prefigure xmlns="https://prefigure.org" label="prefigure-124-5-2b">
+      
+        <diagram dimensions="(300,150)" margins="5">
+          <definition>f(x)=(x+1)*x^2*(x-1)</definition>
+          <coordinates bbox="(-2,-2,3,1.2)">
+            <axes  />
+            <graph function="f" />
+            <label anchor="(0.3,-1.7)" clear-background="yes" ><m>m(x)=x^2 (x-1) (x+1)</m></label>
+
+          </coordinates>
+        </diagram>
+      </prefigure>
+    </image>
+    </sidebyside>
+
+    <sidebyside widths="35% 35%">
+      <image >
+      <shortdescription>
+        The graph of a polynomial of degree 4.
+      </shortdescription>
+      <prefigure xmlns="https://prefigure.org" label="prefigure-124-5-2c">
+      
+        <diagram dimensions="(300,150)" margins="5">
+          <definition>f(x)=x^2*(x-1)^2</definition>
+          <coordinates bbox="(-2,-2,3,1.2)">
+            <axes  />
+            <graph function="f" />
+            <label anchor="(0.3,-1.7)" clear-background="yes" ><m>m(x)=x^2 (x-1)^2</m></label>
+
+          </coordinates>
+        </diagram>
+      </prefigure>
+    </image>
+
+    <image >
+      <shortdescription>
+        The graph of a polynomial of degree 4.
+      </shortdescription>
+      <prefigure xmlns="https://prefigure.org" label="prefigure-124-5-2d">
+      
+        <diagram dimensions="(300,150)" margins="5">
+          <definition>f(x)=x^3*(x-1)</definition>
+          <coordinates bbox="(-2,-2,3,1.2)">
+            <axes  />
+            <graph function="f" />
+            <label anchor="(0.3,-1.7)" clear-background="yes" ><m>m(x)=x^3 (x-1)</m></label>
+
+          </coordinates>
+        </diagram>
+      </prefigure>
+    </image>
+    </sidebyside>
+    <p workspace="1in">
+      
+    </p>
+  </assemblage>
+  <example>
+  <sidebyside widths="50% 48%">
+  <image >
+      <shortdescription>
+        The graph of a polynomial.
+      </shortdescription>
+      <prefigure xmlns="https://prefigure.org" label="prefigure-124-5-2e">
+      
+        <diagram dimensions="(300,150)" margins="5">
+          <definition>f(x)=1/24000 *(x+3)*(x-4)^2*(x-10)^3</definition>
+          <coordinates bbox="(-5,-3,12,1.2)">
+            <axes decorations="no" />
+            <graph function="f" />
+            <tick-mark location="4">
+              <m>4</m>
+             </tick-mark>
+             <tick-mark location="10">
+              <m>10</m>
+             </tick-mark>
+             <tick-mark location="-3">
+              <m>-3</m>
+             </tick-mark>
+             <tick-mark location="-2" axis="vertical">
+               <m>-2</m>
+              </tick-mark>
+
+          </coordinates>
+        </diagram>
+      </prefigure>
+    </image>
+    <p>
+      Find a possible polynomial that would fit this graph.
+    </p>
+    </sidebyside>
+    <p workspace="1cm">
+      
+    </p>
+  </example>
+
+
+  <activity>
+    <title>Activity 5.2.4. Multiplicities</title>
+    <introduction>
+      <p>For each of the following prompts, try to determine a formula for a polynomial that satisfies the given criteria. If no such polynomial exists, explain why.</p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>A polynomial <m>f(x)</m>
+ of degree <m>10</m>
+ whose zeros are <m>{x=12}</m>
+ (multiplicity 3), <m>{x=-9}</m>
+ (multiplicity 2), <m>{x=4}</m>
+ (multiplicity 4), and <m>{x=10}</m>
+ (multiplicity 1), and <m>f</m>
+ satisfies <m>{f(0)=21}</m>.
+ What can you say about the values of <m>{\lim\limits_{x\rightarrow -\infty} f(x)}</m> and <m>{\lim\limits_{x\rightarrow \infty} f(x)}</m>?</p>
+      </statement>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>A polynomial <m>p(x)</m>
+ of degree 9
+ that satisfies <m>p(0)=-2</m>
+ and has the graph shown in the figure below. Assume that all of the zeros of <m>p(x)</m>
+ are shown in the figure.</p>
+        <image width="30%" margins="0% 70%">
+      <shortdescription>
+        The graph of a polynomial.
+      </shortdescription>
+      <prefigure xmlns="https://prefigure.org" label="prefigure-124-5-2-4b">
+      
+        <diagram dimensions="(300,200)" margins="5">
+          <definition>f(x)=-2/768000 *(x+8)^2*(x+4)^3*(x-1)*(x-5)^2*(x-7.5)</definition>
+          <coordinates bbox="(-9,-3,9,10.4)">
+            <grid-axes spacings="((-10,1,10),(-4,1,10))" hlabels="(-8,2,8)" vlabels="(-2,2,10)" />
+            <graph function="f" />
+ 
+          </coordinates>
+        </diagram>
+      </prefigure>
+    </image>
+      </statement>
+    </task>
+    
+    <!--<task workspace="1in">
+      <statement>
+        <p>A polynomial <m>q(x)</m>
+ of degree 8
+ with 3
+ distinct real zeros (possibly of different multiplicities) such that <m>q(x)</m>
+ has the sign chart in below and satisfies <m>q(0)=-10</m>.</p>
+        <image source="images/5.2.4c" width="50%"/>
+      </statement>
+    </task>-->
+    <task workspace="1.5in">
+      <statement>
+        <p>A polynomial <m>q(x)</m> 
+ of degree 10
+  that 
+ satisfies <m>q(0)=-2</m> and <m>q</m> has the graph shown in the figure in part (b). 
+ Assume that all of the zeros of <m>q</m> are shown in the figure.</p>
+      </statement>
+    </task>
+    <task workspace="1.5in">
+      <statement>
+        <p>A polynomial <m>s(x)</m>
+ of degree 11
+ that satisfies <m>s(0)=-2</m>
+ and <m>p</m>
+ has the graph shown in the figure in part (b). Assume that all of the zeros of <m>p</m>
+ are shown in the figure.</p>
+      </statement>
+    </task>
+  </activity>
+
+  <activity>
+    <introduction>
+      <p>
+        (If time:). Infinity is a concept, and it can behave oddly.  Let's look at 
+        three different versions of <q><m>\ds \frac{\infty}{\infty}</m></q> and we will 
+        get three very different results.
+      </p>
+    
+    </introduction>
+    <task workspace="1cm">
+      <statement>
+        <p>
+          Quick task first, fill in:
+          <ul cols="2">
+            <li>
+              <p>
+                <m>\lim\limits_{x\rightarrow\infty} x^7+1 = </m>
+              </p>
+            </li>
+            <li>
+              <p>
+                <m>\lim\limits_{x\rightarrow\infty} x^2+4 = </m>
+              </p>
+            </li>
+          </ul>
+        </p>
+      </statement>
+    </task>
+    <task workspace="1cm">
+      <statement>
+        <p>
+          The first comparison: graph <m>\ds \frac{x^7+1}{x^2+4}</m> and use the 
+          graph to find <m>\ds \lim\limits_{x\rightarrow\infty}\frac{x^7+1}{x^2+4}</m>. 
+          Any guesses as to why this is the limit?
+        </p>
+      </statement>
+    </task>
+     <task workspace="1cm">
+      <statement>
+        <p>
+          The second comparison: graph <m>\ds \frac{x^2+4}{x^7+1}</m> and use the 
+          graph to find <m>\ds \lim\limits_{x\rightarrow\infty}\frac{x^2+4}{x^7+1}</m>. 
+          Any guesses as to why?
+        </p>
+      </statement>
+    </task>
+    <task workspace="1cm">
+      <statement>
+        <p>
+          The third comparison: note that <m>\ds \lim\limits_{x\rightarrow\infty} 8x^7+x+18 = \infty</m> as well.  
+          Graph <m>\ds \frac{8x^7+x+18}{x^7+1}</m> and use the 
+          graph to find <m>\ds \lim\limits_{x\rightarrow\infty}\frac{8x^7+x+18}{x^7+1}</m>. 
+          Any guesses as to why?
+        </p>
+      </statement>
+    </task>
+  </activity>
+
+
+</handout>
