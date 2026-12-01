@@ -1959,6 +1959,123 @@ var ptx_lunr_docs = [
   "url": "activities-37.html",
   "type": "Handout",
   "number": "",
+  "title": "Section 5.1 - 5.2: Power Functions, Polynomials, Infinity, Limits",
+  "body": " Section 5.1 - 5.2: Power Functions, Polynomials, Infinity, Limits   MTH 124    Definition 5.1.5   A function of the form where is any real number is a power function .    Negative powers    Activity 5.1.4. Power functions with negative powers   Point your browser to the Desmos worksheet at gvsu.edu\/s\/0zv . In what follows, we explore the behavior of power functions of the form where .     Press the play button next to the slider labeled n. Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , ..., graphed at once. On the interval , how do the graphs of and ?      How do your answers change on the interval ?      Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to and . Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Explain what happens to for as .      Definition 5.1.3.   Limit Notation.   the limit of as goes to infinity is .  ** If doesn’t increase without bound, doesn’t decrease without bound, and doesn’t approach a single value as , we say that does not have a limit as .    So the last problem can be written as .   Activity 5.1.3. Power functions with positive integer powers   Point your browser to the Desmos worksheet at gvsu.edu\/s\/0zu . In what follows, we explore the behavior of power functions of the form where .     Press the play button next to the slider labeled \"n.\" Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , ..., graphed at once. On the interval , how do the graphs of and compare?      Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to and . Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , ..., graphed at once. On the interval , how do the graphs of and compare?      What is for ?      What happens to for ?      Definition 5.2.1   Polynomial of degree     coefficients  terms  degree  zeros\/roots  turning points           degree:    coefficient of :    coefficient of :    coefficient of :              zeros\/roots:    turning points:       Factored form of polynomials  If we have a degree polynomial with real roots\/zeros , then for some we can write since:     Activity 5.2.2   By experimenting with coefficients in Desmos, find a formula for a polynomial function that has the stated properties, or explain why no such polynomial exists. (If you enter in Desmos, you’ll get prompted to add sliders that make it easy to explore a degree polynomial.)     A polynomial of degree 5 with exactly 3 real zeros, 4 turning points, and such that and .      A polynomial of degree 4 with exactly 4 real zeros, 3 turning points, and such that and .      A polynomial of degree 6 with exactly 2 real zeros, 3 turning points, and such that and .      A polynomial of degree 5 with exactly 5 real zeros, 3 turning points, and such that and .      Activity 5.2.3   Consider the polynomial function given by     What is the degree of ? How can you tell without fully expanding the factored form of the function?      What is the end behavior of ? That is, what are and ? How can you tell without fully expanding the factored form of the function?      What can you always say about the sign of the factor ? (Positive, negative, either, can you tell?)      What are the zeros of the polynomial ?       Without using a graphing utility, draw what you think the graph of might look like, making sure your graph has the correct zeros and the correct end behavior. (Make an educated guess.)      Use a graphing utility to check your earlier work. What is challenging or misleading when using technology to graph ?      Multiplicities (as a class)  Look at the zeros for each of the following polynomials. Are they each the same degree?    The graph of a polynomial of degree 4.    f(x)=(x+1)*x*(x-1)*(x-2)     m(x)=(x+1) x (x-1) (x-2)       The graph of a polynomial of degree 4.    f(x)=(x+1)*x^2*(x-1)     m(x)=x^2 (x-1) (x+1)         The graph of a polynomial of degree 4.    f(x)=x^2*(x-1)^2     m(x)=x^2 (x-1)^2       The graph of a polynomial of degree 4.    f(x)=x^3*(x-1)     m(x)=x^3 (x-1)             The graph of a polynomial.    f(x)=1\/24000 *(x+3)*(x-4)^2*(x-10)^3      4    10    -3    -2       Find a possible polynomial that would fit this graph.       Activity 5.2.4. Multiplicities   For each of the following prompts, try to determine a formula for a polynomial that satisfies the given criteria. If no such polynomial exists, explain why.     A polynomial of degree whose zeros are (multiplicity 3), (multiplicity 2), (multiplicity 4), and (multiplicity 1), and satisfies . What can you say about the values of and ?      A polynomial of degree 9 that satisfies and has the graph shown in the figure below. Assume that all of the zeros of are shown in the figure.   The graph of a polynomial.    f(x)=-2\/768000 *(x+8)^2*(x+4)^3*(x-1)*(x-5)^2*(x-7.5)              A polynomial of degree 10 that satisfies and has the graph shown in the figure in part (b). Assume that all of the zeros of are shown in the figure.      A polynomial of degree 11 that satisfies and has the graph shown in the figure in part (b). Assume that all of the zeros of are shown in the figure.       (If time:). Infinity is a concept, and it can behave oddly. Let's look at three different versions of and we will get three very different results.     Quick task first, fill in:                  The first comparison: graph and use the graph to find . Any guesses as to why this is the limit?      The second comparison: graph and use the graph to find . Any guesses as to why?      The third comparison: note that as well. Graph and use the graph to find . Any guesses as to why?     "
+},
+{
+  "id": "activities-37-3",
+  "level": "2",
+  "url": "activities-37.html#activities-37-3",
+  "type": "Definition",
+  "number": "160",
+  "title": "Definition 5.1.5.",
+  "body": " Definition 5.1.5   A function of the form where is any real number is a power function .   "
+},
+{
+  "id": "activities-37-4",
+  "level": "2",
+  "url": "activities-37.html#activities-37-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Negative powers "
+},
+{
+  "id": "activities-37-5",
+  "level": "2",
+  "url": "activities-37.html#activities-37-5",
+  "type": "Activity",
+  "number": "161",
+  "title": "Activity 5.1.4. Power functions with negative powers.",
+  "body": " Activity 5.1.4. Power functions with negative powers   Point your browser to the Desmos worksheet at gvsu.edu\/s\/0zv . In what follows, we explore the behavior of power functions of the form where .     Press the play button next to the slider labeled n. Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , ..., graphed at once. On the interval , how do the graphs of and ?      How do your answers change on the interval ?      Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to and . Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Explain what happens to for as .    "
+},
+{
+  "id": "activities-37-6",
+  "level": "2",
+  "url": "activities-37.html#activities-37-6",
+  "type": "Definition",
+  "number": "162",
+  "title": "Definition 5.1.3..",
+  "body": " Definition 5.1.3.   Limit Notation.   the limit of as goes to infinity is .  ** If doesn’t increase without bound, doesn’t decrease without bound, and doesn’t approach a single value as , we say that does not have a limit as .   "
+},
+{
+  "id": "activities-37-8",
+  "level": "2",
+  "url": "activities-37.html#activities-37-8",
+  "type": "Activity",
+  "number": "163",
+  "title": "Activity 5.1.3. Power functions with positive integer powers.",
+  "body": " Activity 5.1.3. Power functions with positive integer powers   Point your browser to the Desmos worksheet at gvsu.edu\/s\/0zu . In what follows, we explore the behavior of power functions of the form where .     Press the play button next to the slider labeled \"n.\" Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , ..., graphed at once. On the interval , how do the graphs of and compare?      Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to and . Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , ..., graphed at once. On the interval , how do the graphs of and compare?      What is for ?      What happens to for ?    "
+},
+{
+  "id": "activities-37-9",
+  "level": "2",
+  "url": "activities-37.html#activities-37-9",
+  "type": "Definition",
+  "number": "164",
+  "title": "Definition 5.2.1.",
+  "body": " Definition 5.2.1   Polynomial of degree     coefficients  terms  degree  zeros\/roots  turning points     "
+},
+{
+  "id": "activities-37-10",
+  "level": "2",
+  "url": "activities-37.html#activities-37-10",
+  "type": "Example",
+  "number": "165",
+  "title": "",
+  "body": "     degree:    coefficient of :    coefficient of :    coefficient of :              zeros\/roots:    turning points:     "
+},
+{
+  "id": "activities-37-12",
+  "level": "2",
+  "url": "activities-37.html#activities-37-12",
+  "type": "Activity",
+  "number": "166",
+  "title": "Activity 5.2.2.",
+  "body": " Activity 5.2.2   By experimenting with coefficients in Desmos, find a formula for a polynomial function that has the stated properties, or explain why no such polynomial exists. (If you enter in Desmos, you’ll get prompted to add sliders that make it easy to explore a degree polynomial.)     A polynomial of degree 5 with exactly 3 real zeros, 4 turning points, and such that and .      A polynomial of degree 4 with exactly 4 real zeros, 3 turning points, and such that and .      A polynomial of degree 6 with exactly 2 real zeros, 3 turning points, and such that and .      A polynomial of degree 5 with exactly 5 real zeros, 3 turning points, and such that and .    "
+},
+{
+  "id": "activities-37-13",
+  "level": "2",
+  "url": "activities-37.html#activities-37-13",
+  "type": "Activity",
+  "number": "167",
+  "title": "Activity 5.2.3.",
+  "body": " Activity 5.2.3   Consider the polynomial function given by     What is the degree of ? How can you tell without fully expanding the factored form of the function?      What is the end behavior of ? That is, what are and ? How can you tell without fully expanding the factored form of the function?      What can you always say about the sign of the factor ? (Positive, negative, either, can you tell?)      What are the zeros of the polynomial ?       Without using a graphing utility, draw what you think the graph of might look like, making sure your graph has the correct zeros and the correct end behavior. (Make an educated guess.)      Use a graphing utility to check your earlier work. What is challenging or misleading when using technology to graph ?    "
+},
+{
+  "id": "activities-37-15",
+  "level": "2",
+  "url": "activities-37.html#activities-37-15",
+  "type": "Example",
+  "number": "168",
+  "title": "",
+  "body": "   The graph of a polynomial.    f(x)=1\/24000 *(x+3)*(x-4)^2*(x-10)^3      4    10    -3    -2       Find a possible polynomial that would fit this graph.     "
+},
+{
+  "id": "activities-37-16",
+  "level": "2",
+  "url": "activities-37.html#activities-37-16",
+  "type": "Activity",
+  "number": "169",
+  "title": "Activity 5.2.4. Multiplicities.",
+  "body": " Activity 5.2.4. Multiplicities   For each of the following prompts, try to determine a formula for a polynomial that satisfies the given criteria. If no such polynomial exists, explain why.     A polynomial of degree whose zeros are (multiplicity 3), (multiplicity 2), (multiplicity 4), and (multiplicity 1), and satisfies . What can you say about the values of and ?      A polynomial of degree 9 that satisfies and has the graph shown in the figure below. Assume that all of the zeros of are shown in the figure.   The graph of a polynomial.    f(x)=-2\/768000 *(x+8)^2*(x+4)^3*(x-1)*(x-5)^2*(x-7.5)              A polynomial of degree 10 that satisfies and has the graph shown in the figure in part (b). Assume that all of the zeros of are shown in the figure.      A polynomial of degree 11 that satisfies and has the graph shown in the figure in part (b). Assume that all of the zeros of are shown in the figure.    "
+},
+{
+  "id": "activities-37-17",
+  "level": "2",
+  "url": "activities-37.html#activities-37-17",
+  "type": "Activity",
+  "number": "170",
+  "title": "",
+  "body": "  (If time:). Infinity is a concept, and it can behave oddly. Let's look at three different versions of and we will get three very different results.     Quick task first, fill in:                  The first comparison: graph and use the graph to find . Any guesses as to why this is the limit?      The second comparison: graph and use the graph to find . Any guesses as to why?      The third comparison: note that as well. Graph and use the graph to find . Any guesses as to why?    "
+},
+{
+  "id": "activities-38",
+  "level": "1",
+  "url": "activities-38.html",
+  "type": "Handout",
+  "number": "",
   "title": "unit_circle",
   "body": " unit_circle  The Unit Circle ( gvsu.edu\/s\/0xt ):   "
 },
