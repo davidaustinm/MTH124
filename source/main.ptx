@@ -80,10 +80,10 @@
       <xi:include href="./activities/S4.2.ptx"/>
       <xi:include href="./activities/S4.3.ptx"/>
       <xi:include href="./activities/S4.4.ptx"/>
+      <xi:include href="./activities/S5.1-5.2.ptx"/>
       <xi:include href="./activities/S5.1.ptx"/>
       <xi:include href="./activities/S5.2.ptx"/>
       <xi:include href="./activities/S5.3.ptx"/>
-      <xi:include href="./activities/S5.1-5.2.ptx"/>
       <xi:include href="./activities/unit_circle.ptx"/>
     </chapter>
 
