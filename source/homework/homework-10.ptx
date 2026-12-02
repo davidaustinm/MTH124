@@ -10,7 +10,7 @@
     </introduction>
 
     <p>
-        <alert>Due Thursday, 11/?/26 at 12:00pm (the beginning of class)</alert>
+        <alert>Due Thursday, 12/10/26 at 12:00pm (the beginning of class)</alert>
     </p>
 
     <p>
@@ -18,53 +18,175 @@
         Example: complete sentences!
     </p>
 
-    <p>
-        Note: This is similar to Problem 5 from Section 4.1 in your text.
-    </p>
+
 
     <exercise>
         <introduction>
             <p>
-                You're building a wheelchair ramp from the ground to a patio that is 3 feet above the ground. According to the Americans with Disabilities Act it must have a  ratio of 1:12 maximum slope, or one foot in elevation change for every 12 feet along the ground. 
-
+                A new candle company is testing the burn time of their soy candles. 
+ Burning continuously, the candle does not tunnel, so its melted top surface
+is flat. The table shows the burning candle’s height (in inches) every 2 hours.
             </p>
-  
+            <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+  <col right="minor"/>
+  <col/>
+  <col/>
+  <col/>
+  <col/>
+  <col/>
+  <col/>
+  <col/>
+  <col/>
+  <col/>
+  <row bottom="minor">
+    <cell><m>t</m> (hours)</cell>
+    <cell>0</cell>
+    <cell>2</cell>
+    <cell>4</cell>
+    <cell>6</cell>
+    <cell>8</cell>
+    <cell>10</cell>
+    <cell>12</cell>
+    <cell>14</cell>
+    <cell>16</cell>
+  </row>
+  <row>
+    <cell><m>h</m> (inches)</cell>
+    <cell>3</cell>
+    <cell>2.24</cell>
+    <cell>1.9</cell>
+    <cell>1.39</cell>
+    <cell>1.18</cell>
+    <cell>0.97</cell>
+    <cell>0.78</cell>
+    <cell>0.59</cell>
+    <cell>0.41</cell>
+  </row>
+</tabular>
+    
+    <p>
+        Go to <url href="https://gvsu.edu/s/3qL">gvsu.edu/s/3qL</url>, where you will
+                find the data already plotted for you in Desmos.
+    </p>
 
         </introduction>
 
 
-        <task workspace="1in">
-            <statement>
+        <task >
+            <introduction>
                 <p>
-                  Draw a right triangle that models the ramp you will build to 3 feet above the ground and label the two legs with information given in the problem.
+                  Desmos will fit data to polynomials for you, 
+                  finding the coefficients that make the curve as close 
+                  to the real data as possible.  This is called 
+                  <term>regression</term>.  To do this, go to the top left of the 
+                  data table and click the icon 
+                  </p>
+
+                    <image width = "5%" source="images/regression.png">
+                        <shortdescription></shortdescription>
+                    </image>
+                  <p>
+                                     
+                  It should automatically add a linear regression, aka, it will fit a line and tell you the equation for that line.  Answer the following for this linear model:
                 </p>
 
-            </statement>
+            </introduction>
+            <task workspace="0.3in">
+                <statement>
+                    <p>
+                        What is the equation of the line it gives?
+                    </p>
+                </statement>
+            </task>
+            <task workspace="1in">
+                <statement>
+                    <p>
+                        What is the slope of this line (or the average rate of change over any interval)?  What does that say about how fast the candle is burning?  
+                    </p>
+                </statement>
+            </task>
+            <task workspace="1in">
+                <statement>
+                    <p>
+                        Does this function have any zeros, if so what are they, and what does a zero mean about the candle?
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.5in">
+                <statement>
+                    <p>
+                        Discuss how well or poorly you think the line fits the data. (2 sentences).
+                    </p>
+                </statement>
+            </task>
         </task>
 
-        <task workspace="1in">
-            <statement>
+        <task>
+            <introduction>
                 <p>
-                  Find the (minimum) length of the ramp.
+                  Click the drop down menu where it says <q>Linear Regression</q> and 
+                  change it to <q>Quadratic Regression</q>   This will fit a polynomial of degree 2.  Answer the following for this quadratic model:
                 </p>
-            </statement>
+            </introduction>
+            <task workspace="0.3in">
+                <statement>
+                    <p>
+                        What is the equation of the degree 2 polynomial?
+                    </p>
+                </statement>
+            </task>
+            <task workspace="1in">
+                <statement>
+                    <p>
+                        Does this polynomial have any zeros?  What would that mean about the candle?
+                    </p>
+                </statement>
+            </task>
+            <task workspace="1in">
+                <statement>
+                    <p>
+                        What does this model predict will happen as <m>t\rightarrow\infty</m>, and does
+                                                this make sense in the context of the candle?
+                                                Explain.
+                    </p>
+                </statement>
+            </task>
         </task>
 
-        <task workspace="1in">
-            <statement>
+        <task>
+            <introduction>
                 <p>
-                    Find the angle (in degrees) that the ramp will make with the ground. (Use an inverse trig function!)
+                    Click the drop down menu where it says <q>Quadratic Regression</q> 
+                    and change it to <q>Cubic Regression</q>, which fits a degree 3 polynomial.  Answer the following for this cubic model: 
                            </p>
-            </statement>
+            </introduction>
+            <task workspace="0.2in">
+                <statement>
+                    <p>
+                        What is the resulting equation?
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.5in">
+                <statement>
+                    <p>
+                        When will the candle burn out according to this model, and how do you know?
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.5in">
+                <statement>
+                    <p>
+                        For a general degree 3 polynomial, it can have either 0 or 2 turning points.  What does this model have, and why does that make sense in the context of the candle?
+                    </p>
+                </statement>
+            </task>
         </task>
 
         <task workspace="1in">
             <statement>
                 <p>
-                   <url href="https://www.braunability.com/us/en/blog/disability-rights/wheelchair-ramp-slope.html#">This website</url>
-                                      says ``The commercial and public facility standard for slope is 1:12 (in inches)
-                                      or about 5 degrees of incline.'' Is that accurate?
-                                      If a builder built a ramp with a 5 degree incline, would it be ADA compliant?
+                   Which model of the three do you think <q>best</q> fits the data, and why?  
                               </p>
             </statement>
         </task>
@@ -72,7 +194,7 @@
         <task workspace="1in">
           <statement>
             <p>
-              The same website says ``For those building ramps at home, the ratio can be as steep as 3:12." What angle will the ramp make with the ground if complying with this slope?
+              Would a degree 4 model make sense in this context, why or why not?  
             </p>
           </statement>
         </task>
