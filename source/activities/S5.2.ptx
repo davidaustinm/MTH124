@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <handout>
   <title>Section 5.2: Polynomials</title>
+  <p>
+    <alert>MTH 124</alert>
+  </p>
 
   <definition workspace="0.15in">
     <title>Definition 5.2.1</title>

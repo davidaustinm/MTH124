@@ -27,6 +27,13 @@
         animation and then discuss the trends that you observe. 
         Write a careful sentence each for at least two different trends.</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          So much to say.... they alternate, get steeper, there is a vertical asymptote at <m>x=0</m>, 
+          there is a horizontal asymptote at <m>y=0</m>, the odd powers are in Quadrants 1 and 3, 
+          the even powers are in Quadrants 1 and 2 (always positive), ...
+        </p>
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
@@ -37,11 +44,24 @@
  how do the graphs of <m>x^a</m>
  and <m>x^b</m>? </p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          The more negative the power, the smaller the output, so 
+          <m>{x^{-8} \lt x^{-7} \lt x^{-6} \lt \cdots \lt x^{-2}\lt x^{-1}}</m> 
+          one this interval.
+        </p>
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
         <p>How do your answers change on the interval <m>0&lt;x&lt;1</m>?</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          The order reverses, so <m>{x^{-1}\lt x^{-2} \lt \cdots \lt x^{-7} \lt x^{-8}}</m>.
+        </p>
+  
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
@@ -49,11 +69,24 @@
  and <m>-10,000 \le y \le 10,000</m>.
  Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          Still so much to say<ellipsis/> much the same as the first part of this problem, just a very zoomed out picture.
+        </p>
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
         <p>Explain what happens to <m>x^{-n}=\frac1{x^n}</m> for <m>n=1,2,3,...</m> as <m>x\rightarrow \infty</m>.</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          As <m>x\rightarrow\infty</m>, (that is as we look farther and 
+          farther to the right,) <m>\frac{1}{x^n}</m> gets smaller and smaller
+          and approaches the horizontal asymptote, which is 0.  So as
+          <m>{x\rightarrow \infty}</m>, <m>{x^{-n}\rightarrow 0}</m>.
+        </p>
+      </solution>
     </task>
     </activity>
 
@@ -92,6 +125,16 @@
         animation and then discuss the trends that you observe. Write a careful sentence each for at 
         least two different trends.</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          Plenty to say but here are a few<ellipsis/> even powers have 
+          both ends up, odd powers have the left end pointing up and the right end pointing up. 
+          As the powers get bigger, <m>x^n</m> gets steeper/tighter to the y-axis, 
+          they all go through <m>(0,0)</m>, the even powers <q>bounce</q> at 
+          the origin and the odd powers go through the origin, the higher powers are flatter 
+          at <m>(0,0)</m>.
+        </p>
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
@@ -103,6 +146,15 @@
  and <m>x^b</m>
  compare?</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+         Higher powers have smaller outputs in this window, so 
+         <md>
+          x^8 \lt x^7 \lt x^6 \lt \cdots \lt x^2 \lt x 
+         </md>
+         
+        </p>
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
@@ -110,6 +162,11 @@
  and <m>-10,000 \le y \le 10,000</m>.
  Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          Similar trends as in the first part.
+        </p>
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
@@ -121,6 +178,15 @@
  and <m>x^b</m>
  compare?</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          As the powers get bigger, the output also gets bigger, so on this window 
+          <md>
+            x \lt x^2 \lt \cdots \lt x^7 \lt x^8
+          </md>
+          
+        </p>
+      </solution>
     </task>
     <task workspace="1cm">
       <statement>
@@ -128,6 +194,12 @@
           What is <m>\lim\limits_{x\rightarrow\infty} x^n</m> for <m>n=1, 2, 3, ...</m>?
         </p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          <m>\lim\limits_{x\rightarrow\infty} x^n=\infty</m> since the output gets bigger 
+          and grows with no limits/bounds.
+        </p>
+      </solution>
     </task>
     <task workspace="1cm">
       <statement>
@@ -135,6 +207,22 @@
           What happens to <m>\lim\limits_{x\rightarrow -\infty} x^n</m> for <m>n=1, 2, 3, ...</m>?
         </p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          It depends on whether <m>n</m> is even or odd.
+        </p>
+        <p>
+          If <m>n</m> is even (<m>n=2,4,6,\ldots</m>), then
+              <m>x^n</m> is positive and gets larger and larger, so
+              <m>\lim\limits_{x\rightarrow -\infty} x^n=\infty</m>.
+        </p>
+        <p>
+          If <m>n</m> is odd (<m>n=1,3,5,\ldots</m>), then
+              <m>x^n</m> is negative and decreases without bound, so
+              <m>\lim\limits_{x\rightarrow -\infty} x^n=-\infty</m>.
+        
+        </p>
+      </solution>
     </task>
   </activity>
 
@@ -157,6 +245,7 @@
     </statement>
   </definition>
   <example>
+    <statement>
     <p>
       <m>p(x) = 5x^7 + 3x^4 - 2x^2 + 1</m>
       <ul>
@@ -202,6 +291,39 @@
         </li>
       </ul>
     </p>
+    </statement>
+    <solution component="S5-1-2-soln">
+      <p>
+        <ul>
+          <li><p>degree: <m>7</m> (the highest power of <m>x</m> that appears)</p></li>
+          <li><p>coefficient of <m>x^7</m>: <m>5</m></p></li>
+          <li><p>coefficient of <m>x^4</m>: <m>3</m></p></li>
+          <li><p>coefficient of <m>x^3</m>: <m>0</m> (there are 0 <m>x^3</m> terms)</p></li>
+          <li><p>
+            <m>\lim\limits_{x\rightarrow \infty} p(x) = \infty</m>, since the leading term <m>5x^7</m> 
+            dominates and tells us it looks like <m>x^7</m> that is not flipped over the x-axis - so the right 
+            side points up to <m>\infty</m> and the left side points down to <m>-\infty</m>.
+          </p></li>
+          <li><p>
+            <m>\lim\limits_{x\rightarrow -\infty} p(x) = -\infty</m>, see above.
+          </p></li>
+          <li><p>
+            zeros/roots: since the ends of the graph go in opposite
+            directions, the graph must cross the <m>x</m>-axis at least one time, so 
+            there is at
+            least one real zero. There could be at most 7 zeros, or any number between 1 and 7.
+            If we do graph is, we see one zero at <m>x=-0.78286</m>.
+          </p></li>
+          <li><p>
+            turning points: We'd need to plot it to be sure, but there could be any 
+            even number of turning points that is smaller than 7, so <m>0, 2, 4, 6</m> 
+            turning points are possible.  If we graph it, we'll see two, one 
+            at <m>(0,1)</m> and one
+            <m>x\approx (0.49587,0.72647)</m>.
+          </p></li>
+        </ul>
+      </p>
+    </solution>
   </example>
 
   <assemblage xml:id="assemblage-factored-poly-form">
@@ -232,6 +354,18 @@
  turning points, and such that <m>{\lim\limits_{x\rightarrow -\infty} p(x) = +\infty}</m>
  and <m>{\lim\limits_{x\rightarrow\infty} p(x) = -\infty}</m>.</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          So the left end goes up and the right end points down, so that means the 
+          coefficient of the <m>x^5</m> term has to be negative.  To hit the x-axis 3 times we can 
+          adjust the <m>g</m> parameter which 
+          will just move the graph up/down.  And the middle coefficients.  There 
+          are many possibilities, and you can play with them in desmos.  One is
+          <md>
+            <mrow>p(x) = -2x^5+2x^4+4x^3-2x^2-x+1.</mrow>
+          </md>
+        </p>
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
@@ -242,6 +376,14 @@
  turning points, and such that <m>{\lim\limits_{x\rightarrow -\infty} p(x) = +\infty}</m>
  and <m>{\lim\limits_{x\rightarrow\infty} p(x) = -\infty}</m>.</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+         This says that the left end points up and the right end points down, but 
+         a degree 4 polynomial will have both ends pointing in the same 
+         direction, so this end behavior is not possible for a degree 4 
+         polynomial.  Thus this does not exist!  DNE!
+        </p>
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
@@ -252,6 +394,16 @@
  turning points, and such that <m>{\lim\limits_{x\rightarrow -\infty} p(x) = -\infty}</m>
  and <m>{\lim\limits_{x\rightarrow\infty} p(x) = -\infty}</m>.</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          Both ends point down so the coefficient of <m>x^6</m> must be negative, it only touches the x-axis twice, and 
+          turns around three times.  There are many many options.  One is
+          <md>
+            <mrow>p(x) = -x^6-2x^5+x-1.</mrow>
+          </md>
+        </p>
+       
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
@@ -262,6 +414,13 @@
  turning points, and such that <m>{\lim\limits_{x\rightarrow -\infty} p(x) = +\infty}</m>
  and <m>{\lim\limits_{x\rightarrow\infty} p(x) = -\infty}</m>.</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          There's a problem here - we can't have an odd degree polynomial with 
+          an odd number of turning points!  The ends will point the wrong way!  
+          This is not possible.
+        </p>
+      </solution>
     </task>
   </activity>
 
@@ -276,6 +435,21 @@
         <p>What is the degree of <m>p(x)</m>?
  How can you tell without fully expanding the factored form of the function?</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          This is a degree <m>6</m> polynomial.  If we were to expand this out,
+          we would end up multiplying one term from each factor together. 
+          The way to get the highest power of <m>x</m> (which tells us the degree)
+          is to take the largest power of <m>x</m> in each factor and multiply them
+          all together.  So from the <m>(x+1520)</m> you will get an <m>x</m>, 
+          from the <m>(x^2+10000)</m> you'll get an <m>x^2</m>, from the 
+          <m>(x-3471)^2</m> you'll also get an <m>x^2</m> because this whole factor
+          is squared, and from the <m>(x-9738)</m> you get an <m>x</m>.  
+          So you'd have an <m>4692*x * x^2 * x^2 *x</m> term, the 
+          powers add, you'll have an <m>4692 x^6</m>, and that will be the highest
+          power of <m>x</m> that appears.
+        </p>
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
@@ -283,16 +457,44 @@
         <m>\lim\limits_{x\rightarrow\infty} p(x)</m> and <m>\lim\limits_{x\rightarrow -\infty} p(x)</m>?
  How can you tell without fully expanding the factored form of the function?</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          In the last part we had the term <m>4692x^6</m>, so the ends go in
+          the same direction as the ends of <m>x^6</m> since we don't flip it over
+          the x-axis.  Thus both ends go up:
+          <m>{\lim\limits_{x\rightarrow\infty} p(x)=\infty}</m> and
+          <m>{\lim\limits_{x\rightarrow -\infty} p(x)=\infty}</m>.
+        </p>
+
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
         <p>What can you always say about the sign of the factor <m>(x^2+10000)</m>? (Positive, negative, either, can you tell?)</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          It is always positive!  Since <m>x^2\ge 0</m> for every 
+          <m>x</m>, then <m>x^2+10000\ge 10000</m> so this will always be 
+          bigger than <m>0</m>.  Which also means this factor will never 
+          contribute to the zeros/roots!.
+        </p>
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
         <p>What are the zeros of the polynomial <m>p(x)</m>?</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          Look at each factor, set equal to 0, solve for the <m>x</m> if 
+          it is possible.  For instance the <m>(x+1520)</m> factor, if that equals 0,
+          then <m>x+1520=0</m> and so <m>x=-1520</m>.  We've already discussed <m>(x^2+10000)</m>
+          will never be 0.  Then <m>(x-3471)^2=0</m> means <m>x-3471=0</m> so
+          <m>x=3471</m>.  Similarly the last factor gives <m>(x-9738)=0</m> or 
+          <m>x=9738</m>.  So there are only 3 zeros: <m>x=-1520, 3471, 9738</m>.
+        </p>
+      </solution>
     </task>
     <!--<task workspace="1in">
       <statement>
@@ -305,11 +507,28 @@
         <p>Without using a graphing utility, draw what you think the graph of <m>p(x)</m> might look like,
         making sure your graph has the correct zeros and the correct end behavior. (Make an educated guess.)</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          Both ends will go up, and it can only go through the x-axis 
+          at <m>x=-1520, 3471, 9738</m> and no where else, so it must 
+          bounce off the x-axis somewhere.  You can go further in depth 
+          and look at whether you will have a positive or negative output
+          between each 0.  We won't do that now.  You will do that in calculus.
+          
+        </p>
+      </solution>
     </task>
     <task workspace="1in">
       <statement>
         <p>Use a graphing utility to check your earlier work. What is challenging or misleading when using technology to graph ?</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+         Behavior around the zeros is hard to see.  Sometimes it looks flat, 
+         sometimes it doesn't.  We'd need to zoom out and zoom in a lot to 
+         get a full picture.
+        </p>
+      </solution>
     </task>
   </activity>
 
@@ -398,6 +617,7 @@
     </p>
   </assemblage>
   <example>
+    <statement>
   <sidebyside widths="50% 48%">
   <image >
       <shortdescription>
@@ -434,6 +654,46 @@
     <p workspace="1cm">
       
     </p>
+    </statement>
+    <solution component="S5-1-2-soln">
+      <p>
+        From the graph we can see the zeros and their multiplicities. 
+        There is a zero at <m>x=-3</m> that 
+        goes straight through the x-axis and if we zoom in it looks a lot 
+        like <m>y=x</m> (transformed) at that zero, so it has 
+        multiplicity 1.
+      </p>
+      <p>
+        There is a zero at <m>x=4</m> that 
+        bounces at the x-axis and if we zoom in it looks a lot 
+        like <m>y=x^2</m> or another even power (transformed) at that zero, so it has 
+        multiplicity 2, 4, 6, <ellipsis/> any even multiplicity.
+      </p>
+      <p>
+        There is a zero at <m>x=10</m> that 
+        flattens out but ultimately passes through the x-axis and if we zoom in it looks a lot 
+        like <m>y=x^3</m> or another odd power bigger than 1 (transformed) at that zero, so it has 
+        multiplicity 3, 5, 7, <ellipsis/> any odd multiplicity bigger than 1.
+      </p>
+      <p>
+        So if we choose the lower possible multiplicities, we'll get 
+        the lowest possible degree polynomial, which 
+        will be degree 6 and look like 
+        <md>p(x)=a(x+3)(x-4)^2(x-10)^3.</md> 
+         The
+        graph passes through the point <m>(0,-2)</m>, so we can use that 
+        to find the last unknown, which is <m>a</m> by plugging in 
+        <m>x=0</m> and <m>p(0)=-2</m>, to get
+        <md>
+          <mrow>-2 = \amp a(0+3)(0-4)^2(0-10)^3</mrow>
+          <mrow>a = \amp \dfrac{2}{48000} = \dfrac{1}{24000}.</mrow>
+        </md>
+        Thus our possible polynomial is
+        <md>
+          <mrow>p(x)=\dfrac{1}{24000}(x+3)(x-4)^2(x-10)^3.</mrow>
+        </md>
+      </p>
+    </solution>
   </example>
 
 
@@ -454,6 +714,30 @@
  satisfies <m>{f(0)=21}</m>.
  What can you say about the values of <m>{\lim\limits_{x\rightarrow -\infty} f(x)}</m> and <m>{\lim\limits_{x\rightarrow \infty} f(x)}</m>?</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          The multiplicities add up to <m>3+2+4+1=10</m>, which is the
+          degree, and if we put it in factored form since we know the zeros 
+          and their multiplicities, it will look like
+          <md>
+            f(x)=a(x-12)^3(x+9)^2(x-4)^4(x-10)^1.
+          </md>
+          (We don't need to write the first power, but if it helps then do.)
+          Now the known point: <m>f(0)=21</m> so plugging in
+          <md>
+            <mrow>21 = \amp a(-12)^3(9)^2(-4)^4(-10)</mrow>
+            <mrow>21 = \amp 358318080 a </mrow>
+            <mrow>a \amp = \dfrac{21}{358{,}318{,}080}.</mrow>
+          </md>
+          So
+          <md>
+            <mrow>f(x)=\dfrac{21}{358{,}318{,}080}(x-12)^3(x+9)^2(x-4)^4(x-10).</mrow>
+          </md>
+          Since the degree <m>10</m> is even and <m>a\gt 0</m>, both ends go
+          up: <m>\lim\limits_{x\rightarrow -\infty} f(x)=\infty</m> and
+          <m>\lim\limits_{x\rightarrow \infty} f(x)=\infty</m>.
+        </p>
+      </solution>
     </task>
     <task workspace="0.5in">
       <statement>
@@ -479,6 +763,29 @@
       </prefigure>
     </image>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          Pick out the zeros and their multiplicities from the graph, and 
+          plug them into the factored form.  Note that the zero <m>x=-8</m>
+          has an even multiplicity, <m>x=-4</m> has an odd multiplicity bigger 
+          than 1, <m>x=1</m> has multiplicity 1, <m>x=5</m> has an even multiplicity,
+          and <m>x=7.5</m> has multiplicity 1.  If we choose the smallest possible 
+          multiplicities, they add up to a degree 9 polynomial which is what we want,
+          so we'll have 
+          <md>p(x)=a(x+8)^2(x+4)^3(x-1)^1(x-5)^2(x-7.5)^1.</md>
+          The graph goes through
+          <m>p(0)=-2</m> so plugging in:
+          <md>
+            <mrow>-2 = \amp a(8)^2(4)^3(-1)(-5)^2(-7.5)</mrow>
+            <mrow>-2 = \amp 768{,}000\,a </mrow>
+            <mrow>a = \amp -\dfrac{2}{768{,}000}.</mrow>
+          </md>
+          So
+          <md>
+            <mrow>p(x)=-\dfrac{2}{768{,}000}(x+8)^2(x+4)^3(x-1)(x-5)^2(x-7.5).</mrow>
+          </md>
+        </p>
+      </solution>
     </task>
     
     <!--<task workspace="1in">
@@ -499,6 +806,16 @@
  satisfies <m>q(0)=-2</m> and <m>q</m> has the graph shown in the figure in part (b). 
  Assume that all of the zeros of <m>q</m> are shown in the figure.</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          Not possible.  The graph in part (b) has its left end
+          going up and its right end going down, which only happens for a
+          polynomial of odd degree.  A polynomial of degree <m>10</m> has both
+          ends going the same direction.  So we cannot match the end 
+          behavior, and this is not possible.
+        </p>
+
+      </solution>
     </task>
     <task workspace="1.5in">
       <statement>
@@ -509,6 +826,23 @@
  has the graph shown in the figure in part (b). Assume that all of the zeros of <m>p</m>
  are shown in the figure.</p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          Almost everything about part b is the same, but 
+          we need the multiplicities to add up to 11.  So choose one of the 
+          multiplicities that had flexibility (they were 2 or more), and 
+          raise them to the next possible power (add 2) which will make it a degree 11 
+          polynomial.  You don't want to mess with the multiplicity of 1 though, 
+          because then it will not match the picture. There are 3 possibilities that will work:
+          <md>
+          <mrow>s(x)=a(x+8)^4(x+4)^3(x-1)(x-5)^2(x-7.5)^1,</mrow>
+          <mrow>s(x)=a(x+8)^2(x+4)^5(x-1)(x-5)^2(x-7.5)^1,</mrow>
+          <mrow>s(x)=a(x+8)^2(x+4)^3(x-1)(x-5)^4(x-7.5)^1.</mrow>
+          </md>
+          Use <m>s(0)=-2</m> to solve for <m>a</m> in any of the three cases.
+          
+        </p>
+      </solution>
     </task>
   </activity>
 
@@ -539,6 +873,12 @@
           </ul>
         </p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          <m>{\lim\limits_{x\rightarrow\infty} x^7+1=\infty}</m> and
+          <m>{\lim\limits_{x\rightarrow\infty} x^2+4=\infty}</m>.
+        </p>
+      </solution>
     </task>
     <task workspace="1cm">
       <statement>
@@ -548,6 +888,23 @@
           Any guesses as to why this is the limit?
         </p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          The right side of the graph increases without bound, so
+          <m>\lim\limits_{x\rightarrow\infty}\dfrac{x^7+1}{x^2+4}=\infty</m>.
+        </p>
+        <p>
+          When we look at large values of <m>x</m>, the <m>x^7</m> in the numerator is so much bigger
+          than the <m>1</m>, so the numerator essentially becomes like <m>x^7</m>. 
+          Similarly the denominator essentially becomes <m>x^2</m>. Either way, 
+          <m>x^7</m> grows so much faster than <m>x^2</m>, so the numerator is 
+          so much bigger than the denominator when <m>x</m> gets large, so the 
+          fraction will blow up.  Another way to look at it is that this fraction
+          basically becomes 
+          <m>\dfrac{x^7}{x^2}=x^5</m> because the constants don't 
+          really contribute in comparison, and <m>x^5</m> still blows up.
+        </p>
+      </solution>
     </task>
      <task workspace="1cm">
       <statement>
@@ -557,6 +914,18 @@
           Any guesses as to why?
         </p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          
+          The graph has a horizontal asymptote <m>x</m>-axis, so
+          <m>{\lim\limits_{x\rightarrow\infty}\dfrac{x^2+4}{x^7+1}=0}</m>.
+        </p>
+        <p>
+Very similar to the previous case except we flip the fraction, 
+          so now the numerator is tiny compared to the denominator, while 
+          the denominator grows so much faster and gets so much larger.  
+        </p>
+      </solution>
     </task>
     <task workspace="1cm">
       <statement>
@@ -567,6 +936,22 @@
           Any guesses as to why?
         </p>
       </statement>
+      <solution component="S5-1-2-soln">
+        <p>
+          The graph has a horizontal asymptote at <m>y=8</m>, so
+          <m>{\lim\limits_{x\rightarrow\infty}\dfrac{8x^7+x+18}{x^7+1}=8}</m>.
+        </p>
+        <p>
+          The numerator and denominator both have degree <m>7</m>, so they
+          grow at the same rate.  For large <m>x</m> only the leading terms
+          matter, the <m>+x+18</m> doesn't register at large numbers compared to 
+          the <m>8x^8</m>, and similarly the <m>+1</m> is inconsequential compared 
+          to the <m>x^7</m> in the denominator.  So the fraction behaves like
+          <m>\dfrac{8x^7}{x^7}=8</m> at really large numbers.  We 
+          can simplify this as the <m>x^7</m> cancels out, so this behaves 
+          like <m>8</m> when <m>x</m> is large, such as when <m>x\rightarrow \infty</m>.
+        </p>
+      </solution>
     </task>
   </activity>
 

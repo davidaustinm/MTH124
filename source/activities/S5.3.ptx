@@ -1,13 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <handout>
   <title>Section 5.3: Modeling with Polynomials</title>
+  <p>
+    <alert>MTH 124</alert>
+  </p>
 
+<remark>
   <p>
     <ul>
-      <li><p>Volume of a 3D box: length <m>\times</m> width <m>\times</m> height</p></li>
-      <li><p>Surface area of a 3D box: add up the area of each of the 6 sides</p></li>
+      <li><p>Volume of a 3D box =  length <m>\times</m> width <m>\times</m> height</p></li>
+      <li><p>Surface area of a 3D box = add up the area of each of the 6 sides</p></li>
     </ul>
   </p>
+</remark>
+  
 
   <activity>
     <title>Activity 5.3.1</title>
@@ -50,19 +56,32 @@ we encounter that makes it impossible to remove <m>x\times x</m>
     </task>
   </activity>
 
-  <p>
-    <ul>
-      <li><p>Volume of a 3D box: length <m>\times</m> width <m>\times</m> height</p></li>
-      <li><p>Surface area of a 3D box: add up the area of each of the 6 sides</p></li>
-    </ul>
-  </p>
+
 
   <activity>
     <title>Activity 5.3.2</title>
     <introduction>
       <p>According to a shipping company’s regulations, the girth plus the length of a parcel they transport for their lowest rate may not exceed 120
  inches, where by girth we mean the perimeter of one end.</p>
-      <image source="images/5.3.png" width="50%"/>
+      <image width="30%">
+      <shortdescription>
+        A rectangular package.
+      </shortdescription>
+      <prefigure xmlns="https://prefigure.org" label="prefigure-124-5-3">
+      
+        <diagram dimensions="(300,300)" margins="5">
+          <coordinates bbox="(0,0,3,3)">
+            <rectangle lower-left="(0,0)" dimensions="(1,1)" stroke="blue"/>
+            <rectangle lower-left="(2,1.5)" dimensions="(1,1)" stroke="blue"/>
+            <line endpoints="((0,0),(2,1.5))" stroke="blue" dash="4 4"/>
+            <line endpoints="((0,1),(2,2.5))" stroke="blue" />
+            <line endpoints="((1,0),(3,1.5))" stroke="blue"/>
+            <line endpoints="((1,1),(3,2.5))" stroke="blue" />
+
+          </coordinates>
+        </diagram>
+      </prefigure>
+    </image>
       <p>Suppose that we want to ship a parcel that has a square end of width <m>x</m>
  and an overall length of <m>y</m>,
  both measured in inches.</p>
@@ -103,12 +122,14 @@ we encounter that makes it impossible to remove <m>x\times x</m>
     </task>
   </activity>
 
+<remark>
   <p>
     <ul>
-      <li><p>Volume of a cylinder: <m>\pi r^2 h</m></p></li>
-      <li><p>Surface area of a cylinder: <m>2\pi r^2 + 2\pi r h</m></p></li>
+      <li><p>Volume of a cylinder = <m>\pi r^2 h</m></p></li>
+      <li><p>Surface area of a cylinder = <m>2\pi r^2 + 2\pi r h</m></p></li>
     </ul>
   </p>
+  </remark>
 
   <activity>
     <title>Activity 5.3.3</title>
@@ -148,11 +169,11 @@ Let the cylindrical can have base radius <m>r</m>
     </task>
   </activity>
 
-  <activity>
+  <!--<activity>
     <title>Activity</title>
     <statement>
       <p>The Heat Index combines the temperature of the air and the relative humidity to determine how hot it feels, that is, what humans would perceive as the temperature.</p>
     </statement>
-  </activity>
+  </activity>-->
 
 </handout>
