@@ -1780,7 +1780,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Section 5.1 - 5.2: Power Functions, Polynomials, Infinity, Limits",
-  "body": " Section 5.1 - 5.2: Power Functions, Polynomials, Infinity, Limits   MTH 124    Definition 5.1.5   A function of the form where is any real number is a power function .    Negative powers    Activity 5.1.4. Power functions with negative powers   Point your browser to the Desmos worksheet at gvsu.edu\/s\/0zv . In what follows, we explore the behavior of power functions of the form where .     Press the play button next to the slider labeled n. Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , ..., graphed at once. On the interval , how do the graphs of and ?      How do your answers change on the interval ?      Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to and . Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Explain what happens to for as .      Definition 5.1.3.   Limit Notation.   the limit of as goes to infinity is .  ** If doesn’t increase without bound, doesn’t decrease without bound, and doesn’t approach a single value as , we say that does not have a limit as .    So the last problem can be written as .   Activity 5.1.3. Power functions with positive integer powers   Point your browser to the Desmos worksheet at gvsu.edu\/s\/0zu . In what follows, we explore the behavior of power functions of the form where .     Press the play button next to the slider labeled \"n.\" Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , ..., graphed at once. On the interval , how do the graphs of and compare?      Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to and . Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , ..., graphed at once. On the interval , how do the graphs of and compare?      What is for ?      What happens to for ?      Definition 5.2.1   Polynomial of degree     coefficients  terms  degree  zeros\/roots  turning points           degree:    coefficient of :    coefficient of :    coefficient of :              zeros\/roots:    turning points:       Factored form of polynomials  If we have a degree polynomial with real roots\/zeros , then for some we can write since:     Activity 5.2.2   By experimenting with coefficients in Desmos, find a formula for a polynomial function that has the stated properties, or explain why no such polynomial exists. (If you enter in Desmos, you’ll get prompted to add sliders that make it easy to explore a degree polynomial.)     A polynomial of degree 5 with exactly 3 real zeros, 4 turning points, and such that and .      A polynomial of degree 4 with exactly 4 real zeros, 3 turning points, and such that and .      A polynomial of degree 6 with exactly 2 real zeros, 3 turning points, and such that and .      A polynomial of degree 5 with exactly 5 real zeros, 3 turning points, and such that and .      Activity 5.2.3   Consider the polynomial function given by     What is the degree of ? How can you tell without fully expanding the factored form of the function?      What is the end behavior of ? That is, what are and ? How can you tell without fully expanding the factored form of the function?      What can you always say about the sign of the factor ? (Positive, negative, either, can you tell?)      What are the zeros of the polynomial ?       Without using a graphing utility, draw what you think the graph of might look like, making sure your graph has the correct zeros and the correct end behavior. (Make an educated guess.)      Use a graphing utility to check your earlier work. What is challenging or misleading when using technology to graph ?      Multiplicities (as a class)  Look at the zeros for each of the following polynomials. Are they each the same degree?    The graph of a polynomial of degree 4.    f(x)=(x+1)*x*(x-1)*(x-2)     m(x)=(x+1) x (x-1) (x-2)       The graph of a polynomial of degree 4.    f(x)=(x+1)*x^2*(x-1)     m(x)=x^2 (x-1) (x+1)         The graph of a polynomial of degree 4.    f(x)=x^2*(x-1)^2     m(x)=x^2 (x-1)^2       The graph of a polynomial of degree 4.    f(x)=x^3*(x-1)     m(x)=x^3 (x-1)             The graph of a polynomial.    f(x)=1\/24000 *(x+3)*(x-4)^2*(x-10)^3      4    10    -3    -2       Find a possible polynomial that would fit this graph.       Activity 5.2.4. Multiplicities   For each of the following prompts, try to determine a formula for a polynomial that satisfies the given criteria. If no such polynomial exists, explain why.     A polynomial of degree whose zeros are (multiplicity 3), (multiplicity 2), (multiplicity 4), and (multiplicity 1), and satisfies . What can you say about the values of and ?      A polynomial of degree 9 that satisfies and has the graph shown in the figure below. Assume that all of the zeros of are shown in the figure.   The graph of a polynomial.    f(x)=-2\/768000 *(x+8)^2*(x+4)^3*(x-1)*(x-5)^2*(x-7.5)              A polynomial of degree 10 that satisfies and has the graph shown in the figure in part (b). Assume that all of the zeros of are shown in the figure.      A polynomial of degree 11 that satisfies and has the graph shown in the figure in part (b). Assume that all of the zeros of are shown in the figure.       (If time:). Infinity is a concept, and it can behave oddly. Let's look at three different versions of and we will get three very different results.     Quick task first, fill in:                  The first comparison: graph and use the graph to find . Any guesses as to why this is the limit?      The second comparison: graph and use the graph to find . Any guesses as to why?      The third comparison: note that as well. Graph and use the graph to find . Any guesses as to why?     "
+  "body": " Section 5.1 - 5.2: Power Functions, Polynomials, Infinity, Limits   MTH 124    Definition 5.1.5   A function of the form where is any real number is a power function .    Negative powers    Activity 5.1.4. Power functions with negative powers   Point your browser to the Desmos worksheet at gvsu.edu\/s\/0zv . In what follows, we explore the behavior of power functions of the form where .     Press the play button next to the slider labeled n. Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , ..., graphed at once. On the interval , how do the graphs of and ?      How do your answers change on the interval ?      Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to and . Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Explain what happens to for as .      Definition 5.1.3.   Limit Notation.   the limit of as goes to infinity is .  ** If doesn’t increase without bound, doesn’t decrease without bound, and doesn’t approach a single value as , we say that does not have a limit as .    So the last problem can be written as .   Activity 5.1.3. Power functions with positive integer powers   Point your browser to the Desmos worksheet at gvsu.edu\/s\/0zu . In what follows, we explore the behavior of power functions of the form where .     Press the play button next to the slider labeled \"n.\" Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , ..., graphed at once. On the interval , how do the graphs of and compare?      Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to and . Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , ..., graphed at once. On the interval , how do the graphs of and compare?      What is for ?      What happens to for ?      Definition 5.2.1   Polynomial of degree     coefficients  terms  degree  zeros\/roots  turning points            degree:    coefficient of :    coefficient of :    coefficient of :              zeros\/roots:    turning points:        Factored form of polynomials  If we have a degree polynomial with real roots\/zeros , then for some we can write since:     Activity 5.2.2   By experimenting with coefficients in Desmos, find a formula for a polynomial function that has the stated properties, or explain why no such polynomial exists. (If you enter in Desmos, you’ll get prompted to add sliders that make it easy to explore a degree polynomial.)     A polynomial of degree 5 with exactly 3 real zeros, 4 turning points, and such that and .      A polynomial of degree 4 with exactly 4 real zeros, 3 turning points, and such that and .      A polynomial of degree 6 with exactly 2 real zeros, 3 turning points, and such that and .      A polynomial of degree 5 with exactly 5 real zeros, 3 turning points, and such that and .      Activity 5.2.3   Consider the polynomial function given by     What is the degree of ? How can you tell without fully expanding the factored form of the function?      What is the end behavior of ? That is, what are and ? How can you tell without fully expanding the factored form of the function?      What can you always say about the sign of the factor ? (Positive, negative, either, can you tell?)      What are the zeros of the polynomial ?       Without using a graphing utility, draw what you think the graph of might look like, making sure your graph has the correct zeros and the correct end behavior. (Make an educated guess.)      Use a graphing utility to check your earlier work. What is challenging or misleading when using technology to graph ?      Multiplicities (as a class)  Look at the zeros for each of the following polynomials. Are they each the same degree?    The graph of a polynomial of degree 4.    f(x)=(x+1)*x*(x-1)*(x-2)     m(x)=(x+1) x (x-1) (x-2)       The graph of a polynomial of degree 4.    f(x)=(x+1)*x^2*(x-1)     m(x)=x^2 (x-1) (x+1)         The graph of a polynomial of degree 4.    f(x)=x^2*(x-1)^2     m(x)=x^2 (x-1)^2       The graph of a polynomial of degree 4.    f(x)=x^3*(x-1)     m(x)=x^3 (x-1)              The graph of a polynomial.    f(x)=1\/24000 *(x+3)*(x-4)^2*(x-10)^3      4    10    -3    -2       Find a possible polynomial that would fit this graph.        Activity 5.2.4. Multiplicities   For each of the following prompts, try to determine a formula for a polynomial that satisfies the given criteria. If no such polynomial exists, explain why.     A polynomial of degree whose zeros are (multiplicity 3), (multiplicity 2), (multiplicity 4), and (multiplicity 1), and satisfies . What can you say about the values of and ?      A polynomial of degree 9 that satisfies and has the graph shown in the figure below. Assume that all of the zeros of are shown in the figure.   The graph of a polynomial.    f(x)=-2\/768000 *(x+8)^2*(x+4)^3*(x-1)*(x-5)^2*(x-7.5)              A polynomial of degree 10 that satisfies and has the graph shown in the figure in part (b). Assume that all of the zeros of are shown in the figure.      A polynomial of degree 11 that satisfies and has the graph shown in the figure in part (b). Assume that all of the zeros of are shown in the figure.       (If time:). Infinity is a concept, and it can behave oddly. Let's look at three different versions of and we will get three very different results.     Quick task first, fill in:                  The first comparison: graph and use the graph to find . Any guesses as to why this is the limit?      The second comparison: graph and use the graph to find . Any guesses as to why?      The third comparison: note that as well. Graph and use the graph to find . Any guesses as to why?     "
 },
 {
   "id": "activities-34-3",
@@ -1843,7 +1843,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "149",
   "title": "",
-  "body": "     degree:    coefficient of :    coefficient of :    coefficient of :              zeros\/roots:    turning points:     "
+  "body": "      degree:    coefficient of :    coefficient of :    coefficient of :              zeros\/roots:    turning points:      "
 },
 {
   "id": "activities-34-12",
@@ -1870,7 +1870,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "152",
   "title": "",
-  "body": "   The graph of a polynomial.    f(x)=1\/24000 *(x+3)*(x-4)^2*(x-10)^3      4    10    -3    -2       Find a possible polynomial that would fit this graph.     "
+  "body": "    The graph of a polynomial.    f(x)=1\/24000 *(x+3)*(x-4)^2*(x-10)^3      4    10    -3    -2       Find a possible polynomial that would fit this graph.      "
 },
 {
   "id": "activities-34-16",
@@ -1897,75 +1897,75 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Section 5.1: Infinity, Limits, Power Functions",
-  "body": " Section 5.1: Infinity, Limits, Power Functions  Infinity & Limits   Definition 5.1.3.   Limit Notation.   the limit of as goes to infinity is .  ** If doesn’t increase without bound, doesn’t decrease without bound, and doesn’t approach a single value as , we say that does not have a limit as .     Activity 5.1.1   Complete each of the following statements with an appropriate number or the symbols or . Do your best to do so without using a graphing utility; instead use your understanding of the function’s graph.     As ,  .      As ,  .      As ,  .      As ,  .      As ,  .      As ,  .      As ,  .      Activity 5.1.2   Complete the table by entering , , , or no limit as appropriate to identify the function behavior as (increases without bound) or as (decreases without bound). As much as possible, try to do it without a graphing utility.   Power Functions     Definition 5.1.5   A function of the form where is any real number is a power function .     Activity 5.1.3. Power functions with positive integer powers   Point your browser to the Desmos worksheet at gvsu.edu\/s\/0zu . In what follows, we explore the behavior of power functions of the form where .     Press the ``play” button next to the slider labeled ``n.” Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , \\ldots, graphed at once. On the interval , how do the graphs of and compare if ?      Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to and . Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , \\ldots, graphed at once. On the interval , how do the graphs of and compare if ?     Negative powers    Activity 5.1.4. Power functions with negative powers   Point your browser to the Desmos worksheet at gvsu.edu\/s\/0zv . In what follows, we explore the behavior of power functions of the form where .     Press the ``play” button next to the slider labeled ``n.” Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , \\ldots, graphed at once. On the interval , how do the graphs of and compare if ? (Be careful with negative numbers here: e.g., .)      How do your answers change on the interval ?      Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to and . Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Explain why for any choice of .  Practice finding limits (can you try it first without graphing?)                                                        You hopefully noticed both and as . Graph , and use the graph to find . Any guesses why this is the limit? (Hint: look at the graph of and the graph of separately.)      Graph , what does it approach as ? Any guesses why?      Both and as . Graph and use it to determine . Any guesses why this is the limit?     ** Infinities are weird!  "
+  "body": " Section 5.1: Infinity, Limits, Power Functions   MTH 124   Infinity & Limits   Definition 5.1.3.   Limit Notation.   the limit of as goes to infinity is .  ** If doesn’t increase without bound, doesn’t decrease without bound, and doesn’t approach a single value as , we say that does not have a limit as .     Activity 5.1.1   Complete each of the following statements with an appropriate number or the symbols or . Do your best to do so without using a graphing utility; instead use your understanding of the function’s graph.     As ,  .      As ,  .      As ,  .      As ,  .      As ,  .      As ,  .      As ,  .      Activity 5.1.2   Complete the table by entering , , , or no limit as appropriate to identify the function behavior as (increases without bound) or as (decreases without bound). As much as possible, try to do it without a graphing utility.   Power Functions     Definition 5.1.5   A function of the form where is any real number is a power function .     Activity 5.1.3. Power functions with positive integer powers   Point your browser to the Desmos worksheet at gvsu.edu\/s\/0zu . In what follows, we explore the behavior of power functions of the form where .     Press the ``play” button next to the slider labeled ``n.” Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , \\ldots, graphed at once. On the interval , how do the graphs of and compare if ?      Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to and . Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , \\ldots, graphed at once. On the interval , how do the graphs of and compare if ?     Negative powers    Activity 5.1.4. Power functions with negative powers   Point your browser to the Desmos worksheet at gvsu.edu\/s\/0zv . In what follows, we explore the behavior of power functions of the form where .     Press the ``play” button next to the slider labeled ``n.” Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , \\ldots, graphed at once. On the interval , how do the graphs of and compare if ? (Be careful with negative numbers here: e.g., .)      How do your answers change on the interval ?      Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to and . Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Explain why for any choice of .  Practice finding limits (can you try it first without graphing?)                                                        You hopefully noticed both and as . Graph , and use the graph to find . Any guesses why this is the limit? (Hint: look at the graph of and the graph of separately.)      Graph , what does it approach as ? Any guesses why?      Both and as . Graph and use it to determine . Any guesses why this is the limit?     ** Infinities are weird!  "
 },
 {
-  "id": "activities-35-2",
+  "id": "activities-35-3",
   "level": "2",
-  "url": "activities-35.html#activities-35-2",
+  "url": "activities-35.html#activities-35-3",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "Infinity & Limits "
 },
 {
-  "id": "activities-35-3",
+  "id": "activities-35-4",
   "level": "2",
-  "url": "activities-35.html#activities-35-3",
+  "url": "activities-35.html#activities-35-4",
   "type": "Definition",
   "number": "155",
   "title": "Definition 5.1.3..",
   "body": " Definition 5.1.3.   Limit Notation.   the limit of as goes to infinity is .  ** If doesn’t increase without bound, doesn’t decrease without bound, and doesn’t approach a single value as , we say that does not have a limit as .   "
 },
 {
-  "id": "activities-35-4",
+  "id": "activities-35-5",
   "level": "2",
-  "url": "activities-35.html#activities-35-4",
+  "url": "activities-35.html#activities-35-5",
   "type": "Activity",
   "number": "156",
   "title": "Activity 5.1.1.",
   "body": " Activity 5.1.1   Complete each of the following statements with an appropriate number or the symbols or . Do your best to do so without using a graphing utility; instead use your understanding of the function’s graph.     As ,  .      As ,  .      As ,  .      As ,  .      As ,  .      As ,  .      As ,  .    "
 },
 {
-  "id": "activities-35-5",
+  "id": "activities-35-6",
   "level": "2",
-  "url": "activities-35.html#activities-35-5",
+  "url": "activities-35.html#activities-35-6",
   "type": "Activity",
   "number": "157",
   "title": "Activity 5.1.2.",
   "body": " Activity 5.1.2   Complete the table by entering , , , or no limit as appropriate to identify the function behavior as (increases without bound) or as (decreases without bound). As much as possible, try to do it without a graphing utility.   Power Functions   "
 },
 {
-  "id": "activities-35-6",
+  "id": "activities-35-7",
   "level": "2",
-  "url": "activities-35.html#activities-35-6",
+  "url": "activities-35.html#activities-35-7",
   "type": "Definition",
   "number": "158",
   "title": "Definition 5.1.5.",
   "body": " Definition 5.1.5   A function of the form where is any real number is a power function .   "
 },
 {
-  "id": "activities-35-7",
+  "id": "activities-35-8",
   "level": "2",
-  "url": "activities-35.html#activities-35-7",
+  "url": "activities-35.html#activities-35-8",
   "type": "Activity",
   "number": "159",
   "title": "Activity 5.1.3. Power functions with positive integer powers.",
   "body": " Activity 5.1.3. Power functions with positive integer powers   Point your browser to the Desmos worksheet at gvsu.edu\/s\/0zu . In what follows, we explore the behavior of power functions of the form where .     Press the ``play” button next to the slider labeled ``n.” Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , \\ldots, graphed at once. On the interval , how do the graphs of and compare if ?      Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to and . Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.      Click the icons next to each of the following 8 functions so that you can see all of , , , \\ldots, graphed at once. On the interval , how do the graphs of and compare if ?    "
 },
 {
-  "id": "activities-35-8",
+  "id": "activities-35-9",
   "level": "2",
-  "url": "activities-35.html#activities-35-8",
+  "url": "activities-35.html#activities-35-9",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "Negative powers "
 },
 {
-  "id": "activities-35-9",
+  "id": "activities-35-10",
   "level": "2",
-  "url": "activities-35.html#activities-35-9",
+  "url": "activities-35.html#activities-35-10",
   "type": "Activity",
   "number": "160",
   "title": "Activity 5.1.4. Power functions with negative powers.",
@@ -1978,48 +1978,48 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Section 5.2: Polynomials",
-  "body": " Section 5.2: Polynomials   Definition 5.2.1   Polynomial of degree     coefficients  terms  degree  zeros\/roots  turning points      ex:  Factored form:  Sign Chart Example as a Class: , with .   Activity 5.2.2   By experimenting with coefficients in Desmos, find a formula for a polynomial function that has the stated properties, or explain why no such polynomial exists. (If you enter in Desmos, you’ll get prompted to add sliders that make it easy to explore a degree polynomial.)     A polynomial of degree 5 with exactly 3 real zeros, 4 turning points, and such that and .      A polynomial of degree 4 with exactly 4 real zeros, 3 turning points, and such that and .      A polynomial of degree 6 with exactly 2 real zeros, 3 turning points, and such that and .      A polynomial of degree 5 with exactly 5 real zeros, 3 turning points, and such that and .      Activity 5.2.3   Consider the polynomial function given by     What is the degree of ? How can you tell without fully expanding the factored form of the function?      What can you always say about the sign of the factor ? (Positive, negative, either, can you tell?)      What are the zeros of the polynomial ?      Construct a sign chart for by using the zeros you identified in (c) and then analyzing the sign of each factor of .      Without using a graphing utility, construct an approximate graph of that has the zeros of carefully labeled on the -axis.      Use a graphing utility to check your earlier work. What is challenging or misleading when using technology to graph ?     Multiplicities (as a class)       Activity 5.2.4. Multiplicities   For each of the following prompts, try to determine a formula for a polynomial that satisfies the given criteria. If no such polynomial exists, explain why.     A polynomial of degree whose zeros are (multiplicity 3), (multiplicity 2), (multiplicity 4), and (multiplicity 1), and satisfies . What can you say about the values of and ?      A polynomial of degree 9 that satisfies and has the graph shown in the figure below. Assume that all of the zeros of are shown in the figure.       A polynomial of degree 8 with 3 distinct real zeros (possibly of different multiplicities) such that has the sign chart in below and satisfies .       A polynomial of degree 9 with 3 distinct real zeros (possibly of different multiplicities) such that satisfies the sign chart in part (c) and satisfies .      A polynomial of degree 11 that satisfies and has the graph shown in the figure in part (b). Assume that all of the zeros of are shown in the figure.     "
+  "body": " Section 5.2: Polynomials   MTH 124    Definition 5.2.1   Polynomial of degree     coefficients  terms  degree  zeros\/roots  turning points      ex:  Factored form:  Sign Chart Example as a Class: , with .   Activity 5.2.2   By experimenting with coefficients in Desmos, find a formula for a polynomial function that has the stated properties, or explain why no such polynomial exists. (If you enter in Desmos, you’ll get prompted to add sliders that make it easy to explore a degree polynomial.)     A polynomial of degree 5 with exactly 3 real zeros, 4 turning points, and such that and .      A polynomial of degree 4 with exactly 4 real zeros, 3 turning points, and such that and .      A polynomial of degree 6 with exactly 2 real zeros, 3 turning points, and such that and .      A polynomial of degree 5 with exactly 5 real zeros, 3 turning points, and such that and .      Activity 5.2.3   Consider the polynomial function given by     What is the degree of ? How can you tell without fully expanding the factored form of the function?      What can you always say about the sign of the factor ? (Positive, negative, either, can you tell?)      What are the zeros of the polynomial ?      Construct a sign chart for by using the zeros you identified in (c) and then analyzing the sign of each factor of .      Without using a graphing utility, construct an approximate graph of that has the zeros of carefully labeled on the -axis.      Use a graphing utility to check your earlier work. What is challenging or misleading when using technology to graph ?     Multiplicities (as a class)       Activity 5.2.4. Multiplicities   For each of the following prompts, try to determine a formula for a polynomial that satisfies the given criteria. If no such polynomial exists, explain why.     A polynomial of degree whose zeros are (multiplicity 3), (multiplicity 2), (multiplicity 4), and (multiplicity 1), and satisfies . What can you say about the values of and ?      A polynomial of degree 9 that satisfies and has the graph shown in the figure below. Assume that all of the zeros of are shown in the figure.       A polynomial of degree 8 with 3 distinct real zeros (possibly of different multiplicities) such that has the sign chart in below and satisfies .       A polynomial of degree 9 with 3 distinct real zeros (possibly of different multiplicities) such that satisfies the sign chart in part (c) and satisfies .      A polynomial of degree 11 that satisfies and has the graph shown in the figure in part (b). Assume that all of the zeros of are shown in the figure.     "
 },
 {
-  "id": "activities-36-2",
+  "id": "activities-36-3",
   "level": "2",
-  "url": "activities-36.html#activities-36-2",
+  "url": "activities-36.html#activities-36-3",
   "type": "Definition",
   "number": "161",
   "title": "Definition 5.2.1.",
   "body": " Definition 5.2.1   Polynomial of degree     coefficients  terms  degree  zeros\/roots  turning points     "
 },
 {
-  "id": "activities-36-6",
+  "id": "activities-36-7",
   "level": "2",
-  "url": "activities-36.html#activities-36-6",
+  "url": "activities-36.html#activities-36-7",
   "type": "Activity",
   "number": "162",
   "title": "Activity 5.2.2.",
   "body": " Activity 5.2.2   By experimenting with coefficients in Desmos, find a formula for a polynomial function that has the stated properties, or explain why no such polynomial exists. (If you enter in Desmos, you’ll get prompted to add sliders that make it easy to explore a degree polynomial.)     A polynomial of degree 5 with exactly 3 real zeros, 4 turning points, and such that and .      A polynomial of degree 4 with exactly 4 real zeros, 3 turning points, and such that and .      A polynomial of degree 6 with exactly 2 real zeros, 3 turning points, and such that and .      A polynomial of degree 5 with exactly 5 real zeros, 3 turning points, and such that and .    "
 },
 {
-  "id": "activities-36-7",
+  "id": "activities-36-8",
   "level": "2",
-  "url": "activities-36.html#activities-36-7",
+  "url": "activities-36.html#activities-36-8",
   "type": "Activity",
   "number": "163",
   "title": "Activity 5.2.3.",
   "body": " Activity 5.2.3   Consider the polynomial function given by     What is the degree of ? How can you tell without fully expanding the factored form of the function?      What can you always say about the sign of the factor ? (Positive, negative, either, can you tell?)      What are the zeros of the polynomial ?      Construct a sign chart for by using the zeros you identified in (c) and then analyzing the sign of each factor of .      Without using a graphing utility, construct an approximate graph of that has the zeros of carefully labeled on the -axis.      Use a graphing utility to check your earlier work. What is challenging or misleading when using technology to graph ?    "
 },
 {
-  "id": "activities-36-8",
+  "id": "activities-36-9",
   "level": "2",
-  "url": "activities-36.html#activities-36-8",
+  "url": "activities-36.html#activities-36-9",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "Multiplicities "
 },
 {
-  "id": "activities-36-13",
+  "id": "activities-36-14",
   "level": "2",
-  "url": "activities-36.html#activities-36-13",
+  "url": "activities-36.html#activities-36-14",
   "type": "Activity",
   "number": "164",
   "title": "Activity 5.2.4. Multiplicities.",
@@ -2032,14 +2032,23 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Section 5.3: Modeling with Polynomials",
-  "body": " Section 5.3: Modeling with Polynomials    Volume of a 3D box: length width height  Surface area of a 3D box: add up the area of each of the 6 sides     Activity 5.3.1   A piece of cardboard that is (each measured in inches) is being made into a box without a top. To do so, squares are cut from each corner of the cardboard and the remaining sides are folded up.     Let be the side length of the squares being cut from the corners of the cardboard. Draw a labeled diagram that shows the given information and the variable being used.      Determine a formula for the function whose output is the volume of the box that results from a square of size being cut from each corner of the cardboard.      What familiar kind of function is ?      If we start with a small positive value for and let that value get larger and larger, what is the first value of we encounter that makes it impossible to remove squares from the cardboard and still form a box?      What are the zeros of ? What is the domain of the model in the context of the rectangular box?       Volume of a 3D box: length width height  Surface area of a 3D box: add up the area of each of the 6 sides     Activity 5.3.2   According to a shipping company’s regulations, the girth plus the length of a parcel they transport for their lowest rate may not exceed 120 inches, where by girth we mean the perimeter of one end.   Suppose that we want to ship a parcel that has a square end of width and an overall length of , both measured in inches.     Label the provided picture, using for the length of each side of the square end, and for the other edge of the package.      How does the length plus girth of 120 inches result in an equation (often called a constraint equation) that relates and ? Explain, and state the equation.      Solve the equation you found in (b) for one of the variables present.      Hence determine the volume, , of the package as a function of a single variable.      What is the domain of the function in the context of the physical setting of this problem? (Hint: neither nor can equal 0.)       Volume of a cylinder:  Surface area of a cylinder:     Activity 5.3.3   Suppose that we want to construct a cylindrical can using square inches of material for the surface of the can. In this context, how does the can’s volume depend on the radius we choose? Let the cylindrical can have base radius and height .     Use the formula for the surface area of a cylinder and the given constraint that the can’s surface area is 60 square inches to write an equation that connects the radius and height .      Solve the equation you found in (a) for in terms of .      Recall that the volume of a cylinder is . Use your work in (b) to write as a function of the single variable ; simplify the formula as much as possible.      What is the domain of the function in the context of the physical setting of this problem? (Hint: how does the constraint on surface area provide an upper bound for the value of ? Think about the maximum area that can be allocated to the top and bottom of the can.)      Activity   The Heat Index combines the temperature of the air and the relative humidity to determine how hot it feels, that is, what humans would perceive as the temperature.    "
+  "body": " Section 5.3: Modeling with Polynomials   MTH 124      Volume of a 3D box = length width height  Surface area of a 3D box = add up the area of each of the 6 sides      Activity 5.3.1   A piece of cardboard that is (each measured in inches) is being made into a box without a top. To do so, squares are cut from each corner of the cardboard and the remaining sides are folded up.     Let be the side length of the squares being cut from the corners of the cardboard. Draw a labeled diagram that shows the given information and the variable being used.      Determine a formula for the function whose output is the volume of the box that results from a square of size being cut from each corner of the cardboard.      What familiar kind of function is ?      If we start with a small positive value for and let that value get larger and larger, what is the first value of we encounter that makes it impossible to remove squares from the cardboard and still form a box?      What are the zeros of ? What is the domain of the model in the context of the rectangular box?      Activity 5.3.2   According to a shipping company’s regulations, the girth plus the length of a parcel they transport for their lowest rate may not exceed 120 inches, where by girth we mean the perimeter of one end.   A rectangular package.               Suppose that we want to ship a parcel that has a square end of width and an overall length of , both measured in inches.     Label the provided picture, using for the length of each side of the square end, and for the other edge of the package.      How does the length plus girth of 120 inches result in an equation (often called a constraint equation) that relates and ? Explain, and state the equation.      Solve the equation you found in (b) for one of the variables present.      Hence determine the volume, , of the package as a function of a single variable.      What is the domain of the function in the context of the physical setting of this problem? (Hint: neither nor can equal 0.)        Volume of a cylinder =  Surface area of a cylinder =      Activity 5.3.3   Suppose that we want to construct a cylindrical can using square inches of material for the surface of the can. In this context, how does the can’s volume depend on the radius we choose? Let the cylindrical can have base radius and height .     Use the formula for the surface area of a cylinder and the given constraint that the can’s surface area is 60 square inches to write an equation that connects the radius and height .      Solve the equation you found in (a) for in terms of .      Recall that the volume of a cylinder is . Use your work in (b) to write as a function of the single variable ; simplify the formula as much as possible.      What is the domain of the function in the context of the physical setting of this problem? (Hint: how does the constraint on surface area provide an upper bound for the value of ? Think about the maximum area that can be allocated to the top and bottom of the can.)      "
 },
 {
   "id": "activities-37-3",
   "level": "2",
   "url": "activities-37.html#activities-37-3",
-  "type": "Activity",
+  "type": "Remark",
   "number": "165",
+  "title": "",
+  "body": "   Volume of a 3D box = length width height  Surface area of a 3D box = add up the area of each of the 6 sides    "
+},
+{
+  "id": "activities-37-4",
+  "level": "2",
+  "url": "activities-37.html#activities-37-4",
+  "type": "Activity",
+  "number": "166",
   "title": "Activity 5.3.1.",
   "body": " Activity 5.3.1   A piece of cardboard that is (each measured in inches) is being made into a box without a top. To do so, squares are cut from each corner of the cardboard and the remaining sides are folded up.     Let be the side length of the squares being cut from the corners of the cardboard. Draw a labeled diagram that shows the given information and the variable being used.      Determine a formula for the function whose output is the volume of the box that results from a square of size being cut from each corner of the cardboard.      What familiar kind of function is ?      If we start with a small positive value for and let that value get larger and larger, what is the first value of we encounter that makes it impossible to remove squares from the cardboard and still form a box?      What are the zeros of ? What is the domain of the model in the context of the rectangular box?    "
 },
@@ -2048,27 +2057,27 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "activities-37.html#activities-37-5",
   "type": "Activity",
-  "number": "166",
+  "number": "167",
   "title": "Activity 5.3.2.",
-  "body": " Activity 5.3.2   According to a shipping company’s regulations, the girth plus the length of a parcel they transport for their lowest rate may not exceed 120 inches, where by girth we mean the perimeter of one end.   Suppose that we want to ship a parcel that has a square end of width and an overall length of , both measured in inches.     Label the provided picture, using for the length of each side of the square end, and for the other edge of the package.      How does the length plus girth of 120 inches result in an equation (often called a constraint equation) that relates and ? Explain, and state the equation.      Solve the equation you found in (b) for one of the variables present.      Hence determine the volume, , of the package as a function of a single variable.      What is the domain of the function in the context of the physical setting of this problem? (Hint: neither nor can equal 0.)    "
+  "body": " Activity 5.3.2   According to a shipping company’s regulations, the girth plus the length of a parcel they transport for their lowest rate may not exceed 120 inches, where by girth we mean the perimeter of one end.   A rectangular package.               Suppose that we want to ship a parcel that has a square end of width and an overall length of , both measured in inches.     Label the provided picture, using for the length of each side of the square end, and for the other edge of the package.      How does the length plus girth of 120 inches result in an equation (often called a constraint equation) that relates and ? Explain, and state the equation.      Solve the equation you found in (b) for one of the variables present.      Hence determine the volume, , of the package as a function of a single variable.      What is the domain of the function in the context of the physical setting of this problem? (Hint: neither nor can equal 0.)    "
+},
+{
+  "id": "activities-37-6",
+  "level": "2",
+  "url": "activities-37.html#activities-37-6",
+  "type": "Remark",
+  "number": "168",
+  "title": "",
+  "body": "   Volume of a cylinder =  Surface area of a cylinder =    "
 },
 {
   "id": "activities-37-7",
   "level": "2",
   "url": "activities-37.html#activities-37-7",
   "type": "Activity",
-  "number": "167",
+  "number": "169",
   "title": "Activity 5.3.3.",
   "body": " Activity 5.3.3   Suppose that we want to construct a cylindrical can using square inches of material for the surface of the can. In this context, how does the can’s volume depend on the radius we choose? Let the cylindrical can have base radius and height .     Use the formula for the surface area of a cylinder and the given constraint that the can’s surface area is 60 square inches to write an equation that connects the radius and height .      Solve the equation you found in (a) for in terms of .      Recall that the volume of a cylinder is . Use your work in (b) to write as a function of the single variable ; simplify the formula as much as possible.      What is the domain of the function in the context of the physical setting of this problem? (Hint: how does the constraint on surface area provide an upper bound for the value of ? Think about the maximum area that can be allocated to the top and bottom of the can.)    "
-},
-{
-  "id": "activities-37-8",
-  "level": "2",
-  "url": "activities-37.html#activities-37-8",
-  "type": "Activity",
-  "number": "168",
-  "title": "Activity.",
-  "body": " Activity   The Heat Index combines the temperature of the air and the relative humidity to determine how hot it feels, that is, what humans would perceive as the temperature.   "
 },
 {
   "id": "activities-38",

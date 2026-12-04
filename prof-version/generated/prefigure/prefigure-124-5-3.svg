@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="prefigure-124-5-3-figure" width="310" height="310" viewBox="0 0 310 310">
+  <defs>
+    <clipPath id="prefigure-124-5-3-__clipPath-0">
+      <rect x="5.0" y="5.0" width="300.0" height="300.0"/>
+    </clipPath>
+    <clipPath id="prefigure-124-5-3-__clipPath-1">
+      <rect x="5.0" y="5.0" width="300.0" height="300.0"/>
+    </clipPath>
+  </defs>
+  <path id="prefigure-124-5-3-__path-0" d="M 5.0 305.0 L 105.0 305.0 L 105.0 205.0 L 5.0 205.0 Z" stroke="blue" stroke-width="2" fill="none"/>
+  <path id="prefigure-124-5-3-__path-1" d="M 205.0 155.0 L 305.0 155.0 L 305.0 55.0 L 205.0 55.0 Z" stroke="blue" stroke-width="2" fill="none"/>
+  <line id="prefigure-124-5-3-__line-0" x1="5.0" y1="305.0" x2="205.0" y2="155.0" stroke="blue" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+  <line id="prefigure-124-5-3-__line-1" x1="5.0" y1="205.0" x2="205.0" y2="55.0" stroke="blue" stroke-width="2" fill="none"/>
+  <line id="prefigure-124-5-3-__line-2" x1="105.0" y1="305.0" x2="305.0" y2="155.0" stroke="blue" stroke-width="2" fill="none"/>
+  <line id="prefigure-124-5-3-__line-3" x1="105.0" y1="205.0" x2="305.0" y2="55.0" stroke="blue" stroke-width="2" fill="none"/>
+</svg>
