@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<handout>
+  <title>What Do You Think I Will Ask You on the Final Exam?</title>
+  
+
+<p>
+  <alert>MTH 124</alert>
+</p>
+
+
+
+<activity workspace="2in">
+  <statement>
+    <p>
+      As a table, decide what you think are the most important parts of this class. 
+  You can use the list of sections we covered at the back of the What To Expect document, 
+  as well as homework or target questions as inspiration.
+    </p>
+  </statement>
+</activity>
+
+<activity>
+  <introduction>
+    <p>
+        Pick some of the important content you choose above.  Write questions you think
+  could appear on the final exam. What do you think I might ask you? (Can you also solve them?)
+  An example is done for you, choose a few others and make your own questions.  Take as much room 
+  as you need.
+    </p>
+  </introduction>
+  <task workspace="2in">
+    <statement>
+      <p>
+        Example: Finding missing information in right triangles could be important.  Here's a question
+        that one could ask.  Context: you're putting up a tree swing and need a ladder to climb to the 
+        top of the tree to hang the swing.  The only ladder you have is 12 feet long.
+        The safe climbing angle for a ladder is approximately <m>75^\circ</m>,
+        that is the angle the ladder makes with the ground must be at most <m>75^\circ</m>.  
+        Some questions you can ask:
+        <ul>
+          <li>
+            <p>
+              What's the height of the highest branch in which can you safely hang the tree swing?
+            </p>
+          </li>
+          <li>
+            <p>
+              How far from the bottom of the tree is the base of the ladder in that case?
+            </p>
+          </li>
+          <li>
+            <p>
+              Say that the branch you want to hang the swing from is 10 feet off the ground. 
+              What angle would the ladder make with the ground?  Is that considered safe?
+            </p>
+          </li>
+        </ul>
+      </p>
+    </statement>
+  </task>
+  <task workspace="2in">
+    <statement>
+      <p>
+        
+      </p>
+    </statement>
+  </task>
+   <task workspace="2in">
+    <statement>
+      <p>
+        
+      </p>
+    </statement>
+  </task>
+   <task workspace="2in">
+    <statement>
+      <p>
+        
+      </p>
+    </statement>
+  </task>
+   <task workspace="2in">
+    <statement>
+      <p>
+        
+      </p>
+    </statement>
+  </task>
+   <task workspace="2in">
+    <statement>
+      <p>
+        
+      </p>
+    </statement>
+  </task>
+   <task workspace="2in">
+    <statement>
+      <p>
+        
+      </p>
+    </statement>
+  </task>
+   <task workspace="2in">
+    <statement>
+      <p>
+        
+      </p>
+    </statement>
+  </task>
+   <task workspace="2in">
+    <statement>
+      <p>
+        
+      </p>
+    </statement>
+  </task>
+   <task workspace="2in">
+    <statement>
+      <p>
+        
+      </p>
+    </statement>
+  </task>
+</activity>
+
+</handout>

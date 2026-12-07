@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout>
+  <title>Final Review</title>
+
+  <p>
+    <alert>MTH 124</alert>
+  </p>
+  <p>
+    Bailey
+  </p>
+
+  <p>
+    <alert>Directions.</alert> The following activities are intended to be a
+    sampling of some of the big ideas of the course.  They are not meant to be
+    representative of questions on the final exam, nor an exhaustive list of
+    things you are responsible for understanding.  <em>Doing problems</em> is
+    the most important thing you can do to prepare for the final exam, and
+    every student is encouraged to do every problem in this set.
+  </p>
+
+  <activity>
+    <introduction>
+      <p>
+        Two points are given: <m>P(3,7)</m> and <m>Q(10,1)</m>.  In the
+        following sequence of questions, we fit a wide range of different
+        possible models to the data.  In each question, your instructions are
+        the same: <em>reason algebraically to find the exact values of the
+        missing parameters in the model, and write at least one summary
+        sentence to explain your thinking</em>.  Note well: it is not
+        sufficient to do trial and error with <em>Desmos</em>.  In each
+        question, you must do the necessary algebra to find the parameters
+        exactly and show your algebraic reasoning fully and completely.
+      </p>
+    </introduction>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          Find a linear function <m>L</m> that passes through <m>P</m> and
+          <m>Q</m>.  Suggestion: write <m>L</m> in point-slope form
+          <m>{L(x) = m(x-h) + k}</m>.
+        </p>
+      </statement>
+    </task>
+
+    <!--<task workspace="2in">
+      <statement>
+        <p>
+          Find a quadratic function <m>Q</m> that passes through <m>P</m> and
+          <m>Q</m> and that has <m>Q</m> as its vertex.  Write your function
+          <m>Q</m> in vertex form, <m>Q(x) = a(x-h)^2 + k</m>.
+        </p>
+      </statement>
+    </task>-->
+
+    <task workspace="2in">
+      <statement>
+        <p>
+          Find an exponential function <m>N</m> of form
+          <m>N(x) = ae^{kx}</m> that passes through <m>P</m> and <m>Q</m>.
+          (If you like, you can solve <m>y=ab^x</m> first, it's the same
+          thing... why?)
+        </p>
+      </statement>
+    </task>
+
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          Find a sinusoidal function <m>S</m> or <m>C</m> of the form
+          <m>S(x) = a\sin(k(x-b)) + c</m> or
+          <m>C(x) = a\cos(k(x-b)) + c</m> that passes through <m>P</m> and
+          <m>Q</m>, assuming that <m>P</m> is the first maximum value the
+          function passes through (to the right of the <m>y</m>-axis) and
+          <m>Q</m> is the first positive minimum value the function passes
+          through.
+        </p>
+      </statement>
+    </task>
+
+    <!--<task workspace="1.5in">
+      <statement>
+        <p>
+          Find a logarithmic function <m>W</m> of the form
+          <m>W(x) = a\ln(x) + b</m> that passes through <m>P</m> and
+          <m>Q</m>.
+        </p>
+      </statement>
+    </task>-->
+
+    <!--<task workspace="3in">
+      <statement>
+        <p>
+          Create a careful labeled plot that includes all of the above
+          functions along with the points <m>P</m> and <m>Q</m>, and include
+          this plot in your submission.
+        </p>
+      </statement>
+    </task>-->
+  </activity>
+
+  <activity>
+    <introduction>
+      <p>
+        A water balloon is tossed vertically from a window.  Its height,
+        <m>s</m>, in meters at time <m>t</m> in seconds after it is launched
+        is
+        <md>
+          <mrow>s(t) = -5t^2 + 15t + 20.</mrow>
+        </md>
+      </p>
+    </introduction>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          Determine the average rate of change of <m>s</m> on the interval
+          <m>[1,3]</m>.  Write a sentence to carefully explain the meaning
+          of the value you find in the context of the problem, including
+          appropriate units.
+        </p>
+      </statement>
+    </task>
+
+    <!--<task workspace="2in">
+      <statement>
+        <p>
+          Determine the simplest expression you can find for the average rate
+          of change of <m>s</m> on the interval <m>[1,1+h]</m>.  Show your
+          algebraic work and thinking fully.
+        </p>
+      </statement>
+    </task>-->
+
+    <task>
+      <statement>
+        <p>
+          In addition to answering each question below, briefly explain your
+          thinking for each.
+        </p>
+        <p>
+          <ul>
+            <li workspace="1cm">
+              <p>
+                What is the domain of the model <m>s(t)</m> in the physical
+                context of this question?
+              </p>
+            </li>
+            <li workspace="1cm">
+              <p>
+                For what values of <m>t</m> is <m>s</m> decreasing?
+              </p>
+            </li>
+            <li workspace="1cm">
+              <p>
+                Among the <m>t</m>-values for which <m>s</m> is decreasing, is
+                <m>s</m> concave up or down?
+              </p>
+            </li>
+          </ul>
+        </p>
+      </statement>
+    </task>
+  </activity>
+
+  <activity>
+    <introduction>
+      <p>
+        Consider the function given by
+        <m>y = S(x) = \displaystyle\frac{4}{x-3} + 5</m>. Suppose the function <m>S(x)</m> describes the 
+        cost for each person to subscribe to a Spotify subscription if the subscription is split among <m>x</m> people total.  
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          The problem only makes sense when you have a certain number of people involved. 
+          For what amount of people does this function makes sense?
+          That is, what domain make sense in context?
+
+        </p>
+      </statement>
+    </task>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          Solve the equation <m>y = \displaystyle\frac{4}{x-3} + 5</m> for
+          <m>x</m> in terms of <m>y</m>.  What is the meaning of the new
+          equation that you find? (Get <m>y=</m> and <m>x</m> should be in your answer.)
+        </p>
+      </statement>
+    </task>
+
+    <task workspace="0in">
+      <statement>
+   
+        <p>The graph of <m>S(x)</m> is included below.
+          What is the value of
+          <m>\displaystyle\lim_{x \to \infty} S(x)</m>?  What is the range of
+          <m>S</m>?  Why?  
+        </p>
+             <image width="30%" margins="0% 70%">
+      <shortdescription>
+        The graph of 4/(x-3)+5
+      </shortdescription>
+      <prefigure xmlns="https://prefigure.org" label="prefigure-124-review-1">
+      
+        <diagram dimensions="(300,300)" margins="5">
+          <definition>f(x)=4/(x-3)+5</definition>
+          <coordinates bbox="(-5,-5,15,15)">
+            <grid-axes />
+            <graph function="f"/>
+
+          </coordinates>
+        </diagram>
+      </prefigure>
+    </image>
+      </statement>
+    </task>
+  </activity>
+
+  <activity>
+    <introduction>
+      <p>
+        Consider the piecewise linear function <m>y = f(x)</m> given by the
+        graph below.  Assume that the graph identifies all of the key
+        behavior of the function.
+      </p>
+      <image width="30%" margins="0% 70%">
+      <shortdescription>
+        The piecewise graph.
+      </shortdescription>
+      <prefigure xmlns="https://prefigure.org" label="prefigure-124-review-2">
+      
+        <diagram dimensions="(300,300)" margins="15">
+          <definition>f(x)=-3*(x+4)+7</definition>
+           <definition>g(x)=-1*(x+3)+4</definition>
+           <definition>h(x)=-1/3*(x+1)+2</definition>
+           <definition>j(x)=-1/6*(x-2)+1</definition>
+          <coordinates bbox="(-4,-1,6,8)">
+            <grid-axes />
+            <graph function="f" domain="(-4,-3)"/>
+            <graph function="g" domain="(-3,-1)"/>
+            <graph function="h" domain="(-1,2)"/>
+            <graph function="j" domain="(2,5)"/>
+            <point p="(-4,f(-4))"><m>(-4,7)</m></point>
+            <point p="(-3,4)"><m>(-3,4)</m></point>
+            <point p="(-1,2)"><m>(-1,2)</m></point>
+            <point p="(2,1)"><m>(2,1)</m></point>
+            <point p="(5,0.5)" alignment="n"><m>(5,0.5)</m></point>
+
+          </coordinates>
+        </diagram>
+      </prefigure>
+    </image>
+    </introduction>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          Find a formula for <m>f</m> that is valid on the interval
+          <m>2 \le x \le 5</m>.  Complete your work in the space above at
+          right.
+        </p>
+      </statement>
+    </task>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          Determine the average rate of change of <m>f</m> on the interval
+          <m>[-4,5]</m>.  Does this overall average rate of change ever equal
+          the average rate of change of <m>f</m> on any of the intervals where
+          <m>f</m> is linear?  (That is, is the overall average rate of change
+          ever equal to the average rate of change on <m>[-4,-3]</m>,
+          <m>[-3,-1]</m>, <m>[-1,2]</m>, or <m>[2,5]</m>?)
+        </p>
+      </statement>
+    </task>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          What is the exact angle formed by the line segment between
+          <m>(-1,2)</m> and <m>(2,1)</m>, and the line <m>{y = 2}</m>?
+        </p>
+      </statement>
+    </task>
+  </activity>
+
+  <activity workspace="0.1in">
+    <statement>
+      <p>
+        A polynomial <m>p</m> is given below.
+        All of the polynomial's zeros are shown; some of
+        them have multiplicity greater than 1.   Determine a possible formula for <m>p</m>.  Write a
+        sentence to explain your thinking.  What is the smallest degree possible based on the multiplicities?
+      </p>
+      <image width="30%" margins="0% 70%">
+      <shortdescription>
+        The polynomial p(x).
+      </shortdescription>
+      <prefigure xmlns="https://prefigure.org" label="prefigure-124-review-3">
+      
+        <diagram dimensions="(300,300)" margins="15">
+          <definition>f(x)=-1/2000000*(x+7)^2*(x+1)*(x-2)^2*(x-7)^3</definition>
+          <coordinates bbox="(-9,-1,10,0.5)">
+            <grid-axes spacings="((-9,1,10),(-1,1,1))" hlabels="(-8,2,12)" vlabels="(-2,2,2)"/>
+            <graph function="f"/>
+            <point p="(-3,-0.4)" alignment="se"><m>(-3,-0.4)</m></point>
+        
+
+          </coordinates>
+        </diagram>
+      </prefigure>
+    </image>
+    </statement>
+  </activity>
+
+  <activity>
+    <introduction>
+      <p>
+        With written justification for your results, find formulas for
+        polynomial functions that satisfy the following criteria:
+      </p>
+    </introduction>
+
+    <!--<task workspace="1.5in">
+      <statement>
+        <p>
+          A quadratic function <m>q</m> has zeros at <m>x = -7</m> and
+          <m>x = 11</m> and its <m>y</m>-value at its vertex is <m>42</m>.
+          Find a formula for <m>q(x)</m>.
+        </p>
+      </statement>
+    </task>-->
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          A polynomial <m>r</m> of degree 4 has zeros at <m>x = -3</m> and
+          <m>x = 5</m>, both of multiplicity 2, and the function has a
+          <m>y</m>-intercept at the point <m>(0,28)</m>.  Find a formula for
+          <m>p(x)</m>.
+        </p>
+      </statement>
+    </task>
+
+   <!--<task workspace="2in">
+      <statement>
+        <p>
+          A polynomial <m>p</m> has its graph given in the figure below.
+          Determine a possible formula for <m>r(x)</m> where the polynomial
+          you find has the lowest possible degree to match the graph.  What is
+          the degree of the function you find?
+        </p>
+        <image source="ReviewPic3.png" width="30%" margins="0% 70%">
+          <shortdescription>
+            The graph of a polynomial.
+          </shortdescription>
+        </image>
+      </statement>
+    </task>-->
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          A polynomial <m>f</m> has degree 11 and the following zeros: zeros
+          of multiplicity 1 at <m>x = -3</m> and <m>x = 5</m>, zeros of
+          multiplicity 2 at <m>x = -2</m> and <m>x = 3</m>, and a zero of
+          multiplicity 3 at <m>x = 1</m>.  In addition, you know that
+          <m>\lim_{x \to \infty} f(x) = -\infty</m>.  Find a possible formula
+          for <m>f(x)</m>.
+        </p>
+      </statement>
+    </task>
+  </activity>
+
+  <activity>
+    <introduction>
+      <p>
+        A mass hung from a spring that oscillates vertically is governed by
+        the function <m>{m(t) = 12\sin(3(t-2)) + 17}</m>, where <m>m</m> is
+        measured in inches (measuring the distance from the mass to the floor)
+        and <m>t</m> in seconds.
+      </p>
+    </introduction>
+
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          Give an example of the <em>exact</em> location of the mass at one of
+          its highest points, and an example of the <em>exact</em> location of
+          the mass at one of its lowest points.  <em>It is not sufficient to
+          click on a point in Desmos to answer this.</em>  Explain/show how
+          you determined the <m>t</m>-values at which these points occur.
+        </p>
+      </statement>
+    </task>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          Determine an <em>exact</em> time at which the mass is
+          23 inches from the floor.  Clearly show your work and thinking.
+        </p>
+      </statement>
+    </task>
+  </activity>
+
+  <activity>
+    <introduction>
+      <p>
+        A population of fish in a lake grows according to the logistic model,
+        <md>y = P(t) = \displaystyle\frac{350.2}{1+85e^{-0.07t}}</md> 
+        where
+        <m>P</m> is measured in thousands of fish and <m>t</m> is measured in
+        years.
+      </p>
+    </introduction>
+
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Write at least one careful sentence to explain the meaning of the
+          statement <q><m>AV_{[24,30]} = 1.650</m></q> in the context of this
+          problem.
+        </p>
+      </statement>
+    </task>
+
+    <task workspace="2in">
+      <statement>
+        <p>
+          Solve the equation
+          <m>y = \displaystyle\frac{350.2}{1+85e^{-0.07t}}</m> for <m>t</m>
+          in order to write <m>t</m> as a function of <m>y</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          How long would it take for the population to reach 300 thousand
+          fish?  (Find the exact, don't need to find approximate time unless it helps you.)
+        </p>
+      </statement>
+    </task>
+  </activity>
+
+  <activity workspace="1.5in">
+    <statement>
+      <p>
+        A function <m>w</m> that is always increasing and always concave down
+        passes through the points <m>(0,3)</m> and <m>(4,5)</m> and has a
+        horizontal asymptote of <m>y = 7</m>.  Find a model of the form
+        <m>{w(x) = a + be^{-kx}}</m> or <m>{h(x) = a - be^{-kx}}</m> that fits
+        this data by determining (with clear justification) the exact values
+        of <m>a</m>, <m>b</m>, and <m>k</m>.
+      </p>
+    </statement>
+  </activity>
+
+  <!--<activity>
+    <introduction>
+      <p>
+        Surveyors are trying to determine the height of a mountain by taking
+        measurements from a level plane.  They are able to measure angles of
+        elevation using a sextant and they are able to measure horizontal
+        distances using a laser range-finder together with a reflector.  From
+        a particular location <m>A</m>, they find the angle of elevation from
+        the horizontal to the top of the mountain to be
+        <m>19.2^{\circ}</m>.  After walking 900 feet closer to the mountain to
+        location <m>B</m>, they find the angle of elevation to the top of the
+        mountain to now be <m>22.7^{\circ}</m>.
+      </p>
+    </introduction>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          Draw a careful diagram that includes all of the given information.
+          Introduce variables to represent the unknowns, including both the
+          distance, <m>x</m>, from point <m>B</m> to the <q>center</q> of the
+          mountain (a point at the same elevation as <m>A</m> and <m>B</m> but
+          directly below the peak) and the height, <m>h</m>, of the mountain.
+        </p>
+      </statement>
+    </task>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          Use the given information and appropriate ideas involving
+          trigonometric functions to find two different equations that involve
+          the unknown variables <m>x</m> and <m>h</m>.  Work with exact values
+          rather than approximations.  (For example, if at some point you had
+          the quantity <q><m>\sin(33^\circ)</m></q>, keep using the quantity
+          in that form, rather than a decimal approximation of the
+          quantity.)
+        </p>
+      </statement>
+    </task>
+
+    <task workspace="1in">
+      <statement>
+        <p>
+          Find the exact values of <m>x</m> and <m>h</m>.
+        </p>
+      </statement>
+    </task>
+  </activity>-->
+</handout>

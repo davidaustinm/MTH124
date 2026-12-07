@@ -117,5 +117,12 @@
 
     <!-- Include additional chapters for other categories -->
 
+    <chapter xml:id="ch-FinalExamPrep">
+      <title>Final Exam Prep</title>
+      <xi:include href="./final/WhatToExpect.ptx"/>
+      <xi:include href="./final/ComeUpWithYourOwnFinal.ptx"/>
+      <xi:include href="./final/ReviewPacket.ptx"/>
+    </chapter>
+
     </book>
   </pretext>

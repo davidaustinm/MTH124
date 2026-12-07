@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<handout>
+  <title>Final Exam Details and Study Suggestions</title>
+  
+
+  <p>
+    <alert>MTH 124</alert>
+  </p>
+  <p>
+    Bailey
+  </p>
+
+  <p>
+    <alert>Details about the final:</alert>
+  </p>
+  <p>
+  <ul>
+    <li>
+      <p>
+        The exam will be
+        <alert>in person on Wednesday, December 16, 12:00 pm - 1:50 pm</alert>
+        in our Monday classroom where we take targets (MAK D-1-227).
+        <alert>There are no late exams.</alert>
+      </p>
+    </li>
+    <li>
+      <p>Comprehensive</p>
+    </li>
+    <li>
+      <p>Worth 20% of your course grade.</p>
+    </li>
+    <li>
+      <p>About 4-6 questions, several of which may have a couple of parts.</p>
+    </li>
+    <li>
+      <p>Focuses on major ideas of the semester.</p>
+    </li>
+    <li>
+      <p>
+        <alert>Cheat Sheet.</alert>  You can use a cheat sheet that you hand
+        write yourself (one normal piece of computer paper, front and back
+        acceptable).  You will turn in your cheat sheet with your final exam.
+        The cheat sheet cannot be typed, it must be hand written.
+      </p>
+    </li>
+    <li>
+      <p>
+        <alert>Unit Circle.</alert>  I will provide you with a unit circle.
+      </p>
+    </li>
+    <li>
+      <p>
+        <alert>No technology.</alert>  You cannot use a calculator of any
+        kind.  You will not need one.  Just like your quizzes, you can leave
+        the algebra written out without simplifying.
+      </p>
+    </li>
+  </ul>
+  </p>
+
+
+  <p>
+    <alert>Some of the main topics of the course:</alert>
+  </p>
+  <p>
+    Here are <alert>some</alert> of the most important big-picture ideas
+        in the course (the lis of every section we covered is on the last page of this handout):
+      </p>
+      <p>
+      <ol>
+        <li>
+          <p>
+            Average rate of change of a function:  computing its value,
+            interpreting its meaning graphically and in context, using
+            appropriate units.
+          </p>
+        </li>
+        <li>
+          <p>
+            Finding formulas for functions that fit data exactly: sinusoidal,
+            exponential, logarithmic, polynomial, (there's a lot here in this
+            item).  Understanding and utilizing function transformations.
+          </p>
+        </li>
+        <li>
+          <p>
+            The role and meaning of inverse functions in solving equations and
+            in interpreting functions in context.
+          </p>
+        </li>
+        <li>
+          <p>
+            Long-range (end-) behavior of different standard functions,
+            especially <m>e^{-kt}</m> and its role in the models for Newton's
+            Law of Cooling (temperature) and logistic population growth.
+          </p>
+        </li>
+        <li>
+          <p>
+            Classifying the behavior of functions as increasing/decreasing and
+            concave up/concave down, including in applied settings like
+            temperature and population.
+          </p>
+        </li>
+        <li>
+          <p>
+            Using functions and function notation to solve equations exactly
+            and accurately represent the difference between exact and
+            approximate values.
+          </p>
+        </li>
+      </ol>
+      </p>
+    
+    
+<p workspace="0.6in">
+    
+</p>
+
+   
+
+  <p>
+    <alert>Studying for the final:</alert>
+  </p>
+  <p>
+  <ul>
+    <li>
+      <p>
+        You will want to be well prepared and well organized.  You will want
+        to study, which may include doing review problems.  I will provide you
+        review problems, or you can do your own.
+      </p>
+    </li>
+    <li>
+      <p>
+        A particularly good study technique: you are limited to one page of
+        notes (front and back) to reference during the exam.  What do you put
+        on it?  How do you summarize the key ideas from the semester?  What
+        are the major themes in the course?  Creating this outline/summary of
+        key ideas from the term is an excellent and essential study activity.
+        <em>Making this outline is a substantial undertaking and is completely
+        worth your time.</em>
+      </p>
+      
+    </li>
+    <li>
+      <p>
+        Make note of problems you struggle with in order to spend more focused
+        time on the sections from which they come. And seek help on ideas that
+        you don't understand well.
+      </p>
+    </li>
+    <li>
+      <p>
+        In studying or working on review problems, focus on areas where you
+        feel you are weakest, and spend time reviewing your summarized notes
+        so you know them completely.
+      </p>
+    </li>
+    <li>
+        <p>
+        Studying effectively takes a substantial review of problems.  It is
+        too time-consuming to review every problem from every daily prep,
+        in-class activity, and WeBWorK set, so you must find other ways to
+        find good problems to do.  Here are suggestions:
+      </p>
+      <p>
+      <ol>
+        <li>
+          <p>
+            We will take time to think about what questions I could ask you.
+          </p>
+        </li>
+        <li>
+          <p>
+            I will distribute a collection of review problems that we will
+            work on collectively during class and that you can work on more on
+            your own.  <em>Doing problems is essential.</em>
+          </p>
+        </li>
+        <li>
+          <p>
+            Review the targets and your old checkpoints. Professor Hallas has
+            made a website to help you practice your skills and get immediate
+            feedback (similar to WeBWorK in some ways).  See
+            <url href="https://gvsu.edu/s/3r0">gvsu.edu/s/3r0</url>.
+          </p>
+        </li>
+        <li>
+          <p>
+            Review the homework assignments. These had applications of the big
+            ideas we talked about in this class.
+          </p>
+        </li>
+      </ol>
+      </p>
+      </li>
+      </ul>
+      </p>
+
+<p workspace="3.5in">
+    
+</p>
+
+<p>
+    <alert>Textbook Table of Contents</alert>
+</p>
+<p>
+
+  <ul>
+    <li>
+      <p>Chapter 1: Relating Changing Quantities</p>
+        <p>
+      <ul>
+        <li><p>1.1 Changing in Tandem</p></li>
+        <li><p>1.2 Functions: Modeling Relationships</p></li>
+        <li><p>1.3 The Average Rate of Change of a Function</p></li>
+        <li><p>1.4 Linear Functions</p></li>
+        <li><p>1.5 Quadratic Functions</p></li>
+        <li><p>1.6 Composite Functions</p></li>
+        <li><p>1.7 Inverse Functions</p></li>
+        <li><p>1.8 Transformations of Functions</p></li>
+        <li><p>1.9 Combining Functions</p></li>
+      </ul>
+      </p>
+    </li>
+
+    <li>
+      <p>Chapter 2: Circular Functions</p>
+        <p>
+      <ul>
+        <li><p>2.1 Traversing Circles</p></li>
+        <li><p>2.2 The Unit Circle</p></li>
+        <li><p>2.3 The Sine and Cosine Functions</p></li>
+        <li><p>2.4 Sinusoidal Functions</p></li>
+      </ul>
+      </p>
+    </li>
+
+    <li>
+      <p>Chapter 3: Exponential and Logarithmic Functions</p>
+        <p>
+      <ul>
+        <li><p>3.1 Exponential Growth and Decay</p></li>
+        <li><p>3.2 Modeling with exponential functions</p></li>
+        <li><p>3.3 The special number e</p></li>
+        <li><p>3.4 What a logarithm is</p></li>
+        <li><p>3.5 Properties and applications of logarithmic functions</p></li>
+        <li><p>3.6 Modeling temperature and population</p></li>
+      </ul>
+      </p>
+    </li>
+
+    <li>
+      <p>Chapter 4: Trigonometry</p>
+        <p>
+      <ul>
+        <li><p>4.1 Right triangles</p></li>
+        <li><p>4.2 The Tangent Function</p></li>
+        <li><p>4.3 Inverses of trigonometric functions</p></li>
+        <li><p>4.4 Finding Angles</p></li>
+        <!--<li><p>4.5 Other Trigonometric Functions and Identities</p></li>-->
+      </ul>
+      </p>
+    </li>
+
+    <li>
+      <p>Chapter 5: Polynomial and Rational Functions</p>
+        <p>
+      <ul>
+        <li><p>5.1 Infinity, limits, and power functions</p></li>
+        <li><p>5.2 Polynomials</p></li>
+        <!--<li><p>5.3 Modeling with polynomial functions</p></li>
+        <li><p>5.4 Rational Functions</p></li>
+        <li><p>5.5 Key features of rational functions</p></li>-->
+      </ul>
+      </p>
+    </li>
+  </ul>
+</p>
+
+</handout>
