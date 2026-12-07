@@ -2303,6 +2303,132 @@ var ptx_lunr_docs = [
   "number": "1",
   "title": "",
   "body": "  You're building a wheelchair ramp from the ground to a patio that is 3 feet above the ground. According to the Americans with Disabilities Act it must have a ratio of 1:12 maximum slope, or one foot in elevation change for every 12 feet along the ground.     Draw a right triangle that models the ramp you will build to 3 feet above the ground and label the two legs with information given in the problem.      Find the (minimum) length of the ramp.      Find the angle (in degrees) that the ramp will make with the ground. (Use an inverse trig function!)       This website says ``The commercial and public facility standard for slope is 1:12 (in inches) or about 5 degrees of incline.'' Is that accurate? If a builder built a ramp with a 5 degree incline, would it be ADA compliant?      The same website says ``For those building ramps at home, the ratio can be as steep as 3:12.\" What angle will the ramp make with the ground if complying with this slope?    "
+},
+{
+  "id": "ch-FinalExamPrep-2",
+  "level": "1",
+  "url": "ch-FinalExamPrep-2.html",
+  "type": "Handout",
+  "number": "",
+  "title": "Final Exam Details and Study Suggestions",
+  "body": " Final Exam Details and Study Suggestions   MTH 124   Bailey   Details about the final:      The exam will be in person on Wednesday, December 16, 12:00 pm - 1:50 pm in our Monday classroom where we take targets (MAK D-1-227). There are no late exams.     Comprehensive    Worth 20% of your course grade.    About 4-6 questions, several of which may have a couple of parts.    Focuses on major ideas of the semester.     Cheat Sheet. You can use a cheat sheet that you hand write yourself (one normal piece of computer paper, front and back acceptable). You will turn in your cheat sheet with your final exam. The cheat sheet cannot be typed, it must be hand written.     Unit Circle. I will provide you with a unit circle.     No technology. You cannot use a calculator of any kind. You will not need one. Just like your quizzes, you can leave the algebra written out without simplifying.      Some of the main topics of the course:   Here are some of the most important big-picture ideas in the course (the lis of every section we covered is on the last page of this handout):     Average rate of change of a function: computing its value, interpreting its meaning graphically and in context, using appropriate units.    Finding formulas for functions that fit data exactly: sinusoidal, exponential, logarithmic, polynomial, (there's a lot here in this item). Understanding and utilizing function transformations.    The role and meaning of inverse functions in solving equations and in interpreting functions in context.    Long-range (end-) behavior of different standard functions, especially and its role in the models for Newton's Law of Cooling (temperature) and logistic population growth.    Classifying the behavior of functions as increasing\/decreasing and concave up\/concave down, including in applied settings like temperature and population.    Using functions and function notation to solve equations exactly and accurately represent the difference between exact and approximate values.        Studying for the final:      You will want to be well prepared and well organized. You will want to study, which may include doing review problems. I will provide you review problems, or you can do your own.    A particularly good study technique: you are limited to one page of notes (front and back) to reference during the exam. What do you put on it? How do you summarize the key ideas from the semester? What are the major themes in the course? Creating this outline\/summary of key ideas from the term is an excellent and essential study activity. Making this outline is a substantial undertaking and is completely worth your time.     Make note of problems you struggle with in order to spend more focused time on the sections from which they come. And seek help on ideas that you don't understand well.    In studying or working on review problems, focus on areas where you feel you are weakest, and spend time reviewing your summarized notes so you know them completely.    Studying effectively takes a substantial review of problems. It is too time-consuming to review every problem from every daily prep, in-class activity, and WeBWorK set, so you must find other ways to find good problems to do. Here are suggestions:     We will take time to think about what questions I could ask you.    I will distribute a collection of review problems that we will work on collectively during class and that you can work on more on your own. Doing problems is essential.     Review the targets and your old checkpoints. Professor Hallas has made a website to help you practice your skills and get immediate feedback (similar to WeBWorK in some ways). See gvsu.edu\/s\/3r0 .    Review the homework assignments. These had applications of the big ideas we talked about in this class.           Textbook Table of Contents      Chapter 1: Relating Changing Quantities    1.1 Changing in Tandem  1.2 Functions: Modeling Relationships  1.3 The Average Rate of Change of a Function  1.4 Linear Functions  1.5 Quadratic Functions  1.6 Composite Functions  1.7 Inverse Functions  1.8 Transformations of Functions  1.9 Combining Functions      Chapter 2: Circular Functions    2.1 Traversing Circles  2.2 The Unit Circle  2.3 The Sine and Cosine Functions  2.4 Sinusoidal Functions      Chapter 3: Exponential and Logarithmic Functions    3.1 Exponential Growth and Decay  3.2 Modeling with exponential functions  3.3 The special number e  3.4 What a logarithm is  3.5 Properties and applications of logarithmic functions  3.6 Modeling temperature and population      Chapter 4: Trigonometry    4.1 Right triangles  4.2 The Tangent Function  4.3 Inverses of trigonometric functions  4.4 Finding Angles       Chapter 5: Polynomial and Rational Functions    5.1 Infinity, limits, and power functions  5.2 Polynomials        "
+},
+{
+  "id": "ch-FinalExamPrep-3",
+  "level": "1",
+  "url": "ch-FinalExamPrep-3.html",
+  "type": "Handout",
+  "number": "",
+  "title": "What Do You Think I Will Ask You on the Final Exam?",
+  "body": " What Do You Think I Will Ask You on the Final Exam?   MTH 124     As a table, decide what you think are the most important parts of this class. You can use the list of sections we covered at the back of the What To Expect document, as well as homework or target questions as inspiration.      Pick some of the important content you choose above. Write questions you think could appear on the final exam. What do you think I might ask you? (Can you also solve them?) An example is done for you, choose a few others and make your own questions. Take as much room as you need.     Example: Finding missing information in right triangles could be important. Here's a question that one could ask. Context: you're putting up a tree swing and need a ladder to climb to the top of the tree to hang the swing. The only ladder you have is 12 feet long. The safe climbing angle for a ladder is approximately , that is the angle the ladder makes with the ground must be at most . Some questions you can ask:   What's the height of the highest branch in which can you safely hang the tree swing?    How far from the bottom of the tree is the base of the ladder in that case?    Say that the branch you want to hang the swing from is 10 feet off the ground. What angle would the ladder make with the ground? Is that considered safe?                                                              "
+},
+{
+  "id": "ch-FinalExamPrep-3-3",
+  "level": "2",
+  "url": "ch-FinalExamPrep-3.html#ch-FinalExamPrep-3-3",
+  "type": "Activity",
+  "number": "170",
+  "title": "",
+  "body": "  As a table, decide what you think are the most important parts of this class. You can use the list of sections we covered at the back of the What To Expect document, as well as homework or target questions as inspiration.   "
+},
+{
+  "id": "ch-FinalExamPrep-3-4",
+  "level": "2",
+  "url": "ch-FinalExamPrep-3.html#ch-FinalExamPrep-3-4",
+  "type": "Activity",
+  "number": "171",
+  "title": "",
+  "body": "  Pick some of the important content you choose above. Write questions you think could appear on the final exam. What do you think I might ask you? (Can you also solve them?) An example is done for you, choose a few others and make your own questions. Take as much room as you need.     Example: Finding missing information in right triangles could be important. Here's a question that one could ask. Context: you're putting up a tree swing and need a ladder to climb to the top of the tree to hang the swing. The only ladder you have is 12 feet long. The safe climbing angle for a ladder is approximately , that is the angle the ladder makes with the ground must be at most . Some questions you can ask:   What's the height of the highest branch in which can you safely hang the tree swing?    How far from the bottom of the tree is the base of the ladder in that case?    Say that the branch you want to hang the swing from is 10 feet off the ground. What angle would the ladder make with the ground? Is that considered safe?                                                             "
+},
+{
+  "id": "ch-FinalExamPrep-4",
+  "level": "1",
+  "url": "ch-FinalExamPrep-4.html",
+  "type": "Handout",
+  "number": "",
+  "title": "Final Review",
+  "body": " Final Review   MTH 124   Bailey   Directions. The following activities are intended to be a sampling of some of the big ideas of the course. They are not meant to be representative of questions on the final exam, nor an exhaustive list of things you are responsible for understanding. Doing problems is the most important thing you can do to prepare for the final exam, and every student is encouraged to do every problem in this set.    Two points are given: and . In the following sequence of questions, we fit a wide range of different possible models to the data. In each question, your instructions are the same: reason algebraically to find the exact values of the missing parameters in the model, and write at least one summary sentence to explain your thinking . Note well: it is not sufficient to do trial and error with Desmos . In each question, you must do the necessary algebra to find the parameters exactly and show your algebraic reasoning fully and completely.     Find a linear function that passes through and . Suggestion: write in point-slope form .       Find an exponential function of form that passes through and . (If you like, you can solve first, it's the same thing... why?)      Find a sinusoidal function or of the form or that passes through and , assuming that is the first maximum value the function passes through (to the right of the -axis) and is the first positive minimum value the function passes through.         A water balloon is tossed vertically from a window. Its height, , in meters at time in seconds after it is launched is      Determine the average rate of change of on the interval . Write a sentence to carefully explain the meaning of the value you find in the context of the problem, including appropriate units.       In addition to answering each question below, briefly explain your thinking for each.     What is the domain of the model in the physical context of this question?    For what values of is decreasing?    Among the -values for which is decreasing, is concave up or down?          Consider the function given by . Suppose the function describes the cost for each person to subscribe to a Spotify subscription if the subscription is split among people total.     The problem only makes sense when you have a certain number of people involved. For what amount of people does this function makes sense? That is, what domain make sense in context?      Solve the equation for in terms of . What is the meaning of the new equation that you find? (Get and should be in your answer.)      The graph of is included below. What is the value of ? What is the range of ? Why?   The graph of 4\/(x-3)+5    f(x)=4\/(x-3)+5              Consider the piecewise linear function given by the graph below. Assume that the graph identifies all of the key behavior of the function.   The piecewise graph.    f(x)=-3*(x+4)+7  g(x)=-1*(x+3)+4  h(x)=-1\/3*(x+1)+2  j(x)=-1\/6*(x-2)+1        (-4,7)  (-3,4)  (-1,2)  (2,1)  (5,0.5)         Find a formula for that is valid on the interval . Complete your work in the space above at right.      Determine the average rate of change of on the interval . Does this overall average rate of change ever equal the average rate of change of on any of the intervals where is linear? (That is, is the overall average rate of change ever equal to the average rate of change on , , , or ?)      What is the exact angle formed by the line segment between and , and the line ?       A polynomial is given below. All of the polynomial's zeros are shown; some of them have multiplicity greater than 1. Determine a possible formula for . Write a sentence to explain your thinking. What is the smallest degree possible based on the multiplicities?   The polynomial p(x).    f(x)=-1\/2000000*(x+7)^2*(x+1)*(x-2)^2*(x-7)^3     (-3,-0.4)          With written justification for your results, find formulas for polynomial functions that satisfy the following criteria:      A polynomial of degree 4 has zeros at and , both of multiplicity 2, and the function has a -intercept at the point . Find a formula for .       A polynomial has degree 11 and the following zeros: zeros of multiplicity 1 at and , zeros of multiplicity 2 at and , and a zero of multiplicity 3 at . In addition, you know that . Find a possible formula for .       A mass hung from a spring that oscillates vertically is governed by the function , where is measured in inches (measuring the distance from the mass to the floor) and in seconds.     Give an example of the exact location of the mass at one of its highest points, and an example of the exact location of the mass at one of its lowest points. It is not sufficient to click on a point in Desmos to answer this. Explain\/show how you determined the -values at which these points occur.      Determine an exact time at which the mass is 23 inches from the floor. Clearly show your work and thinking.       A population of fish in a lake grows according to the logistic model, where is measured in thousands of fish and is measured in years.     Write at least one careful sentence to explain the meaning of the statement in the context of this problem.      Solve the equation for in order to write as a function of .      How long would it take for the population to reach 300 thousand fish? (Find the exact, don't need to find approximate time unless it helps you.)       A function that is always increasing and always concave down passes through the points and and has a horizontal asymptote of . Find a model of the form or that fits this data by determining (with clear justification) the exact values of , , and .     "
+},
+{
+  "id": "ch-FinalExamPrep-4-5",
+  "level": "2",
+  "url": "ch-FinalExamPrep-4.html#ch-FinalExamPrep-4-5",
+  "type": "Activity",
+  "number": "172",
+  "title": "",
+  "body": "  Two points are given: and . In the following sequence of questions, we fit a wide range of different possible models to the data. In each question, your instructions are the same: reason algebraically to find the exact values of the missing parameters in the model, and write at least one summary sentence to explain your thinking . Note well: it is not sufficient to do trial and error with Desmos . In each question, you must do the necessary algebra to find the parameters exactly and show your algebraic reasoning fully and completely.     Find a linear function that passes through and . Suggestion: write in point-slope form .       Find an exponential function of form that passes through and . (If you like, you can solve first, it's the same thing... why?)      Find a sinusoidal function or of the form or that passes through and , assuming that is the first maximum value the function passes through (to the right of the -axis) and is the first positive minimum value the function passes through.      "
+},
+{
+  "id": "ch-FinalExamPrep-4-6",
+  "level": "2",
+  "url": "ch-FinalExamPrep-4.html#ch-FinalExamPrep-4-6",
+  "type": "Activity",
+  "number": "173",
+  "title": "",
+  "body": "  A water balloon is tossed vertically from a window. Its height, , in meters at time in seconds after it is launched is      Determine the average rate of change of on the interval . Write a sentence to carefully explain the meaning of the value you find in the context of the problem, including appropriate units.       In addition to answering each question below, briefly explain your thinking for each.     What is the domain of the model in the physical context of this question?    For what values of is decreasing?    Among the -values for which is decreasing, is concave up or down?       "
+},
+{
+  "id": "ch-FinalExamPrep-4-7",
+  "level": "2",
+  "url": "ch-FinalExamPrep-4.html#ch-FinalExamPrep-4-7",
+  "type": "Activity",
+  "number": "174",
+  "title": "",
+  "body": "  Consider the function given by . Suppose the function describes the cost for each person to subscribe to a Spotify subscription if the subscription is split among people total.     The problem only makes sense when you have a certain number of people involved. For what amount of people does this function makes sense? That is, what domain make sense in context?      Solve the equation for in terms of . What is the meaning of the new equation that you find? (Get and should be in your answer.)      The graph of is included below. What is the value of ? What is the range of ? Why?   The graph of 4\/(x-3)+5    f(x)=4\/(x-3)+5           "
+},
+{
+  "id": "ch-FinalExamPrep-4-8",
+  "level": "2",
+  "url": "ch-FinalExamPrep-4.html#ch-FinalExamPrep-4-8",
+  "type": "Activity",
+  "number": "175",
+  "title": "",
+  "body": "  Consider the piecewise linear function given by the graph below. Assume that the graph identifies all of the key behavior of the function.   The piecewise graph.    f(x)=-3*(x+4)+7  g(x)=-1*(x+3)+4  h(x)=-1\/3*(x+1)+2  j(x)=-1\/6*(x-2)+1        (-4,7)  (-3,4)  (-1,2)  (2,1)  (5,0.5)         Find a formula for that is valid on the interval . Complete your work in the space above at right.      Determine the average rate of change of on the interval . Does this overall average rate of change ever equal the average rate of change of on any of the intervals where is linear? (That is, is the overall average rate of change ever equal to the average rate of change on , , , or ?)      What is the exact angle formed by the line segment between and , and the line ?    "
+},
+{
+  "id": "ch-FinalExamPrep-4-9",
+  "level": "2",
+  "url": "ch-FinalExamPrep-4.html#ch-FinalExamPrep-4-9",
+  "type": "Activity",
+  "number": "176",
+  "title": "",
+  "body": "  A polynomial is given below. All of the polynomial's zeros are shown; some of them have multiplicity greater than 1. Determine a possible formula for . Write a sentence to explain your thinking. What is the smallest degree possible based on the multiplicities?   The polynomial p(x).    f(x)=-1\/2000000*(x+7)^2*(x+1)*(x-2)^2*(x-7)^3     (-3,-0.4)       "
+},
+{
+  "id": "ch-FinalExamPrep-4-10",
+  "level": "2",
+  "url": "ch-FinalExamPrep-4.html#ch-FinalExamPrep-4-10",
+  "type": "Activity",
+  "number": "177",
+  "title": "",
+  "body": "  With written justification for your results, find formulas for polynomial functions that satisfy the following criteria:      A polynomial of degree 4 has zeros at and , both of multiplicity 2, and the function has a -intercept at the point . Find a formula for .       A polynomial has degree 11 and the following zeros: zeros of multiplicity 1 at and , zeros of multiplicity 2 at and , and a zero of multiplicity 3 at . In addition, you know that . Find a possible formula for .    "
+},
+{
+  "id": "ch-FinalExamPrep-4-11",
+  "level": "2",
+  "url": "ch-FinalExamPrep-4.html#ch-FinalExamPrep-4-11",
+  "type": "Activity",
+  "number": "178",
+  "title": "",
+  "body": "  A mass hung from a spring that oscillates vertically is governed by the function , where is measured in inches (measuring the distance from the mass to the floor) and in seconds.     Give an example of the exact location of the mass at one of its highest points, and an example of the exact location of the mass at one of its lowest points. It is not sufficient to click on a point in Desmos to answer this. Explain\/show how you determined the -values at which these points occur.      Determine an exact time at which the mass is 23 inches from the floor. Clearly show your work and thinking.    "
+},
+{
+  "id": "ch-FinalExamPrep-4-12",
+  "level": "2",
+  "url": "ch-FinalExamPrep-4.html#ch-FinalExamPrep-4-12",
+  "type": "Activity",
+  "number": "179",
+  "title": "",
+  "body": "  A population of fish in a lake grows according to the logistic model, where is measured in thousands of fish and is measured in years.     Write at least one careful sentence to explain the meaning of the statement in the context of this problem.      Solve the equation for in order to write as a function of .      How long would it take for the population to reach 300 thousand fish? (Find the exact, don't need to find approximate time unless it helps you.)    "
+},
+{
+  "id": "ch-FinalExamPrep-4-13",
+  "level": "2",
+  "url": "ch-FinalExamPrep-4.html#ch-FinalExamPrep-4-13",
+  "type": "Activity",
+  "number": "180",
+  "title": "",
+  "body": "  A function that is always increasing and always concave down passes through the points and and has a horizontal asymptote of . Find a model of the form or that fits this data by determining (with clear justification) the exact values of , , and .   "
 }
 ]
 
