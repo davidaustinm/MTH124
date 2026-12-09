@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: denver                         *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Section 5.1 - 5.2: Power Functions, Polynomials, Infinity, Limits</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-2 { system: extends decimal; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-3 { system: extends lower-roman; prefix: ''; suffix: '. '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="PreCalculus">
+<meta property="og:title" content="PreCalculus">
+<meta property="book:title" content="PreCalculus">
+<meta name="twitter:description" content="MATH 124 Semester 2026">
+<meta property="og:description" content="MATH 124 Semester 2026">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.57"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.57"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.4.5';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.a0088f9add41fca6.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="root-1-2.html"><span class="title">PreCalculus</span> <span class="subtitle">MATH 124 Semester 2026</span></a></div>
+<p class="byline">Dr. Lora Bailey</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-embed-button" class="ptx-embed-button button" title="Embed this page"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe86f;</span><span class="name">Embed</span></button><dialog class="ptx-dialog ptx-embed-popup" id="ptx-embed-popup"><div class="ptx-embed-popup-controls">
+<p>Copy the code below to embed this page in your own website or LMS page.</p>
+<button class="ptx-embed-close-button button" id="ptx-embed-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-embed-code-container">
+<textarea class="ptx-embed-code-textbox" id="ptx-embed-code-textbox" readonly aria-label="Embed"><iframe src="https://example.com/embed" width="100%" height="1000"></iframe></textarea><button autofocus="autofocus" class="ptx-embed-copy-button button" id="ptx-embed-copy-button" title="Copy"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe14d;</span><span class="name">Copy</span></button>
+</div></dialog><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="activities2-33.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="activities2.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="activities2-35.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(    \newcommand{\N}{\mathbb N}
+    \newcommand{\Z}{\mathbb Z}
+    \newcommand{\Q}{\mathbb Q}
+    \newcommand{\R}{\mathbb R}
+\newcommand{\ds}{\displaystyle}
+\newcommand{\vs}[1]{\vspace{#1in}}
+\renewcommand{\vss}[1]{\vspace*{#1in}}
+\newcommand{\bvec}{{\mathbf b}}
+\newcommand{\cvec}{{\mathbf c}}
+\newcommand{\dvec}{{\mathbf d}}
+\newcommand{\dtil}{\widetilde{\mathbf d}}
+\newcommand{\evec}{{\mathbf e}}
+\newcommand{\fvec}{{\mathbf f}}
+\newcommand{\qvec}{{\mathbf q}}
+\newcommand{\uvec}{{\mathbf u}}
+\newcommand{\vvec}{{\mathbf v}}
+\newcommand{\wvec}{{\mathbf w}}
+\newcommand{\xvec}{{\mathbf x}}
+\newcommand{\yvec}{{\mathbf y}}
+\newcommand{\zvec}{{\mathbf z}}
+\newcommand{\zerovec}{{\mathbf 0}}
+\newcommand{\real}{{\mathbb R}}
+\newcommand{\twovec}[2]{\left[\begin{array}{r}#1 \\ #2
+    \end{array}\right]}
+\newcommand{\ctwovec}[2]{\left[\begin{array}{c}#1 \\ #2
+   \end{array}\right]}
+\newcommand{\threevec}[3]{\left[\begin{array}{r}#1 \\ #2 \\ #3
+  \end{array}\right]}
+\newcommand{\cthreevec}[3]{\left[\begin{array}{c}#1 \\ #2 \\ #3
+    \end{array}\right]}
+\newcommand{\fourvec}[4]{\left[\begin{array}{r}#1 \\ #2 \\ #3 \\ #4
+    \end{array}\right]}
+\newcommand{\fivevec}[5]{\left[\begin{array}{r}#1 \\ #2 \\ #3 \\ #4 \\ #5
+    \end{array}\right]}
+\newcommand{\cfourvec}[4]{\left[\begin{array}{c}#1 \\ #2 \\ #3 \\ #4
+    \end{array}\right]}
+\newcommand{\mattwo}[4]{\left[\begin{array}{rr}#1 \amp #2 \\ #3 \amp #4 \\ \end{array}\right]}
+\renewcommand{\span}[1]{\text{Span}\{#1\}}
+\newcommand{\bcal}{{\cal B}}
+\newcommand{\ccal}{{\cal C}}
+\newcommand{\scal}{{\cal S}}
+\newcommand{\wcal}{{\cal W}}
+\newcommand{\ecal}{{\cal E}}
+\newcommand{\coords}[2]{\left\{#1\right\}_{#2}}
+\newcommand{\gray}[1]{\color{gray}{#1}}
+\newcommand{\lgray}[1]{\color{lightgray}{#1}}
+\newcommand{\rank}{\text{rank}}
+\newcommand{\col}{\text{Col}}
+\newcommand{\nul}{\text{Nul}}
+\newcommand{\bhat}{\widehat{\bvec}}
+\newcommand{\xhat}{\widehat{\xvec}}
+\newcommand{\xbar}{\overline{\xvec}}
+\newcommand{\xtilde}{\widetilde{\xvec}}
+\newcommand{\ytilde}{\widetilde{\xvec}}
+\newcommand{\len}[1]{\left|#1\right|}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="course-documents2.html" class="internal"><span class="title">Course Documents</span></a></div>
+<ul id="ptx-toc-group-course-documents2" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="syllabus.html" class="internal"><span class="title">Syllabus</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="timing.html" class="internal"><span class="title">Weekly Timing and What to Expect</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="targets.html" class="internal"><span class="title">Learning Target Quizzes</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="activities2.html" class="internal"><span class="title">In-Class Activities</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-activities2">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="activities2-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-3.html" class="internal"><span class="title">Day 1. Intro Activity: Height vs. Wingspan</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-4.html" class="internal"><span class="title">Section 1.1: Changing in Tandem</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-5.html" class="internal"><span class="title">Section 1.2: Functions: Modeling Relationships</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-6.html" class="internal"><span class="title">Function Practice! Sections 1.1 and 1.2</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-7.html" class="internal"><span class="title">Section 1.3: Average Rate of Change of a Function</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-8.html" class="internal"><span class="title">Average Rate of Change Practice! Section 1.3</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-9.html" class="internal"><span class="title">Section 1.4: Linear Functions</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-10.html" class="internal"><span class="title">Practice Through Section 1.4</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-11.html" class="internal"><span class="title">Section 1.5 &amp; 1.6: Quadratic and Composite Functions</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-12.html" class="internal"><span class="title">Section 1.7: Inverse Functions</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-13.html" class="internal"><span class="title">Section 1.8: Transformations of Functions</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-14.html" class="internal"><span class="title">Section 1.9: Combining Functions</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-15.html" class="internal"><span class="title">Chapter 1 Review</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-16.html" class="internal"><span class="title">Section 2.1: Traversing Circles</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-17.html" class="internal"><span class="title">S2.1 Activity: Traversing Circles</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-18.html" class="internal"><span class="title">S2.1 Activity: Circles</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-19.html" class="internal"><span class="title">S2.1 Activity: Tables, Graphs, and Notes</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-20.html" class="internal"><span class="title">Section 2.2: The Unit Circle</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-21.html" class="internal"><span class="title">Section 2.3: The Sine and Cosine Functions</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-22.html" class="internal"><span class="title">Section 2.4: Sinusoidal Functions</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-23.html" class="internal"><span class="title">Section 3.1: Exponential Functions <span class="process-math">\(f(t)=ab^t\)</span></span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-24.html" class="internal"><span class="title">Section 3.2: Modeling with Exponential Functions</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-25.html" class="internal"><span class="title">Section 3.3: The Special Number <span class="process-math">\(e\)</span></span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-26.html" class="internal"><span class="title">Section 3.4: Logarithms</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-27.html" class="internal"><span class="title">Review through Section 3.4</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-28.html" class="internal"><span class="title">Section 3.5: Properties and Applications of Logarithms</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-29.html" class="internal"><span class="title">Section 3.6: Modeling Temperature and Population</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-30.html" class="internal"><span class="title">Section 4.1: Right Triangles</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-31.html" class="internal"><span class="title">Section 4.2: The Tangent Function</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-32.html" class="internal"><span class="title">Section 4.3: Inverses of Trig Functions</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-33.html" class="internal"><span class="title">Section 4.4 &amp; 4.5: Finding Angles</span></a></div></li>
+<li class="toc-item toc-handout active"><div class="toc-title-box"><a href="activities2-34.html" class="internal"><span class="title">Section 5.1 - 5.2: Power Functions, Polynomials, Infinity, Limits</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-35.html" class="internal"><span class="title">Section 5.1: Infinity, Limits, Power Functions</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-36.html" class="internal"><span class="title">Section 5.2: Polynomials</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-37.html" class="internal"><span class="title">Section 5.3: Modeling with Polynomials</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="activities2-38.html" class="internal"><span class="title">unit_circle</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="handouts2.html" class="internal"><span class="title">Handouts</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="homework2.html" class="internal"><span class="title">Homework</span></a></div>
+<ul id="ptx-toc-group-homework2" class="structural toc-item-list">
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="homework2-2.html" class="internal"><span class="title">Homework Expectations and Homework Resubmissions</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="homework2-3.html" class="internal"><span class="title">Homework 01</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="homework2-4.html" class="internal"><span class="title">Homework 02</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="homework2-5.html" class="internal"><span class="title">Homework 03</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="homework2-6.html" class="internal"><span class="title">Homework 04</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="homework2-7.html" class="internal"><span class="title">Homework 05</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="homework2-8.html" class="internal"><span class="title">Homework 06</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="homework2-9.html" class="internal"><span class="title">Homework 07</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="homework2-10.html" class="internal"><span class="title">Homework 08</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="homework2-11.html" class="internal"><span class="title">Homework 09</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="homework2-12.html" class="internal"><span class="title">Homework 10</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="homework2-13.html" class="internal"><span class="title">Homework 10 alternative</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-FinalExamPrep2.html" class="internal"><span class="title">Final Exam Prep</span></a></div>
+<ul id="ptx-toc-group-ch-FinalExamPrep2" class="structural toc-item-list">
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="ch-FinalExamPrep2-2.html" class="internal"><span class="title">Final Exam Details and Study Suggestions</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="ch-FinalExamPrep2-3.html" class="internal"><span class="title">What Do You Think I Will Ask You on the Final Exam?</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="ch-FinalExamPrep2-4.html" class="internal"><span class="title">Final Review</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="ch-FinalExamPrep2-5.html" class="internal"><span class="title">Final Review</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<div class="print-preview-header">
+<h2 class="print-preview">Print preview</h2>
+<div class="print-controls">
+<button type="button" id="ptx-print-options-button" class="ptx-print-options-button button" title="Printing options"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Printing options</span></button><dialog class="ptx-dialog ptx-print-options-popup" id="ptx-print-options-popup"><div class="ptx-print-options-popup-controls">
+<h2 class="heading">Printing options</h2>
+<button type="button" class="ptx-print-options-close-button button" id="ptx-print-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-print-options-group">
+<div class="print-option-row papersize-select" id="papersize-select" role="radiogroup" aria-labelledby="ptx-print-papersize-label">
+<span class="print-option-label" id="ptx-print-papersize-label"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe873;</span><span>Paper size</span></span><span class="papersize-choices"><label><input type="radio" name="papersize" value="a4"><span>A4</span></label><label><input type="radio" name="papersize" value="letter"><span>Letter</span></label></span>
+</div>
+<div class="print-option-row">
+<label for="ptx-print-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Font size</span></label><select id="ptx-print-font-size"><option value="10">10 pt</option>
+<option value="" selected>11 pt (standard)</option>
+<option value="12">12 pt</option>
+<option value="14">14 pt</option>
+<option value="16">16 pt</option>
+<option value="18">18 pt</option>
+<option value="20">20 pt</option></select>
+</div>
+<div class="print-option-row">
+<label for="ptx-print-line-spacing"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line spacing</span></label><select id="ptx-print-line-spacing"><option value="1.15">1.15</option>
+<option value="" selected>1.35 (standard)</option>
+<option value="1.5">1.5</option>
+<option value="1.75">1.75</option>
+<option value="2">2</option>
+<option value="2.5">2.5</option></select>
+</div>
+<div class="print-option-row">
+<label for="ptx-print-letter-spacing"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf773;</span><span>Letter spacing</span></label><select id="ptx-print-letter-spacing"><option value="" selected>Standard</option>
+<option value="wide">Wide</option>
+<option value="wider">Wider</option>
+<option value="widest">Widest</option></select>
+</div>
+<div class="print-option-row">
+<label for="ptx-print-font"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe167;</span><span>Font</span></label><select id="ptx-print-font"><option value="" selected>Serif (standard)</option>
+<option value="sans-serif">Sans serif</option>
+<option value="hyperlegible">Atkinson Hyperlegible</option>
+<option value="lexend">Lexend</option>
+<option value="andika">Andika</option></select>
+</div>
+</div>
+<div class="ptx-print-options-group hide-solutions-options"><div class="hide-option"><label for="hide-solution-checkbox"><input type="checkbox" id="hide-solution-checkbox"><span>Hide solutions</span></label></div></div>
+<div class="ptx-print-options-group header-footer-options">
+<div class="header-option">
+<span class="title">Print headers</span><label><input type="checkbox" id="print-first-page-header-checkbox" checked><span>First page</span></label><label><input type="checkbox" id="print-running-header-checkbox" checked><span>Running</span></label>
+</div>
+<div class="footer-option">
+<span class="title">Print footers</span><label><input type="checkbox" id="print-first-page-footer-checkbox" checked><span>First page</span></label><label><input type="checkbox" id="print-running-footer-checkbox" checked><span>Running</span></label>
+</div>
+</div>
+<div class="ptx-print-options-group highlight-workspace-option"><label for="highlight-workspace-checkbox"><input type="checkbox" id="highlight-workspace-checkbox"><span>Highlight workspace</span></label></div>
+<div class="ptx-print-options-group"><button type="button" class="ptx-print-options-reset-button button" id="ptx-print-options-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog><button class="print-button" title="Print" onClick="window.print()"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8ad;</span><span class="name">Print</span></button>
+</div>
+</div>
+<section class="handout" id="activities2-34" data-margins="0.75in 0.75in 0.75in 0.75in">
+<h1 class="heading hide-type">
+<span class="type">Handout</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Section 5.1 - 5.2: Power Functions, Polynomials, Infinity, Limits</span><div class="print-links"><a href="?printpreview=activities2-34" class="print-link" title="Print preview"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8ad;</span></a></div>
+</h1>
+<div class="para" id="activities2-34-2">
+<em class="alert">MTH 124</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="activities2-34-3"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">146</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Definition 5.1.5.</span>
+</h2>
+<div class="para" id="activities2-34-3-2-1">A function of the form <span class="process-math">\(f(x)=x^p\)</span> where <span class="process-math">\(p\)</span> is any real number is a <dfn class="terminology">power function</dfn>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 146: Definition 5.1.5"><a tabindex="-1" href="#activities2-34-3" title="Copy heading and permalink for Definition 146: Definition 5.1.5" aria-label="Copy heading and permalink for Definition 146: Definition 5.1.5">🔗</a></div>
+</article>
+<div class="para logical" id="activities2-34-4">
+<div class="para"><dfn class="terminology">Negative powers</dfn></div>
+<div class="displaymath process-math" id="activities2-34-4-2">
+\begin{equation*}
+x^{-n} = \frac1{x^n}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="activity project-like" id="activities2-34-5"><h2 class="heading">
+<span class="type">Activity</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">147</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Activity 5.1.4. Power functions with negative powers.</span>
+</h2>
+<div class="introduction" id="activities2-34-5-2">
+<div class="para" id="activities2-34-5-2-1">Point your browser to the Desmos worksheet at <a class="external" href="https://gvsu.edu/s/0zv" target="_blank">gvsu.edu/s/0zv</a>. In what follows, we explore the behavior of power functions of the form <span class="process-math">\(y=x^n\)</span> where <span class="process-math">\(n\le -1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="activities2-34-5-3"><h3 class="heading"><span class="codenumber">(a)</span></h3>
+<div class="para" id="activities2-34-5-3-1-1">Press the “play” button next to the slider labeled “n.” Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-5-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-5-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-5-3-2-1">So much to say.... they alternate, get steeper, there is a vertical asymptote at <span class="process-math">\(x=0\text{,}\)</span> there is a horizontal asymptote at <span class="process-math">\(y=0\text{,}\)</span> the odd powers are in Quadrants 1 and 3, the even powers are in Quadrants 1 and 2 (always positive), ...<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-5-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 147.a.1"><a tabindex="-1" href="#activities2-34-5-3-2" title="Copy heading and permalink for Solution 147.a.1" aria-label="Copy heading and permalink for Solution 147.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 147.a"><a tabindex="-1" href="#activities2-34-5-3" title="Copy heading and permalink for Task 147.a" aria-label="Copy heading and permalink for Task 147.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-5-4"><h3 class="heading"><span class="codenumber">(b)</span></h3>
+<div class="para" id="activities2-34-5-4-1-1">Click the icons next to each of the following 8 functions so that you can see all of <span class="process-math">\(y=x^{-1}\text{,}\)</span> <span class="process-math">\(y=x^{-2}\text{,}\)</span> <span class="process-math">\(y=x^{-3}\text{,}\)</span> ...,  <span class="process-math">\(y=x^{-8}\)</span> graphed at once. On the interval <span class="process-math">\(1&lt;x \lt \infty\text{,}\)</span> how do the graphs of <span class="process-math">\(x^a\)</span> and <span class="process-math">\(x^b\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-5-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-5-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-5-4-2-1">The more negative the power, the smaller the output, so <span class="process-math">\({x^{-8} \lt x^{-7} \lt x^{-6} \lt \cdots \lt x^{-2}\lt x^{-1}}\)</span> one this interval.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-5-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 147.b.1"><a tabindex="-1" href="#activities2-34-5-4-2" title="Copy heading and permalink for Solution 147.b.1" aria-label="Copy heading and permalink for Solution 147.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 147.b"><a tabindex="-1" href="#activities2-34-5-4" title="Copy heading and permalink for Task 147.b" aria-label="Copy heading and permalink for Task 147.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-5-5"><h3 class="heading"><span class="codenumber">(c)</span></h3>
+<div class="para" id="activities2-34-5-5-1-1">How do your answers change on the interval <span class="process-math">\(0&lt;x&lt;1\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-5-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-5-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-5-5-2-1">The order reverses, so <span class="process-math">\({x^{-1}\lt x^{-2} \lt \cdots \lt x^{-7} \lt x^{-8}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-5-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 147.c.1"><a tabindex="-1" href="#activities2-34-5-5-2" title="Copy heading and permalink for Solution 147.c.1" aria-label="Copy heading and permalink for Solution 147.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 147.c"><a tabindex="-1" href="#activities2-34-5-5" title="Copy heading and permalink for Task 147.c" aria-label="Copy heading and permalink for Task 147.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-5-6"><h3 class="heading"><span class="codenumber">(d)</span></h3>
+<div class="para" id="activities2-34-5-6-1-1">Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to <span class="process-math">\(-10\le x \le 10\)</span> and <span class="process-math">\(-10,000 \le y \le 10,000\text{.}\)</span> Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-5-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-5-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-5-6-2-1">Still so much to say… much the same as the first part of this problem, just a very zoomed out picture.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-5-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 147.d.1"><a tabindex="-1" href="#activities2-34-5-6-2" title="Copy heading and permalink for Solution 147.d.1" aria-label="Copy heading and permalink for Solution 147.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 147.d"><a tabindex="-1" href="#activities2-34-5-6" title="Copy heading and permalink for Task 147.d" aria-label="Copy heading and permalink for Task 147.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-5-7"><h3 class="heading"><span class="codenumber">(e)</span></h3>
+<div class="para" id="activities2-34-5-7-1-1">Explain what happens to <span class="process-math">\(x^{-n}=\frac1{x^n}\)</span> for <span class="process-math">\(n=1,2,3,...\)</span> as <span class="process-math">\(x\rightarrow \infty\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-5-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-5-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-5-7-2-1">As <span class="process-math">\(x\rightarrow\infty\text{,}\)</span> (that is as we look farther and farther to the right,) <span class="process-math">\(\frac{1}{x^n}\)</span> gets smaller and smaller and approaches the horizontal asymptote, which is 0.  So as <span class="process-math">\({x\rightarrow \infty}\text{,}\)</span> <span class="process-math">\({x^{-n}\rightarrow 0}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-5-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 147.e.1"><a tabindex="-1" href="#activities2-34-5-7-2" title="Copy heading and permalink for Solution 147.e.1" aria-label="Copy heading and permalink for Solution 147.e.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 147.e"><a tabindex="-1" href="#activities2-34-5-7" title="Copy heading and permalink for Task 147.e" aria-label="Copy heading and permalink for Task 147.e">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Activity 147: Activity 5.1.4. Power functions with negative powers"><a tabindex="-1" href="#activities2-34-5" title="Copy heading and permalink for Activity 147: Activity 5.1.4. Power functions with negative powers" aria-label="Copy heading and permalink for Activity 147: Activity 5.1.4. Power functions with negative powers">🔗</a></div>
+</article>
+<article class="definition definition-like" id="activities2-34-6"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">148</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Definition 5.1.3..</span>
+</h2>
+<div class="para" id="activities2-34-6-2-1">
+<dfn class="terminology">Limit Notation.</dfn><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="activities2-34-6-2-2">
+<div class="displaymath process-math" id="activities2-34-6-2-2-1">
+\begin{equation*}
+\lim_{x\rightarrow\infty} f(x) = L
+\end{equation*}
+</div>
+<div class="para">“the <dfn class="terminology">limit of <span class="process-math">\(f\)</span> as <span class="process-math">\(x\)</span> goes to infinity is <span class="process-math">\(L\)</span></dfn>.”</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-6-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="activities2-34-6-2-3">** If <span class="process-math">\(f\)</span> doesn’t increase without bound, doesn’t decrease without bound, and doesn’t approach a single value <span class="process-math">\(L\)</span> as <span class="process-math">\(x\rightarrow\infty\text{,}\)</span> we say that <dfn class="terminology"><span class="process-math">\(f\)</span> does not have a limit as <span class="process-math">\({x\rightarrow\infty}\)</span></dfn>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-6-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 148: Definition 5.1.3."><a tabindex="-1" href="#activities2-34-6" title="Copy heading and permalink for Definition 148: Definition 5.1.3." aria-label="Copy heading and permalink for Definition 148: Definition 5.1.3.">🔗</a></div>
+</article>
+<div class="para" id="activities2-34-7">So the last problem can be written as <span class="process-math">\(\lim\limits_{x\rightarrow\infty}\frac{1}{x^n} = 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="activity project-like" id="activities2-34-8"><h2 class="heading">
+<span class="type">Activity</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">149</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Activity 5.1.3. Power functions with positive integer powers.</span>
+</h2>
+<div class="introduction" id="activities2-34-8-2">
+<div class="para" id="activities2-34-8-2-1">Point your browser to the Desmos worksheet at <a class="external" href="https://gvsu.edu/s/0zu" target="_blank">gvsu.edu/s/0zu</a>. In what follows, we explore the behavior of power functions of the form <span class="process-math">\(y=x^n\)</span> where <span class="process-math">\(n\ge 1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="activities2-34-8-3"><h3 class="heading"><span class="codenumber">(a)</span></h3>
+<div class="para" id="activities2-34-8-3-1-1">Press the “play” button next to the slider labeled "n." Watch at least two loops of the animation and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-8-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-8-3-2-1">Plenty to say but here are a few… even powers have both ends up, odd powers have the left end pointing up and the right end pointing up. As the powers get bigger, <span class="process-math">\(x^n\)</span> gets steeper/tighter to the y-axis, they all go through <span class="process-math">\((0,0)\text{,}\)</span> the even powers “bounce” at the origin and the odd powers go through the origin, the higher powers are flatter at <span class="process-math">\((0,0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 149.a.1"><a tabindex="-1" href="#activities2-34-8-3-2" title="Copy heading and permalink for Solution 149.a.1" aria-label="Copy heading and permalink for Solution 149.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 149.a"><a tabindex="-1" href="#activities2-34-8-3" title="Copy heading and permalink for Task 149.a" aria-label="Copy heading and permalink for Task 149.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-8-4"><h3 class="heading"><span class="codenumber">(b)</span></h3>
+<div class="para" id="activities2-34-8-4-1-1">Click the icons next to each of the following 8 functions so that you can see all of <span class="process-math">\(y=x\text{,}\)</span> <span class="process-math">\(y=x^2\text{,}\)</span> <span class="process-math">\(y=x^3\text{,}\)</span> ..., <span class="process-math">\(y=x^8\)</span> graphed at once. On the interval <span class="process-math">\({0&lt;x&lt;1}\text{,}\)</span> how do the graphs of <span class="process-math">\(x^a\)</span> and <span class="process-math">\(x^b\)</span> compare?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-8-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="activities2-34-8-4-2-1">
+<div class="para">Higher powers have smaller outputs in this window, so</div>
+<div class="displaymath process-math" id="activities2-34-8-4-2-1-1">
+\begin{equation*}
+x^8 \lt x^7 \lt x^6 \lt \cdots \lt x^2 \lt x 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 149.b.1"><a tabindex="-1" href="#activities2-34-8-4-2" title="Copy heading and permalink for Solution 149.b.1" aria-label="Copy heading and permalink for Solution 149.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 149.b"><a tabindex="-1" href="#activities2-34-8-4" title="Copy heading and permalink for Task 149.b" aria-label="Copy heading and permalink for Task 149.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-8-5"><h3 class="heading"><span class="codenumber">(c)</span></h3>
+<div class="para" id="activities2-34-8-5-1-1">Uncheck the icons on each of the 8 functions to hide their graphs. Click the settings icon to change the domain settings for the axes, and change them to <span class="process-math">\(-10\le x \le 10\)</span> and <span class="process-math">\(-10,000 \le y \le 10,000\text{.}\)</span> Play the animation through twice and then discuss the trends that you observe. Write a careful sentence each for at least two different trends.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-8-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-8-5-2-1">Similar trends as in the first part.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 149.c.1"><a tabindex="-1" href="#activities2-34-8-5-2" title="Copy heading and permalink for Solution 149.c.1" aria-label="Copy heading and permalink for Solution 149.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 149.c"><a tabindex="-1" href="#activities2-34-8-5" title="Copy heading and permalink for Task 149.c" aria-label="Copy heading and permalink for Task 149.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-8-6"><h3 class="heading"><span class="codenumber">(d)</span></h3>
+<div class="para" id="activities2-34-8-6-1-1">Click the icons next to each of the following 8 functions so that you can see all of <span class="process-math">\(y=x\text{,}\)</span> <span class="process-math">\(y=x^2\text{,}\)</span> <span class="process-math">\(y=x^3\text{,}\)</span> ..., <span class="process-math">\(y=x^8\)</span> graphed at once. On the interval <span class="process-math">\(x&gt;1\text{,}\)</span> how do the graphs of <span class="process-math">\(x^a\)</span> and <span class="process-math">\(x^b\)</span> compare?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-8-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="activities2-34-8-6-2-1">
+<div class="para">As the powers get bigger, the output also gets bigger, so on this window</div>
+<div class="displaymath process-math" id="activities2-34-8-6-2-1-1">
+\begin{equation*}
+x \lt x^2 \lt \cdots \lt x^7 \lt x^8
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 149.d.1"><a tabindex="-1" href="#activities2-34-8-6-2" title="Copy heading and permalink for Solution 149.d.1" aria-label="Copy heading and permalink for Solution 149.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 149.d"><a tabindex="-1" href="#activities2-34-8-6" title="Copy heading and permalink for Task 149.d" aria-label="Copy heading and permalink for Task 149.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-8-7"><h3 class="heading"><span class="codenumber">(e)</span></h3>
+<div class="para" id="activities2-34-8-7-1-1">What is <span class="process-math">\(\lim\limits_{x\rightarrow\infty} x^n\)</span> for <span class="process-math">\(n=1, 2, 3, ...\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-8-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-8-7-2-1">
+<span class="process-math">\(\lim\limits_{x\rightarrow\infty} x^n=\infty\)</span> since the output gets bigger and grows with no limits/bounds.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 149.e.1"><a tabindex="-1" href="#activities2-34-8-7-2" title="Copy heading and permalink for Solution 149.e.1" aria-label="Copy heading and permalink for Solution 149.e.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1cm"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 149.e"><a tabindex="-1" href="#activities2-34-8-7" title="Copy heading and permalink for Task 149.e" aria-label="Copy heading and permalink for Task 149.e">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-8-8"><h3 class="heading"><span class="codenumber">(f)</span></h3>
+<div class="para" id="activities2-34-8-8-1-1">What happens to <span class="process-math">\(\lim\limits_{x\rightarrow -\infty} x^n\)</span> for <span class="process-math">\(n=1, 2, 3, ...\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-8-8-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-8-8-2-1">It depends on whether <span class="process-math">\(n\)</span> is even or odd.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="activities2-34-8-8-2-2">If <span class="process-math">\(n\)</span> is even (<span class="process-math">\(n=2,4,6,\ldots\)</span>), then <span class="process-math">\(x^n\)</span> is positive and gets larger and larger, so <span class="process-math">\(\lim\limits_{x\rightarrow -\infty} x^n=\infty\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-8-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="activities2-34-8-8-2-3">If <span class="process-math">\(n\)</span> is odd (<span class="process-math">\(n=1,3,5,\ldots\)</span>), then <span class="process-math">\(x^n\)</span> is negative and decreases without bound, so <span class="process-math">\(\lim\limits_{x\rightarrow -\infty} x^n=-\infty\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-8-8-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 149.f.1"><a tabindex="-1" href="#activities2-34-8-8-2" title="Copy heading and permalink for Solution 149.f.1" aria-label="Copy heading and permalink for Solution 149.f.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1cm"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 149.f"><a tabindex="-1" href="#activities2-34-8-8" title="Copy heading and permalink for Task 149.f" aria-label="Copy heading and permalink for Task 149.f">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Activity 149: Activity 5.1.3. Power functions with positive integer powers"><a tabindex="-1" href="#activities2-34-8" title="Copy heading and permalink for Activity 149: Activity 5.1.3. Power functions with positive integer powers" aria-label="Copy heading and permalink for Activity 149: Activity 5.1.3. Power functions with positive integer powers">🔗</a></div>
+</article>
+<article class="definition definition-like" id="activities2-34-9"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">150</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Definition 5.2.1.</span>
+</h2>
+<div class="para logical" id="activities2-34-9-2-1">
+<div class="para"><dfn class="terminology">Polynomial of degree <span class="process-math">\(n\)</span></dfn></div>
+<div class="displaymath process-math" id="activities2-34-9-2-1-2">
+\begin{equation*}
+p(x)=a_n x^n+a_{n-1}x^{n-1}+ \cdots + a_2x^2+a_1x+a_0
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="activities2-34-9-2-2">
+<ul class="disc" id="activities2-34-9-2-2-1">
+<li id="activities2-34-9-2-2-1-1">
+<div class="para" id="activities2-34-9-2-2-1-1-1">
+<dfn class="terminology">coefficients</dfn><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-9-2-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-9-2-2-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-9-2-2-1-2">
+<div class="para" id="activities2-34-9-2-2-1-2-1">
+<dfn class="terminology">terms</dfn><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-9-2-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-9-2-2-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-9-2-2-1-3">
+<div class="para" id="activities2-34-9-2-2-1-3-1">
+<dfn class="terminology">degree</dfn><div class="workspace" data-space="0.8cm"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-9-2-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-9-2-2-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-9-2-2-1-4">
+<div class="para" id="activities2-34-9-2-2-1-4-1">
+<dfn class="terminology">zeros/roots</dfn><div class="workspace" data-space="0.8cm"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-9-2-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-9-2-2-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-9-2-2-1-5">
+<div class="para" id="activities2-34-9-2-2-1-5-1">
+<dfn class="terminology">turning points</dfn><div class="workspace" data-space="2cm"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-9-2-2-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-9-2-2-1-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-9-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0.15in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 150: Definition 5.2.1"><a tabindex="-1" href="#activities2-34-9" title="Copy heading and permalink for Definition 150: Definition 5.2.1" aria-label="Copy heading and permalink for Definition 150: Definition 5.2.1">🔗</a></div>
+</article>
+<details id="activities2-34-10" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">151</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="activities2-34-10-1-1">
+<div class="para"><span class="process-math">\(p(x) = 5x^7 + 3x^4 - 2x^2 + 1\)</span></div>
+<ul class="disc" id="activities2-34-10-1-1-2">
+<li id="activities2-34-10-1-1-2-1">
+<div class="para" id="activities2-34-10-1-1-2-1-1">degree:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-1-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-1-1-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-1-1-2-2">
+<div class="para" id="activities2-34-10-1-1-2-2-1">coefficient of <span class="process-math">\(x^7\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-1-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-1-1-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-1-1-2-3">
+<div class="para" id="activities2-34-10-1-1-2-3-1">coefficient of <span class="process-math">\(x^4\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-1-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-1-1-2-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-1-1-2-4">
+<div class="para" id="activities2-34-10-1-1-2-4-1">coefficient of <span class="process-math">\(x^3\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-1-1-2-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-1-1-2-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-1-1-2-5">
+<div class="para" id="activities2-34-10-1-1-2-5-1">
+<span class="process-math">\(\displaystyle \ds \lim\limits_{x\rightarrow \infty} p(x) = \)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-1-1-2-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-1-1-2-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-1-1-2-6">
+<div class="para" id="activities2-34-10-1-1-2-6-1">
+<span class="process-math">\(\displaystyle \ds \lim\limits_{x\rightarrow -\infty} p(x) = \)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-1-1-2-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-1-1-2-6" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-1-1-2-7">
+<div class="para" id="activities2-34-10-1-1-2-7-1">zeros/roots:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-1-1-2-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-1-1-2-7" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-1-1-2-8">
+<div class="para" id="activities2-34-10-1-1-2-8-1">turning points:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-1-1-2-8-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-1-1-2-8" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-10-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="activities2-34-10-2-1">
+<ul class="disc" id="activities2-34-10-2-1-1">
+<li id="activities2-34-10-2-1-1-1">
+<div class="para" id="activities2-34-10-2-1-1-1-1">degree: <span class="process-math">\(7\)</span> (the highest power of <span class="process-math">\(x\)</span> that appears)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-2-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-2-1-1-2">
+<div class="para" id="activities2-34-10-2-1-1-2-1">coefficient of <span class="process-math">\(x^7\text{:}\)</span> <span class="process-math">\(5\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-2-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-2-1-1-3">
+<div class="para" id="activities2-34-10-2-1-1-3-1">coefficient of <span class="process-math">\(x^4\text{:}\)</span> <span class="process-math">\(3\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-2-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-2-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-2-1-1-4">
+<div class="para" id="activities2-34-10-2-1-1-4-1">coefficient of <span class="process-math">\(x^3\text{:}\)</span> <span class="process-math">\(0\)</span> (there are 0 <span class="process-math">\(x^3\)</span> terms)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-2-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-2-1-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-2-1-1-5">
+<div class="para" id="activities2-34-10-2-1-1-5-1">
+<span class="process-math">\(\lim\limits_{x\rightarrow \infty} p(x) = \infty\text{,}\)</span> since the leading term <span class="process-math">\(5x^7\)</span> dominates and tells us it looks like <span class="process-math">\(x^7\)</span> that is not flipped over the x-axis - so the right side points up to <span class="process-math">\(\infty\)</span> and the left side points down to <span class="process-math">\(-\infty\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-2-1-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-2-1-1-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-2-1-1-6">
+<div class="para" id="activities2-34-10-2-1-1-6-1">
+<span class="process-math">\(\lim\limits_{x\rightarrow -\infty} p(x) = -\infty\text{,}\)</span> see above.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-2-1-1-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-2-1-1-6" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-2-1-1-7">
+<div class="para" id="activities2-34-10-2-1-1-7-1">zeros/roots: since the ends of the graph go in opposite directions, the graph must cross the <span class="process-math">\(x\)</span>-axis at least one time, so there is at least one real zero. There could be at most 7 zeros, or any number between 1 and 7. If we do graph is, we see one zero at <span class="process-math">\(x=-0.78286\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-2-1-1-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-2-1-1-7" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-10-2-1-1-8">
+<div class="para" id="activities2-34-10-2-1-1-8-1">turning points: We’d need to plot it to be sure, but there could be any even number of turning points that is smaller than 7, so <span class="process-math">\(0, 2, 4, 6\)</span> turning points are possible.  If we graph it, we’ll see two, one at <span class="process-math">\((0,1)\)</span> and one <span class="process-math">\(x\approx (0.49587,0.72647)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-2-1-1-8-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-10-2-1-1-8" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-10-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 151.1"><a tabindex="-1" href="#activities2-34-10-2" title="Copy heading and permalink for Solution 151.1" aria-label="Copy heading and permalink for Solution 151.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 151"><a tabindex="-1" href="#activities2-34-10" title="Copy heading and permalink for Example 151" aria-label="Copy heading and permalink for Example 151">🔗</a></div>
+</article></details>
+<article class="assemblage assemblage-like" id="assemblage-factored-poly-form"><h2 class="heading"><span class="title">Factored form of polynomials.</span></h2>
+<div class="para logical" id="assemblage-factored-poly-form-2">
+<div class="para">If we have a degree <span class="process-math">\(n\)</span> polynomial with real roots/zeros <span class="process-math">\(r_1, r_2, \ldots, r_n\text{,}\)</span> then for some <span class="process-math">\({a\ne 0}\)</span> we can write</div>
+<div class="displaymath process-math" id="assemblage-factored-poly-form-2-4">
+\begin{equation*}
+p(x)=a(x-r_1)(x-r_2)\cdots (x-r_n)
+\end{equation*}
+</div>
+<div class="para">since:</div>
+<div class="workspace" data-space="1cm"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#assemblage-factored-poly-form-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Assemblage: Factored form of polynomials"><a tabindex="-1" href="#assemblage-factored-poly-form" title="Copy heading and permalink for Assemblage: Factored form of polynomials" aria-label="Copy heading and permalink for Assemblage: Factored form of polynomials">🔗</a></div>
+</article>
+<article class="activity project-like" id="activities2-34-12"><h2 class="heading">
+<span class="type">Activity</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">152</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Activity 5.2.2.</span>
+</h2>
+<div class="introduction" id="activities2-34-12-2">
+<div class="para logical" id="activities2-34-12-2-1">
+<div class="para">By experimenting with coefficients in Desmos, find a formula for a polynomial function that has the stated properties, or explain why no such polynomial exists. (If you enter</div>
+<div class="displaymath process-math" id="activities2-34-12-2-1-1">
+\begin{equation*}
+p(x)=ax^5+bx^4+cx^3+dx^2+fx+g
+\end{equation*}
+</div>
+<div class="para">in Desmos, you’ll get prompted to add sliders that make it easy to explore a degree <span class="process-math">\(5\)</span> polynomial.)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-12-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="activities2-34-12-3"><h3 class="heading"><span class="codenumber">(a)</span></h3>
+<div class="para" id="activities2-34-12-3-1-1">A polynomial <span class="process-math">\(p\)</span> of degree 5 with exactly 3 real zeros, 4 turning points, and such that <span class="process-math">\({\lim\limits_{x\rightarrow -\infty} p(x) = +\infty}\)</span> and <span class="process-math">\({\lim\limits_{x\rightarrow\infty} p(x) = -\infty}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-12-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-12-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="activities2-34-12-3-2-1">
+<div class="para">So the left end goes up and the right end points down, so that means the coefficient of the <span class="process-math">\(x^5\)</span> term has to be negative.  To hit the x-axis 3 times we can adjust the <span class="process-math">\(g\)</span> parameter which will just move the graph up/down.  And the middle coefficients.  There are many possibilities, and you can play with them in desmos.  One is</div>
+<div class="displaymath process-math" id="activities2-34-12-3-2-1-3">
+\begin{gather*}
+p(x) = -2x^5+2x^4+4x^3-2x^2-x+1.
+\end{gather*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-12-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 152.a.1"><a tabindex="-1" href="#activities2-34-12-3-2" title="Copy heading and permalink for Solution 152.a.1" aria-label="Copy heading and permalink for Solution 152.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 152.a"><a tabindex="-1" href="#activities2-34-12-3" title="Copy heading and permalink for Task 152.a" aria-label="Copy heading and permalink for Task 152.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-12-4"><h3 class="heading"><span class="codenumber">(b)</span></h3>
+<div class="para" id="activities2-34-12-4-1-1">A polynomial <span class="process-math">\(p\)</span> of degree 4 with exactly 4 real zeros, 3 turning points, and such that <span class="process-math">\({\lim\limits_{x\rightarrow -\infty} p(x) = +\infty}\)</span> and <span class="process-math">\({\lim\limits_{x\rightarrow\infty} p(x) = -\infty}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-12-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-12-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-12-4-2-1">This says that the left end points up and the right end points down, but a degree 4 polynomial will have both ends pointing in the same direction, so this end behavior is not possible for a degree 4 polynomial.  Thus this does not exist!  DNE!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-12-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 152.b.1"><a tabindex="-1" href="#activities2-34-12-4-2" title="Copy heading and permalink for Solution 152.b.1" aria-label="Copy heading and permalink for Solution 152.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 152.b"><a tabindex="-1" href="#activities2-34-12-4" title="Copy heading and permalink for Task 152.b" aria-label="Copy heading and permalink for Task 152.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-12-5"><h3 class="heading"><span class="codenumber">(c)</span></h3>
+<div class="para" id="activities2-34-12-5-1-1">A polynomial <span class="process-math">\(p\)</span> of degree 6 with exactly 2 real zeros, 3 turning points, and such that <span class="process-math">\({\lim\limits_{x\rightarrow -\infty} p(x) = -\infty}\)</span> and <span class="process-math">\({\lim\limits_{x\rightarrow\infty} p(x) = -\infty}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-12-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-12-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="activities2-34-12-5-2-1">
+<div class="para">Both ends point down so the coefficient of <span class="process-math">\(x^6\)</span> must be negative, it only touches the x-axis twice, and turns around three times.  There are many many options.  One is</div>
+<div class="displaymath process-math" id="activities2-34-12-5-2-1-2">
+\begin{gather*}
+p(x) = -x^6-2x^5+x-1.
+\end{gather*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-12-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 152.c.1"><a tabindex="-1" href="#activities2-34-12-5-2" title="Copy heading and permalink for Solution 152.c.1" aria-label="Copy heading and permalink for Solution 152.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 152.c"><a tabindex="-1" href="#activities2-34-12-5" title="Copy heading and permalink for Task 152.c" aria-label="Copy heading and permalink for Task 152.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-12-6"><h3 class="heading"><span class="codenumber">(d)</span></h3>
+<div class="para" id="activities2-34-12-6-1-1">A polynomial <span class="process-math">\(p\)</span> of degree 5 with exactly 5 real zeros, 3 turning points, and such that <span class="process-math">\({\lim\limits_{x\rightarrow -\infty} p(x) = +\infty}\)</span> and <span class="process-math">\({\lim\limits_{x\rightarrow\infty} p(x) = -\infty}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-12-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-12-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-12-6-2-1">There’s a problem here - we can’t have an odd degree polynomial with an odd number of turning points!  The ends will point the wrong way! This is not possible.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-12-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 152.d.1"><a tabindex="-1" href="#activities2-34-12-6-2" title="Copy heading and permalink for Solution 152.d.1" aria-label="Copy heading and permalink for Solution 152.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 152.d"><a tabindex="-1" href="#activities2-34-12-6" title="Copy heading and permalink for Task 152.d" aria-label="Copy heading and permalink for Task 152.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Activity 152: Activity 5.2.2"><a tabindex="-1" href="#activities2-34-12" title="Copy heading and permalink for Activity 152: Activity 5.2.2" aria-label="Copy heading and permalink for Activity 152: Activity 5.2.2">🔗</a></div>
+</article>
+<article class="activity project-like" id="activities2-34-13"><h2 class="heading">
+<span class="type">Activity</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">153</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Activity 5.2.3.</span>
+</h2>
+<div class="introduction" id="activities2-34-13-2">
+<div class="para logical" id="activities2-34-13-2-1">
+<div class="para">Consider the polynomial function given by</div>
+<div class="displaymath process-math" id="activities2-34-13-2-1-1">
+\begin{equation*}
+p(x)=4692(x+1520)(x^2+10000)(x-3471)^2(x-9738)
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-13-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="activities2-34-13-3"><h3 class="heading"><span class="codenumber">(a)</span></h3>
+<div class="para" id="activities2-34-13-3-1-1">What is the degree of <span class="process-math">\(p(x)\text{?}\)</span> How can you tell without fully expanding the factored form of the function?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-13-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-13-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-13-3-2-1">This is a degree <span class="process-math">\(6\)</span> polynomial.  If we were to expand this out, we would end up multiplying one term from each factor together. The way to get the highest power of <span class="process-math">\(x\)</span> (which tells us the degree) is to take the largest power of <span class="process-math">\(x\)</span> in each factor and multiply them all together.  So from the <span class="process-math">\((x+1520)\)</span> you will get an <span class="process-math">\(x\text{,}\)</span> from the <span class="process-math">\((x^2+10000)\)</span> you’ll get an <span class="process-math">\(x^2\text{,}\)</span> from the <span class="process-math">\((x-3471)^2\)</span> you’ll also get an <span class="process-math">\(x^2\)</span> because this whole factor is squared, and from the <span class="process-math">\((x-9738)\)</span> you get an <span class="process-math">\(x\text{.}\)</span> So you’d have an <span class="process-math">\(4692*x * x^2 * x^2 *x\)</span> term, the powers add, you’ll have an <span class="process-math">\(4692 x^6\text{,}\)</span> and that will be the highest power of <span class="process-math">\(x\)</span> that appears.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-13-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 153.a.1"><a tabindex="-1" href="#activities2-34-13-3-2" title="Copy heading and permalink for Solution 153.a.1" aria-label="Copy heading and permalink for Solution 153.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 153.a"><a tabindex="-1" href="#activities2-34-13-3" title="Copy heading and permalink for Task 153.a" aria-label="Copy heading and permalink for Task 153.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-13-4"><h3 class="heading"><span class="codenumber">(b)</span></h3>
+<div class="para" id="activities2-34-13-4-1-1">What is the end behavior of <span class="process-math">\(p(x)\text{?}\)</span>  That is, what are <span class="process-math">\(\lim\limits_{x\rightarrow\infty} p(x)\)</span> and <span class="process-math">\(\lim\limits_{x\rightarrow -\infty} p(x)\text{?}\)</span> How can you tell without fully expanding the factored form of the function?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-13-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-13-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-13-4-2-1">In the last part we had the term <span class="process-math">\(4692x^6\text{,}\)</span> so the ends go in the same direction as the ends of <span class="process-math">\(x^6\)</span> since we don’t flip it over the x-axis.  Thus both ends go up: <span class="process-math">\({\lim\limits_{x\rightarrow\infty} p(x)=\infty}\)</span> and <span class="process-math">\({\lim\limits_{x\rightarrow -\infty} p(x)=\infty}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-13-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 153.b.1"><a tabindex="-1" href="#activities2-34-13-4-2" title="Copy heading and permalink for Solution 153.b.1" aria-label="Copy heading and permalink for Solution 153.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 153.b"><a tabindex="-1" href="#activities2-34-13-4" title="Copy heading and permalink for Task 153.b" aria-label="Copy heading and permalink for Task 153.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-13-5"><h3 class="heading"><span class="codenumber">(c)</span></h3>
+<div class="para" id="activities2-34-13-5-1-1">What can you always say about the sign of the factor <span class="process-math">\((x^2+10000)\text{?}\)</span> (Positive, negative, either, can you tell?)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-13-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-13-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-13-5-2-1">It is always positive!  Since <span class="process-math">\(x^2\ge 0\)</span> for every <span class="process-math">\(x\text{,}\)</span> then <span class="process-math">\(x^2+10000\ge 10000\)</span> so this will always be bigger than <span class="process-math">\(0\text{.}\)</span>  Which also means this factor will never contribute to the zeros/roots!.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-13-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 153.c.1"><a tabindex="-1" href="#activities2-34-13-5-2" title="Copy heading and permalink for Solution 153.c.1" aria-label="Copy heading and permalink for Solution 153.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 153.c"><a tabindex="-1" href="#activities2-34-13-5" title="Copy heading and permalink for Task 153.c" aria-label="Copy heading and permalink for Task 153.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-13-6"><h3 class="heading"><span class="codenumber">(d)</span></h3>
+<div class="para" id="activities2-34-13-6-1-1">What are the zeros of the polynomial <span class="process-math">\(p(x)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-13-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-13-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-13-6-2-1">Look at each factor, set equal to 0, solve for the <span class="process-math">\(x\)</span> if it is possible.  For instance the <span class="process-math">\((x+1520)\)</span> factor, if that equals 0, then <span class="process-math">\(x+1520=0\)</span> and so <span class="process-math">\(x=-1520\text{.}\)</span>  We’ve already discussed <span class="process-math">\((x^2+10000)\)</span> will never be 0.  Then <span class="process-math">\((x-3471)^2=0\)</span> means <span class="process-math">\(x-3471=0\)</span> so <span class="process-math">\(x=3471\text{.}\)</span>  Similarly the last factor gives <span class="process-math">\((x-9738)=0\)</span> or <span class="process-math">\(x=9738\text{.}\)</span>  So there are only 3 zeros: <span class="process-math">\(x=-1520, 3471, 9738\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-13-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 153.d.1"><a tabindex="-1" href="#activities2-34-13-6-2" title="Copy heading and permalink for Solution 153.d.1" aria-label="Copy heading and permalink for Solution 153.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 153.d"><a tabindex="-1" href="#activities2-34-13-6" title="Copy heading and permalink for Task 153.d" aria-label="Copy heading and permalink for Task 153.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-13-7"><h3 class="heading"><span class="codenumber">(e)</span></h3>
+<div class="para" id="activities2-34-13-7-1-1">Without using a graphing utility, draw what you think the graph of <span class="process-math">\(p(x)\)</span> might look like, making sure your graph has the correct zeros and the correct end behavior. (Make an educated guess.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-13-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-13-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-13-7-2-1">Both ends will go up, and it can only go through the x-axis at <span class="process-math">\(x=-1520, 3471, 9738\)</span> and no where else, so it must bounce off the x-axis somewhere.  You can go further in depth and look at whether you will have a positive or negative output between each 0.  We won’t do that now.  You will do that in calculus.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-13-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 153.e.1"><a tabindex="-1" href="#activities2-34-13-7-2" title="Copy heading and permalink for Solution 153.e.1" aria-label="Copy heading and permalink for Solution 153.e.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 153.e"><a tabindex="-1" href="#activities2-34-13-7" title="Copy heading and permalink for Task 153.e" aria-label="Copy heading and permalink for Task 153.e">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-13-8"><h3 class="heading"><span class="codenumber">(f)</span></h3>
+<div class="para" id="activities2-34-13-8-1-1">Use a graphing utility to check your earlier work. What is challenging or misleading when using technology to graph ?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-13-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-13-8-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-13-8-2-1">Behavior around the zeros is hard to see.  Sometimes it looks flat, sometimes it doesn’t.  We’d need to zoom out and zoom in a lot to get a full picture.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-13-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 153.f.1"><a tabindex="-1" href="#activities2-34-13-8-2" title="Copy heading and permalink for Solution 153.f.1" aria-label="Copy heading and permalink for Solution 153.f.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 153.f"><a tabindex="-1" href="#activities2-34-13-8" title="Copy heading and permalink for Task 153.f" aria-label="Copy heading and permalink for Task 153.f">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Activity 153: Activity 5.2.3"><a tabindex="-1" href="#activities2-34-13" title="Copy heading and permalink for Activity 153: Activity 5.2.3" aria-label="Copy heading and permalink for Activity 153: Activity 5.2.3">🔗</a></div>
+</article>
+<article class="assemblage assemblage-like" id="assemblage-multiplicities"><h2 class="heading"><span class="title">Multiplicities (as a class).</span></h2>
+<div class="para" id="assemblage-multiplicities-2">Look at the zeros for each of the following polynomials.  Are they each the same degree?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#assemblage-multiplicities-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:7.5%;margin-right:7.5%;grid-template-columns:41.1764705882353% 41.1764705882353%;column-gap:15%;">
+<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="generated/prefigure/prefigure-124-5-2a.svg" role="img" class="contained" alt="The graph of a polynomial of degree 4."></div></div>
+<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="generated/prefigure/prefigure-124-5-2b.svg" role="img" class="contained" alt="The graph of a polynomial of degree 4."></div></div>
+</div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:7.5%;margin-right:7.5%;grid-template-columns:41.1764705882353% 41.1764705882353%;column-gap:15%;">
+<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="generated/prefigure/prefigure-124-5-2c.svg" role="img" class="contained" alt="The graph of a polynomial of degree 4."></div></div>
+<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="generated/prefigure/prefigure-124-5-2d.svg" role="img" class="contained" alt="The graph of a polynomial of degree 4."></div></div>
+</div>
+</div>
+<div class="para" id="assemblage-multiplicities-5">
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#assemblage-multiplicities-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Assemblage: Multiplicities (as a class)"><a tabindex="-1" href="#assemblage-multiplicities" title="Copy heading and permalink for Assemblage: Multiplicities (as a class)" aria-label="Copy heading and permalink for Assemblage: Multiplicities (as a class)">🔗</a></div>
+</article>
+<details id="activities2-34-15" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">154</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0.5%;margin-right:0.5%;grid-template-columns:50.5050505050505% 48.4848484848485%;column-gap:1%;">
+<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="generated/prefigure/prefigure-124-5-2e.svg" role="img" class="contained" alt="The graph of a polynomial."></div></div>
+<div class="sbspanel sbspanel--top top" style="">
+<div class="para" id="activities2-34-15-1-1-2">Find a possible polynomial that would fit this graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-15-1-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+</div>
+</div> 
+<div class="para" id="activities2-34-15-1-2">
+<div class="workspace" data-space="1cm"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-15-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-15-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-15-2-1">From the graph we can see the zeros and their multiplicities. There is a zero at <span class="process-math">\(x=-3\)</span> that goes straight through the x-axis and if we zoom in it looks a lot like <span class="process-math">\(y=x\)</span> (transformed) at that zero, so it has multiplicity 1.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-15-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="activities2-34-15-2-2">There is a zero at <span class="process-math">\(x=4\)</span> that bounces at the x-axis and if we zoom in it looks a lot like <span class="process-math">\(y=x^2\)</span> or another even power (transformed) at that zero, so it has multiplicity 2, 4, 6, … any even multiplicity.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-15-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="activities2-34-15-2-3">There is a zero at <span class="process-math">\(x=10\)</span> that flattens out but ultimately passes through the x-axis and if we zoom in it looks a lot like <span class="process-math">\(y=x^3\)</span> or another odd power bigger than 1 (transformed) at that zero, so it has multiplicity 3, 5, 7, … any odd multiplicity bigger than 1.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-15-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="activities2-34-15-2-4">
+<div class="para">So if we choose the lower possible multiplicities, we’ll get the lowest possible degree polynomial, which will be degree 6 and look like</div>
+<div class="displaymath process-math" id="activities2-34-15-2-4-1">
+\begin{equation*}
+p(x)=a(x+3)(x-4)^2(x-10)^3.
+\end{equation*}
+</div>
+<div class="para">The graph passes through the point <span class="process-math">\((0,-2)\text{,}\)</span> so we can use that to find the last unknown, which is <span class="process-math">\(a\)</span> by plugging in <span class="process-math">\(x=0\)</span> and <span class="process-math">\(p(0)=-2\text{,}\)</span> to get</div>
+<div class="displaymath process-math" id="activities2-34-15-2-4-6">
+\begin{align*}
+-2 = \amp a(0+3)(0-4)^2(0-10)^3\\
+a = \amp \dfrac{2}{48000} = \dfrac{1}{24000}.
+\end{align*}
+</div>
+<div class="para">Thus our possible polynomial is</div>
+<div class="displaymath process-math" id="activities2-34-15-2-4-7">
+\begin{gather*}
+p(x)=\dfrac{1}{24000}(x+3)(x-4)^2(x-10)^3.
+\end{gather*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-15-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 154.1"><a tabindex="-1" href="#activities2-34-15-2" title="Copy heading and permalink for Solution 154.1" aria-label="Copy heading and permalink for Solution 154.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 154"><a tabindex="-1" href="#activities2-34-15" title="Copy heading and permalink for Example 154" aria-label="Copy heading and permalink for Example 154">🔗</a></div>
+</article></details>
+<article class="activity project-like" id="activities2-34-16"><h2 class="heading">
+<span class="type">Activity</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">155</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Activity 5.2.4. Multiplicities.</span>
+</h2>
+<div class="introduction" id="activities2-34-16-2">
+<div class="para" id="activities2-34-16-2-1">For each of the following prompts, try to determine a formula for a polynomial that satisfies the given criteria. If no such polynomial exists, explain why.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-16-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="activities2-34-16-3"><h3 class="heading"><span class="codenumber">(a)</span></h3>
+<div class="para" id="activities2-34-16-3-1-1">A polynomial <span class="process-math">\(f(x)\)</span> of degree <span class="process-math">\(10\)</span> whose zeros are <span class="process-math">\({x=12}\)</span> (multiplicity 3), <span class="process-math">\({x=-9}\)</span> (multiplicity 2), <span class="process-math">\({x=4}\)</span> (multiplicity 4), and <span class="process-math">\({x=10}\)</span> (multiplicity 1), and <span class="process-math">\(f\)</span> satisfies <span class="process-math">\({f(0)=21}\text{.}\)</span> What can you say about the values of <span class="process-math">\({\lim\limits_{x\rightarrow -\infty} f(x)}\)</span> and <span class="process-math">\({\lim\limits_{x\rightarrow \infty} f(x)}\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-16-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-16-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="activities2-34-16-3-2-1">
+<div class="para">The multiplicities add up to <span class="process-math">\(3+2+4+1=10\text{,}\)</span> which is the degree, and if we put it in factored form since we know the zeros and their multiplicities, it will look like</div>
+<div class="displaymath process-math" id="activities2-34-16-3-2-1-2">
+\begin{equation*}
+f(x)=a(x-12)^3(x+9)^2(x-4)^4(x-10)^1.
+\end{equation*}
+</div>
+<div class="para">(We don’t need to write the first power, but if it helps then do.) Now the known point: <span class="process-math">\(f(0)=21\)</span> so plugging in</div>
+<div class="displaymath process-math" id="activities2-34-16-3-2-1-4">
+\begin{align*}
+21 = \amp a(-12)^3(9)^2(-4)^4(-10)\\
+21 = \amp 358318080 a \\
+a \amp = \dfrac{21}{358{,}318{,}080}.
+\end{align*}
+</div>
+<div class="para">So</div>
+<div class="displaymath process-math" id="activities2-34-16-3-2-1-5">
+\begin{gather*}
+f(x)=\dfrac{21}{358{,}318{,}080}(x-12)^3(x+9)^2(x-4)^4(x-10).
+\end{gather*}
+</div>
+<div class="para">Since the degree <span class="process-math">\(10\)</span> is even and <span class="process-math">\(a\gt 0\text{,}\)</span> both ends go up: <span class="process-math">\(\lim\limits_{x\rightarrow -\infty} f(x)=\infty\)</span> and <span class="process-math">\(\lim\limits_{x\rightarrow \infty} f(x)=\infty\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-16-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 155.a.1"><a tabindex="-1" href="#activities2-34-16-3-2" title="Copy heading and permalink for Solution 155.a.1" aria-label="Copy heading and permalink for Solution 155.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 155.a"><a tabindex="-1" href="#activities2-34-16-3" title="Copy heading and permalink for Task 155.a" aria-label="Copy heading and permalink for Task 155.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-16-4"><h3 class="heading"><span class="codenumber">(b)</span></h3>
+<div class="para" id="activities2-34-16-4-1-1">A polynomial <span class="process-math">\(p(x)\)</span> of degree 9 that satisfies <span class="process-math">\(p(0)=-2\)</span> and has the graph shown in the figure below. Assume that all of the zeros of <span class="process-math">\(p(x)\)</span> are shown in the figure.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-16-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="image-box" style="width: 30%; margin-left: 0%; margin-right: 70%;"><img src="generated/prefigure/prefigure-124-5-2-4b.svg" role="img" class="contained" alt="The graph of a polynomial."></div>
+<div class="solutions">
+<details id="activities2-34-16-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="activities2-34-16-4-2-1">
+<div class="para">Pick out the zeros and their multiplicities from the graph, and plug them into the factored form.  Note that the zero <span class="process-math">\(x=-8\)</span> has an even multiplicity, <span class="process-math">\(x=-4\)</span> has an odd multiplicity bigger than 1, <span class="process-math">\(x=1\)</span> has multiplicity 1, <span class="process-math">\(x=5\)</span> has an even multiplicity, and <span class="process-math">\(x=7.5\)</span> has multiplicity 1.  If we choose the smallest possible multiplicities, they add up to a degree 9 polynomial which is what we want, so we’ll have</div>
+<div class="displaymath process-math" id="activities2-34-16-4-2-1-6">
+\begin{equation*}
+p(x)=a(x+8)^2(x+4)^3(x-1)^1(x-5)^2(x-7.5)^1.
+\end{equation*}
+</div>
+<div class="para">The graph goes through <span class="process-math">\(p(0)=-2\)</span> so plugging in:</div>
+<div class="displaymath process-math" id="activities2-34-16-4-2-1-8">
+\begin{align*}
+-2 = \amp a(8)^2(4)^3(-1)(-5)^2(-7.5)\\
+-2 = \amp 768{,}000\,a \\
+a = \amp -\dfrac{2}{768{,}000}.
+\end{align*}
+</div>
+<div class="para">So</div>
+<div class="displaymath process-math" id="activities2-34-16-4-2-1-9">
+\begin{gather*}
+p(x)=-\dfrac{2}{768{,}000}(x+8)^2(x+4)^3(x-1)(x-5)^2(x-7.5).
+\end{gather*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-16-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 155.b.1"><a tabindex="-1" href="#activities2-34-16-4-2" title="Copy heading and permalink for Solution 155.b.1" aria-label="Copy heading and permalink for Solution 155.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="0.5in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 155.b"><a tabindex="-1" href="#activities2-34-16-4" title="Copy heading and permalink for Task 155.b" aria-label="Copy heading and permalink for Task 155.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-16-5"><h3 class="heading"><span class="codenumber">(c)</span></h3>
+<div class="para" id="activities2-34-16-5-1-1">A polynomial <span class="process-math">\(q(x)\)</span> of degree 10 that satisfies <span class="process-math">\(q(0)=-2\)</span> and <span class="process-math">\(q\)</span> has the graph shown in the figure in part (b). Assume that all of the zeros of <span class="process-math">\(q\)</span> are shown in the figure.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-16-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-16-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-16-5-2-1">Not possible.  The graph in part (b) has its left end going up and its right end going down, which only happens for a polynomial of odd degree.  A polynomial of degree <span class="process-math">\(10\)</span> has both ends going the same direction.  So we cannot match the end behavior, and this is not possible.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-16-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 155.c.1"><a tabindex="-1" href="#activities2-34-16-5-2" title="Copy heading and permalink for Solution 155.c.1" aria-label="Copy heading and permalink for Solution 155.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1.5in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 155.c"><a tabindex="-1" href="#activities2-34-16-5" title="Copy heading and permalink for Task 155.c" aria-label="Copy heading and permalink for Task 155.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-16-6"><h3 class="heading"><span class="codenumber">(d)</span></h3>
+<div class="para" id="activities2-34-16-6-1-1">A polynomial <span class="process-math">\(s(x)\)</span> of degree 11 that satisfies <span class="process-math">\(s(0)=-2\)</span> and <span class="process-math">\(p\)</span> has the graph shown in the figure in part (b). Assume that all of the zeros of <span class="process-math">\(p\)</span> are shown in the figure.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-16-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-16-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="activities2-34-16-6-2-1">
+<div class="para">Almost everything about part b is the same, but we need the multiplicities to add up to 11.  So choose one of the multiplicities that had flexibility (they were 2 or more), and raise them to the next possible power (add 2) which will make it a degree 11 polynomial.  You don’t want to mess with the multiplicity of 1 though, because then it will not match the picture. There are 3 possibilities that will work:</div>
+<div class="displaymath process-math" id="activities2-34-16-6-2-1-1">
+\begin{gather*}
+s(x)=a(x+8)^4(x+4)^3(x-1)(x-5)^2(x-7.5)^1,\\
+s(x)=a(x+8)^2(x+4)^5(x-1)(x-5)^2(x-7.5)^1,\\
+s(x)=a(x+8)^2(x+4)^3(x-1)(x-5)^4(x-7.5)^1.
+\end{gather*}
+</div>
+<div class="para">Use <span class="process-math">\(s(0)=-2\)</span> to solve for <span class="process-math">\(a\)</span> in any of the three cases.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-16-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 155.d.1"><a tabindex="-1" href="#activities2-34-16-6-2" title="Copy heading and permalink for Solution 155.d.1" aria-label="Copy heading and permalink for Solution 155.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1.5in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 155.d"><a tabindex="-1" href="#activities2-34-16-6" title="Copy heading and permalink for Task 155.d" aria-label="Copy heading and permalink for Task 155.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Activity 155: Activity 5.2.4. Multiplicities"><a tabindex="-1" href="#activities2-34-16" title="Copy heading and permalink for Activity 155: Activity 5.2.4. Multiplicities" aria-label="Copy heading and permalink for Activity 155: Activity 5.2.4. Multiplicities">🔗</a></div>
+</article>
+<article class="activity project-like" id="activities2-34-17"><h2 class="heading">
+<span class="type">Activity</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">156</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="introduction" id="activities2-34-17-1">
+<div class="para" id="activities2-34-17-1-1">(If time:). Infinity is a concept, and it can behave oddly.  Let’s look at three different versions of “<span class="process-math">\(\ds \frac{\infty}{\infty}\)</span>” and we will get three very different results.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="activities2-34-17-2"><h3 class="heading"><span class="codenumber">(a)</span></h3>
+<div class="para logical" id="activities2-34-17-2-1-1">
+<div class="para">Quick task first, fill in:</div>
+<ul class="disc cols2 multicolumn" id="activities2-34-17-2-1-1-1">
+<li id="activities2-34-17-2-1-1-1-1">
+<div class="para" id="activities2-34-17-2-1-1-1-1-1">
+<span class="process-math">\(\displaystyle \lim\limits_{x\rightarrow\infty} x^7+1 = \)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-2-1-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-17-2-1-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="activities2-34-17-2-1-1-1-2">
+<div class="para" id="activities2-34-17-2-1-1-1-2-1">
+<span class="process-math">\(\displaystyle \lim\limits_{x\rightarrow\infty} x^2+4 = \)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-2-1-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#activities2-34-17-2-1-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-17-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-17-2-2-1">
+<span class="process-math">\({\lim\limits_{x\rightarrow\infty} x^7+1=\infty}\)</span> and <span class="process-math">\({\lim\limits_{x\rightarrow\infty} x^2+4=\infty}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 156.a.1"><a tabindex="-1" href="#activities2-34-17-2-2" title="Copy heading and permalink for Solution 156.a.1" aria-label="Copy heading and permalink for Solution 156.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1cm"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 156.a"><a tabindex="-1" href="#activities2-34-17-2" title="Copy heading and permalink for Task 156.a" aria-label="Copy heading and permalink for Task 156.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-17-3"><h3 class="heading"><span class="codenumber">(b)</span></h3>
+<div class="para" id="activities2-34-17-3-1-1">The first comparison: graph <span class="process-math">\(\ds \frac{x^7+1}{x^2+4}\)</span> and use the graph to find <span class="process-math">\(\ds \lim\limits_{x\rightarrow\infty}\frac{x^7+1}{x^2+4}\text{.}\)</span> Any guesses as to why this is the limit?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-17-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-17-3-2-1">The right side of the graph increases without bound, so <span class="process-math">\(\lim\limits_{x\rightarrow\infty}\dfrac{x^7+1}{x^2+4}=\infty\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="activities2-34-17-3-2-2">When we look at large values of <span class="process-math">\(x\text{,}\)</span> the <span class="process-math">\(x^7\)</span> in the numerator is so much bigger than the <span class="process-math">\(1\text{,}\)</span> so the numerator essentially becomes like <span class="process-math">\(x^7\text{.}\)</span> Similarly the denominator essentially becomes <span class="process-math">\(x^2\text{.}\)</span> Either way, <span class="process-math">\(x^7\)</span> grows so much faster than <span class="process-math">\(x^2\text{,}\)</span> so the numerator is so much bigger than the denominator when <span class="process-math">\(x\)</span> gets large, so the fraction will blow up.  Another way to look at it is that this fraction basically becomes <span class="process-math">\(\dfrac{x^7}{x^2}=x^5\)</span> because the constants don’t really contribute in comparison, and <span class="process-math">\(x^5\)</span> still blows up.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 156.b.1"><a tabindex="-1" href="#activities2-34-17-3-2" title="Copy heading and permalink for Solution 156.b.1" aria-label="Copy heading and permalink for Solution 156.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1cm"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 156.b"><a tabindex="-1" href="#activities2-34-17-3" title="Copy heading and permalink for Task 156.b" aria-label="Copy heading and permalink for Task 156.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-17-4"><h3 class="heading"><span class="codenumber">(c)</span></h3>
+<div class="para" id="activities2-34-17-4-1-1">The second comparison: graph <span class="process-math">\(\ds \frac{x^2+4}{x^7+1}\)</span> and use the graph to find <span class="process-math">\(\ds \lim\limits_{x\rightarrow\infty}\frac{x^2+4}{x^7+1}\text{.}\)</span> Any guesses as to why?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-17-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-17-4-2-1">The graph has a horizontal asymptote <span class="process-math">\(x\)</span>-axis, so <span class="process-math">\({\lim\limits_{x\rightarrow\infty}\dfrac{x^2+4}{x^7+1}=0}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="activities2-34-17-4-2-2">Very similar to the previous case except we flip the fraction, so now the numerator is tiny compared to the denominator, while the denominator grows so much faster and gets so much larger.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-4-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 156.c.1"><a tabindex="-1" href="#activities2-34-17-4-2" title="Copy heading and permalink for Solution 156.c.1" aria-label="Copy heading and permalink for Solution 156.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1cm"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 156.c"><a tabindex="-1" href="#activities2-34-17-4" title="Copy heading and permalink for Task 156.c" aria-label="Copy heading and permalink for Task 156.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="activities2-34-17-5"><h3 class="heading"><span class="codenumber">(d)</span></h3>
+<div class="para" id="activities2-34-17-5-1-1">The third comparison: note that <span class="process-math">\(\ds \lim\limits_{x\rightarrow\infty} 8x^7+x+18 = \infty\)</span> as well. Graph <span class="process-math">\(\ds \frac{8x^7+x+18}{x^7+1}\)</span> and use the graph to find <span class="process-math">\(\ds \lim\limits_{x\rightarrow\infty}\frac{8x^7+x+18}{x^7+1}\text{.}\)</span> Any guesses as to why?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities2-34-17-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities2-34-17-5-2-1">The graph has a horizontal asymptote at <span class="process-math">\(y=8\text{,}\)</span> so <span class="process-math">\({\lim\limits_{x\rightarrow\infty}\dfrac{8x^7+x+18}{x^7+1}=8}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="activities2-34-17-5-2-2">The numerator and denominator both have degree <span class="process-math">\(7\text{,}\)</span> so they grow at the same rate.  For large <span class="process-math">\(x\)</span> only the leading terms matter, the <span class="process-math">\(+x+18\)</span> doesn’t register at large numbers compared to the <span class="process-math">\(8x^8\text{,}\)</span> and similarly the <span class="process-math">\(+1\)</span> is inconsequential compared to the <span class="process-math">\(x^7\)</span> in the denominator.  So the fraction behaves like <span class="process-math">\(\dfrac{8x^7}{x^7}=8\)</span> at really large numbers.  We can simplify this as the <span class="process-math">\(x^7\)</span> cancels out, so this behaves like <span class="process-math">\(8\)</span> when <span class="process-math">\(x\)</span> is large, such as when <span class="process-math">\(x\rightarrow \infty\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities2-34-17-5-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 156.d.1"><a tabindex="-1" href="#activities2-34-17-5-2" title="Copy heading and permalink for Solution 156.d.1" aria-label="Copy heading and permalink for Solution 156.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="workspace" data-space="1cm"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 156.d"><a tabindex="-1" href="#activities2-34-17-5" title="Copy heading and permalink for Task 156.d" aria-label="Copy heading and permalink for Task 156.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Activity 156"><a tabindex="-1" href="#activities2-34-17" title="Copy heading and permalink for Activity 156" aria-label="Copy heading and permalink for Activity 156">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Handout: Section 5.1 - 5.2: Power Functions, Polynomials, Infinity, Limits"><a tabindex="-1" href="#activities2-34" title="Copy heading and permalink for Handout: Section 5.1 - 5.2: Power Functions, Polynomials, Infinity, Limits" aria-label="Copy heading and permalink for Handout: Section 5.1 - 5.2: Power Functions, Polynomials, Infinity, Limits">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="activities2-33.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="activities2-35.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABgFBMVEUZlkYjHiBJpFaJu4h1s3cmIySYwpZnrGstmUvW5dOqy6ZGRkZaqWIAAAAhHB2307McFxk4oFA4NzfJ3MVRV1GIiYl2eHbl7eKhxp3B2L1HmVTh6t2qq6oVoUtpaGlOZ1G0tbSSl5M7RTowiUtNdlN+t4BwlnEUmkaNqYwAfwEIp09riGwVl0gUmkcUmkctnErr8ec5dEc8V0FOh1fExcMAf383VTo5ZkZdsWVAPj9BPkBdg2FammFVqlUUmkciIB9/f38Afz8A/wA+P0A+SEFIpllJpVpPqWYDhSUOm0YVqj8A/38A//8pnEYomkc6oVA6oE9gXV9ps3V//3////8QCw0AXAAAagAAfBAAixcAghQLiy4NjC4AjUYVlD8RkCwckjgqYDk/fz8qlTwillE8n1A2pFJAQT9fX2BAn1NCo1ZEq2Z/gYBnrW9rtHZ3wIaAf4CAin+BnX+eoKCAtn+/4b3//wDj8d8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACl+HKkAAAAgHRSTlP+//7+/v/+/v7+///+AP/+//7//v////7////+//7///////////9o/wMH/yyzzWn+/////wL/////////A0v/AgQB//+0y60pEgwCATFLssT/zQIB/wsMLwszFkwSDEps/wRtFr1j///cZMn/3Ln0////////Af8AAAAAAAAAADN3ZZgAAAl5SURBVHjatZqJd9q4FodtjMAgbIyQHSDYxkCAhJC1aSZtX+fNTJeZebMvb9/3fV/+/XclL5JsmfacSe85aU5S5/fdTVeSD4aT27cc57s//OPLL5qWZEdHR02ttSXrFdZovHj+249/wMUyM7LvN45z/Ku/tv7Tubg4YHbYyWzIbTwe97l1cxuNWqkVvuTsxvPzn3BBGQDE8y/6/wP1Q7COZKp+jmiV1C05uOZbL86LIIxM//3nfaZ+kJkKyePISYX7UjKV5DV7n546JwLwX+dnzc6BsHIUhT4A+nJ6BOGoVJ1m4xPn3RzwS2dtHQjvq/oFYdzX578K6LUb5847KeBL58cWFFUJQKs/zmusAZT7i7XUJyANgG877zdBcJ//KUC0UDVDVrl/edOegjgDvOgcdg6Ful5+LOm/JqD32TEAbpzzLkge5tapWuq+BiD0/62NAMpwY3z1o790Cv1OR68/VtdY63VKAPqNP/z6K8P5eb8keHjB/5UAr1jDuiZKARCC8b2XJf2LYRJR6s8K/bGqrwXURND4zU+N7/+tM1QACfE8jyCPTmX9/QHUAhofG+d9FRB4LkL+NAmQGQ3z9CgBiAq0rE17tdHoC8C58bJf0kfI+/1sOp1Nyde40NcF0LK2GIHhbW0JGo1PjT8NZcDGNJHp4SnYDHse7tcGYLU2GBGMCTiEV0c1ATQ+M3rDsdB/QDxkmibkfzYLkIu8oLbCrRWTxzhI/hWYaFsHGBhNEcGQJcg0OcGnkCtAbPpdvb5FmD6hLJuBZ271+gwwFhEMcQZA0EiIhe9FAOjqEkQR0/cCDjBdtNoDyId9Z5bpAwGcBwHkEUvxP99oWgnXh2aeQTvceVCHekC/ACQFABAu4YStdom1Yo/9L3geBQF24WlIUrvSQxzQ1wNMkxGI9zutPq8AqJouJNPjScXKIH0dACcgb8MyPxopS6y18ggmbppMhDiAtDUZKgE2KsCERnxk0n4rU5YAAQCgTNKjAiDrq4BhF5dCAAJCSXFIEYAYQYUVXwpArwrI22jc+UcpBMgSJFdMt2LKYQAoz0I/6QIAQBsAwmiJ4EKDeEFXGp/pkIMJRFylI8zHdYCuDIAkmWnVhG+muR2p07n1T0RUAA+ALwRVnwMkQn/cjWEVuwoDujFQpz8rAVa88DD4vl0uV3qAZN3+hpKUIQjIiy15A7aICoBFuQxgLn2OyfVbir4GAD9aq5gqDDaRk4LQbAVuvgpELyDqJwE2l68A8PUKvxhtthS5ouLIQ7GV52mLhD6bFqybYej5lJikreqXAWycpQMB/t0ESCIALVgx+fZS6DN5aKgomU0D/B6Ese1VAL2RAJRX1EbqWsQQmFJKvEd8CqUrERE4gMwSSnhbPS4lqAToVhYsDE2llmyyMZ9dPs/ZsAqmD8B58h6bixp9Bmh1a/Q5gW9sIgo+2lyXfyESJQ9mPsV868z0dYBROvH7o7I863gLe65bmh8QCshjf8adx9ygXI+bVX0OaKX63ao8I2yIOnUQ00d30ZQ5TzJ5VpRls7cX0NWoc8IqYluWcD6t64NpxDPP7Q55ZqzVlwHZKFNmAreAEZCY4OD81MeF82xrduv0GcBKAVXh3DZxEGRZgpkQzIazCAt10Hdz/X2Aen3LWtEg4J0P+aEHF8NU/lEWA/zSpb0afQGw9lkcBZ97KD1p+NA53G9FH6S0+gVgXwBNa4XTJCG21Wdpz7/n+kCoA1j7AuCn2qM48mmaokwWZemHonuZ/qChBzQYoCaA/FWLRSEENvn44AT5YnVBUPMnqRJYHWA0qneeW2yiIFsMsAw8VKwu+GHeK/TtQR2gtU+92aQYu1EQpY3Ej2N590NRhP82mB7Qspr73kFhGiGTZgDI0l3W/fwwNCn0OaASBACaVqu5x9owGEBaApBsuKn6XN42jIEGYO3Vj3zWinmK+IGSsPSwil+X/DfA7Cpgv34CznokkOcRWNq0k6p+icAA9epNWGFMn98CiHQ7ye9Bc0U/AyiEfQDQJ/6G6UMFAmpWDRaxRl8h7AFw/YQXk+mjyr6WE+yBKq8QagFtpp9wfU/VR6VDdcO2KwBB0AP4Wz3Q97k+Tm9h0gFJPlW6lGfIKJktAG2tsfxwfZf4Un3ZEY8oxwDkzieDin5BqANAfwZc33RhHcsHPHI9WWJTIaDYDsMaQg0gX1/5lVm6VPHWXypMhOa3i0GoJdRFMKd+riHSzxIUp5FP5nkQbJH4sMnNf7Eox2FzwEAXAMU+8pCmK7PhMxk0aEaAVe77fvLnCDa5+e3SNiTIoAbQXD4KdPog9jAbPvZgEBcxUJ8h/Igd+Nz5pSETGKBXtieZPhJXwXSQvm0uxfAUBA/7qUE7wLNzqacGAKjot9kRHbHiisMWctPx/2QgZsNgWWQpDcJP/o7ZCzOFUAU0nhCXH9G9Yj6L/SuVz2aPILgedB03ynoiDpU0la1HPZddA6Iof3uUHc+hxg1b6EM9CwIg7lJEZIJni72AxiSmNEbRrHixkL6bA9eu8smWDYcwNt8u7okI1iYvBHKvBnsBzK7xLCoaCcLmJywzLuTzNM9daUi5mEUBNwqykAGTyaQKuPKnyrWAFVkCiMUk70MmIIIELkXeZSgtt8mkipjMpwkp7wAFQMpweJsnKUsUYZPdjY0yoMRY0qkaQQpYViezrfrBEmXWAARj0niIpzNaAaDr6mBWQ0g3bNgkbD0gYwwYYOqXJ4WLNHPfWCC3OlJiGWBXjQOmpfdfyH1m6OxZ9RZqXkqAgQYweEgA4KsbPfgVavTDZTmVUGmpTbUAe4mS6VRaCenEWWgjWJQPHMi8lf9fC7Dn7KV0gpSt8SrUAux5KZXKtDPO9IAF3FZnMgDitg29XcqbR2manhk7PQAIhGLlvdpljb5hXxWHADbj53Imd8a6BgAErxh2iF3l6wJgBMRfwiD27VZZ6GvjNDSq4uLP+G4GX+iyXh8evZzDHGKPPSw1wqnx4S6s/bMFJdwvQuPFPn2OiOmzymPh7kPDWYd7/sxeXF8vFob9Cvn02eoJMlw7xkcnZ6Hxhiw8O/nIuNkbwjcErJ0bwzk+flMhhGfHxw4AnFPjjRBC49RhAOc7ztM3E8FTkOYfGnjHWd9/DKGxzj804DjvQgzhfes/FR97cJwT53QX3iMiDHfKBzcY4Xh9dl+IMDxbH2f6xYdnjh3ng/XuPhIVGrv1B1xQAbAgnJPT9e7sm8mf7danJ07uPtj/AWFeRaMe9pxOAAAAAElFTkSuQmCC"></a>
+</div>
+</body>
+</html>
