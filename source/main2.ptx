@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- This is the main course file for ... . It is used to generate all the public facing course materials so those can be hosted online.  -->
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- Include common macros etc: -->
+  <xi:include href="./docinfo.ptx" />
+  <!-- By creating a PreTeXt "book" for the course, we can split components into "chapters" -->
+  <book>
+    <title>PreCalculus</title>
+
+    <subtitle>MATH 124 Semester 2026</subtitle>
+
+    <!-- Optional: include frontmatter with author info and date -->
+    <xi:include href="./frontmatter.ptx" />
+
+    <chapter xml:id="course-documents2">
+      <title>Course Documents</title>
+
+      <!-- Course syllabus -->
+      <xi:include href="./syllabus/syllabus.ptx" />
+      <xi:include href="./syllabus/timing.ptx" />
+      <xi:include href="./syllabus/LearningTargets.ptx" />
+      <!-- Other documents could go here, like a schedule, project description, etc. -->
+    </chapter>
+
+ 
+
+
+    <chapter xml:id="activities2">
+      <title>In-Class Activities</title>
+
+      <introduction>
+        <p>
+          These are copies of the in-class activities distributed during the semester.
+        </p>
+      </introduction>
+
+      <xi:include href="./activities/S0.0-Wingspan.ptx"/>
+      <xi:include href="./activities/S1.1.ptx"/>
+      <xi:include href="./activities/S1.2.ptx"/>
+      <xi:include href="./activities/S1.2Practice.ptx"/>
+      <xi:include href="./activities/S1.3.ptx"/>
+      <xi:include href="./activities/S1.3Practice.ptx"/>
+      <xi:include href="./activities/S1.4.ptx"/>
+      <xi:include href="./activities/S1.4.5ReviewPractice.ptx"/>
+      <xi:include href="./activities/S1.5-1.6.ptx"/>
+      <xi:include href="./activities/S1.7.ptx"/>
+      <xi:include href="./activities/S1.8.ptx"/>
+      <xi:include href="./activities/S1.9.ptx"/>
+      <xi:include href="./activities/S1.10Review.ptx"/>
+      <xi:include href="./activities/S2.1.ptx"/>
+      <xi:include href="./activities/S2.1-Activity-Instructions.ptx"/>
+      <xi:include href="./activities/S2.1-Activity-Circles.ptx"/>
+      <xi:include href="./activities/S2.1-Activity-Notes.ptx"/>
+      <xi:include href="./activities/S2.2.ptx"/>
+      <xi:include href="./activities/S2.3.ptx"/>
+      <xi:include href="./activities/S2.4.ptx"/>
+      <xi:include href="./activities/S3.1.ptx"/>
+      <xi:include href="./activities/S3.2.ptx"/>
+      <xi:include href="./activities/S3.3.ptx"/>
+      <xi:include href="./activities/S3.4.ptx"/>
+      <xi:include href="./activities/S3.4_Review.ptx"/>
+      <xi:include href="./activities/S3.5.ptx"/>
+      <xi:include href="./activities/S3.6.ptx"/>
+      <xi:include href="./activities/S4.1.ptx"/>
+      <xi:include href="./activities/S4.2.ptx"/>
+      <xi:include href="./activities/S4.3.ptx"/>
+      <xi:include href="./activities/S4.4.ptx"/>
+      <xi:include href="./activities/S5.1-5.2.ptx"/>
+      <xi:include href="./activities/S5.1.ptx"/>
+      <xi:include href="./activities/S5.2.ptx"/>
+      <xi:include href="./activities/S5.3.ptx"/>
+      <xi:include href="./activities/unit_circle.ptx"/>
+    </chapter>
+
+    <chapter xml:id="handouts2">
+      <title>Handouts</title>
+      <!-- Include handouts -->
+      <!--<xi:include href="./handouts/handout-template.ptx"/>-->
+      <p>
+        
+      </p>
+    </chapter>
+
+    <chapter xml:id="homework2">
+      <title>Homework</title>
+
+      <!-- Include homework files -->
+      <xi:include href="./homework/homework-expectations.ptx"/>
+      <xi:include href="./homework/homework-01.ptx"/>
+      <xi:include href="./homework/homework-02.ptx"/>
+      <xi:include href="./homework/homework-03.ptx"/>
+      <xi:include href="./homework/homework-04.ptx"/>
+      <xi:include href="./homework/homework-05.ptx"/>
+      <xi:include href="./homework/homework-06.ptx"/>
+      <xi:include href="./homework/homework-07.ptx"/>
+      <xi:include href="./homework/homework-08.ptx"/>
+      <xi:include href="./homework/homework-09.ptx"/>
+      <xi:include href="./homework/homework-10.ptx"/>
+      <xi:include href="./homework/homework-10-not-used.ptx"/>
+
+    </chapter>
+
+    <!-- Include additional chapters for other categories -->
+
+    <chapter xml:id="ch-FinalExamPrep2">
+      <title>Final Exam Prep</title>
+      <xi:include href="./final/WhatToExpect.ptx"/>
+      <xi:include href="./final/ComeUpWithYourOwnFinal.ptx"/>
+      <xi:include href="./final/ReviewPacket.ptx"/>
+      <xi:include href="./final/FinalExam.ptx"/>
+    </chapter>
+
+    </book>
+  </pretext>

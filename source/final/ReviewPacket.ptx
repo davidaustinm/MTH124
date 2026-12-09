@@ -463,6 +463,41 @@
     </statement>
   </activity>
 
+  <activity workspace="1in">
+    <introduction>
+      <p>
+        you're putting up a tree swing and need a ladder to climb to the 
+        top of the tree to hang the swing.  The only ladder you have is 12 feet long.
+        The safe climbing angle for a ladder is approximately <m>75^\circ</m>,
+        that is the angle the ladder makes with the ground must be at most <m>75^\circ</m>.  
+      </p>
+    </introduction>
+    <task>
+      <statement>
+        <p>
+                        What's the height of the highest branch in which you can you safely rest the ladder and thus safely hang the tree swing?
+
+        </p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+        <p>
+                        How far from the bottom of the tree is the base of the ladder in that case?
+
+        </p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+        <p>
+                      Say that the branch you want to hang the swing from is 10 feet off the ground. 
+              What angle would the ladder make with the ground?  Is that considered safe?
+        </p>
+      </statement>
+    </task>
+  </activity>
+
   <!--<activity>
     <introduction>
       <p>
