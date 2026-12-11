@@ -101,14 +101,15 @@ is flat. The table shows the burning candle’s height (in inches) every 2 hours
             <task workspace="1in">
                 <statement>
                     <p>
-                        What is the slope of this line (or the average rate of change over any interval)?  What does that say about how fast the candle is burning?  
+                        What is the slope of this <em>fitted line</em> (or the average rate of change over any interval)?  What does that say about how fast the candle is burning?  
+                        (Use the fitted line you found, not the data.)
                     </p>
                 </statement>
             </task>
             <task workspace="1in">
                 <statement>
                     <p>
-                        Does this function have any zeros, if so what are they, and what does a zero mean about the candle?
+                        Does this fitted function have any zeros, if so what are they, and what does a zero mean about the candle?
                     </p>
                 </statement>
             </task>
