@@ -41,6 +41,15 @@
           <m>{L(x) = m(x-h) + k}</m>.
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>The slope of the line through <m>P(3,7)</m> and <m>Q(10,1)</m> is
+      <m>m = \frac{1-7}{10-3} = -\frac{6}{7}</m>.  Using the point
+      <m>(h,k) = (3,7)</m> in point-slope form,
+      <md>
+      <mrow>L(x) \amp = -\frac{6}{7}(x-3) + 7.</mrow>
+      </md>
+      You could have used the point <m>(10,1)</m> instead and it would also work.</p>
+      </solution>
     </task>
 
     <!--<task workspace="2in">
@@ -62,6 +71,23 @@
           thing... why?)
         </p>
       </statement>
+            <solution component="review-soln">
+        <p>
+          Plug in points <m>7 = ae^{3k}</m> and <m>1=ae^{10k}</m>, so 
+          <m>{\frac{1}{7} = \frac{ae^{10k}}{ae^{3k}}}</m>, so 
+          <m>{\frac17 = e^{7k}}</m>, so <m>\ln(\frac17)=7k</m> and 
+          <m>k=\frac17 \ln(\frac17)</m>.  Thus to find <m>a</m> plug back in, 
+          <md>
+            7=ae^{\frac37 \ln(1/7)}
+          </md>
+          and get <m>a=\frac{7}{e^{3/7 * \ln(1/7)}}</m>. Thus
+          <md>
+            N(x)=\frac{7}{e^{3/7 * \ln(1/7)}} e^{\frac17 \ln(1/7) x}
+          </md>
+          or if you use the form <m>y=ab^x</m>
+          if should look something like <m>{N(x) = \frac{7}{(1/7)^{3/7}}(\frac17)^{\frac17 x}}</m>
+        </p>
+      </solution>
     </task>
 
     <task workspace="1.5in">
@@ -76,6 +102,22 @@
           through.
         </p>
       </statement>
+            <solution component="review-soln">
+        <p>
+          Draw a picture.  The max will occur at <m>(3,7)</m> and the min 
+          at <m>(10,1)</m> and that will be half of one full period between
+          those points.  So that distance is 7, and so one full period 
+          is 14, thus <m>{k=\frac{2\pi}{14}}</m>.  Since the min is at a height of 
+          1 and the max is at a height of 7, the midline is at 
+           <m>y=4</m>, and thus the amplitude is 3.  If we choose 
+           <m>(3,7)</m> as the anchor point, then this is a positive cosine 
+           function shifted to the right by 3. So all together
+           <md>
+            C(x) = 3\cos\left(\frac{2\pi}{14}(x-3)\right)+4.
+           </md>
+           
+        </p>
+      </solution>
     </task>
 
     <!--<task workspace="1.5in">
@@ -120,6 +162,18 @@
           appropriate units.
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>
+      <md>
+      <mrow>AV_{[1,3]} \amp = \frac{s(3)-s(1)}{3-1} = \frac{20-30}{2} = -5\ \text{m/s}.</mrow>
+      </md>
+      The water balloon's height decreases (drops) by 5 m/s on average during the
+      interval <m>[1,3]</m>.
+      </p>
+      <p>
+      Or.  The water balloon's average velocity between
+      <m>1</m> and <m>3</m> seconds is <m>5</m> m/s downward.</p>
+      </solution>
     </task>
 
     <!--<task workspace="2in">
@@ -160,6 +214,23 @@
           </ul>
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>
+      <ul>
+      <li>
+      <p>At <m>t=4</m>, <m>s(4) = 0</m>, so the balloon hits the ground at
+      4 seconds and it would no longer make sense in context (we also do not
+      want negative times), so the domain is <m>[0,4]</m>.</p>
+      </li>
+      <li>
+      <p><m>s</m> is decreasing for <m>t > 1.5</m>.</p>
+      </li>
+      <li>
+      <p><m>s</m> is concave down (it is a parabola pointing down).</p>
+      </li>
+      </ul>
+      </p>
+      </solution>
     </task>
   </activity>
 
@@ -180,6 +251,12 @@
 
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>It is increasing and negative when <m>x &lt; 3</m>, which does not really make sense (and you cannot split the cost
+      with 1 or fewer people).  When <m>x = 3</m> we have a problem, as
+      <m>S(3)</m> does not exist.  So it makes sense in context to assume
+      <m>x > 3</m> (that is, there are at least 4 people).</p>
+      </solution>
     </task>
 
     <task workspace="1in">
@@ -190,6 +267,17 @@
           equation that you find? (Get <m>y=</m> and <m>x</m> should be in your answer.)
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>
+      <md>
+      <mrow>y - 5 \amp = \frac{4}{x-3}</mrow>
+      <mrow>(x-3)(y-5) \amp = 4</mrow>
+      <mrow>x - 3 \amp = \frac{4}{y-5}</mrow>
+      <mrow>x \amp = \frac{4}{y-5} + 3.</mrow>
+      </md>
+      This tells us the number of people who need to split the subscription in
+      order for each person's cost to be <m>y</m> dollars.</p>
+      </solution>
     </task>
 
     <task workspace="0in">
@@ -217,6 +305,12 @@
       </prefigure>
     </image>
       </statement>
+      <solution component="review-soln">
+      <p><m>\displaystyle\lim_{x \to \infty} S(x) = 5</m>, because there is a
+      horizontal asymptote at <m>y = 5</m>.  We can get all outputs except
+      <m>5</m>, so the range is <m>(-\infty, 5) \cup (5, \infty)</m>, that is,
+      <m>y \neq 5</m>.</p>
+      </solution>
     </task>
   </activity>
 
@@ -264,6 +358,15 @@
           right.
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>The line that goes through the points <m>(2,1)</m> and <m>(5,0.5)</m> has
+      slope
+      <m>{m = \frac{0.5-1}{5-2} = \frac{-0.5}{3} = -\frac{1}{6}}</m>.  If we use the
+      point <m>(2,1)</m> and point-slope form, then
+      <md>
+      <mrow>f(x) \amp = -\frac{1}{6}(x-2) + 1 \quad \text{on the interval } 2 \le x \le 5.</mrow>
+      </md></p>
+      </solution>
     </task>
 
     <task workspace="1in">
@@ -277,6 +380,19 @@
           <m>[-3,-1]</m>, <m>[-1,2]</m>, or <m>[2,5]</m>?)
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>
+      <md>
+      <mrow>AV_{[-4,5]} \amp = \frac{f(5)-f(-4)}{5-(-4)} = \frac{0.5-7}{9} = \frac{-6.5}{9} = -\frac{13}{18}.</mrow>
+      </md>
+      (There isn't a need to simplify that but it's here if you want it.)
+      No, it will never be the same slope.  (The slopes on the four linear pieces
+      are <m>-3</m>, <m>-1</m>, <m>-\frac{1}{3}</m>, and <m>-\frac{1}{6}</m>, and
+      none of them equals <m>-\frac{13}{18}</m>, but we can also see that from the 
+      geometry, if we draw the line between points that corresponds to 
+      the average rate of change, we can see the slopes will never 
+      be exactly the same.)</p>
+      </solution>
     </task>
 
     <task workspace="1in">
@@ -286,6 +402,20 @@
           <m>(-1,2)</m> and <m>(2,1)</m>, and the line <m>{y = 2}</m>?
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>Pictures are helpful.  Draw the line y=2 on the graph, 
+      and you can see a right triangle appear if we add 
+      in a vertical line that connects the 
+      point <m>(2,1)</m> and the line <m>y=2</m>.  
+      We can see a right triangle with horizontal side of length 3 
+      and vertical side of length 1.
+      The angle <m>\theta</m> we want is adjacent to the side of length 3 and
+      opposite the side of length 1.  So <m>\tan(\theta) = \frac{1}{3}</m>, and
+      thus
+      <md>
+      <mrow>\theta \amp = \arctan\left(\frac{1}{3}\right).</mrow>
+      </md></p>
+      </solution>
     </task>
   </activity>
 
@@ -316,6 +446,30 @@
       </prefigure>
     </image>
     </statement>
+    <solution component="review-soln">
+    <p>
+      We can see the zeros and their multiplicities, mark them
+      up on the graph.  For instance <m>x=-7</m> is a zero and 
+      since it looks like an even degree polynomial if we zoom
+      in on the zero, it's multiplicity is 2 or 4 or 6 or <ellipsis/>  I'll choose
+      the smallest one. If we do that for all the 
+      zeros and put them together in a factored form of a polynomial we get
+    <md>
+    <mrow>p(x) \amp = a(x+7)^2(x+1)(x-2)^2(x-7)^3.</mrow>
+    </md>
+    Since <m>p(-3) = -0.4</m>,
+    <md>
+    <mrow>-0.4 \amp = a(4)^2(-2)(-5)^2(-10)^3</mrow>
+    <mrow>-0.4 \amp = a(800{,}000)</mrow>
+    <mrow>a \amp = \frac{-0.4}{800{,}000}.</mrow>
+    </md>
+    So
+    <md>
+    <mrow>p(x) \amp = \frac{-0.4}{800{,}000}(x+7)^2(x+1)(x-2)^2(x-7)^3.</mrow>
+    </md>
+    The multiplicities <m>2+1+2+3</m> add up to a smallest possible degree of
+    <m>8</m>.</p>
+    </solution>
   </activity>
 
   <activity>
@@ -345,6 +499,19 @@
           <m>p(x)</m>.
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>Since <m>r</m> has zeros at <m>x=-3</m> and <m>x=5</m>, both of
+      multiplicity 2, we have <m>r(x) = a(x+3)^2(x-5)^2</m>.  Using the point
+      <m>(0,28)</m>,
+      <md>
+      <mrow>28 \amp = a(3)^2(-5)^2 = 225a</mrow>
+      <mrow>a \amp = \frac{28}{225}.</mrow>
+      </md>
+      Thus
+      <md>
+      <mrow>r(x) \amp = \frac{28}{225}(x+3)^2(x-5)^2.</mrow>
+      </md></p>
+      </solution>
     </task>
 
    <!--<task workspace="2in">
@@ -374,6 +541,22 @@
           for <m>f(x)</m>.
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>If we try to put the zeros and their multiplicities as is 
+      into factored form for a polynomial, you might notice a flaw:
+      the zeros listed account for only degree <m>1+1+2+2+3 = 9</m>, so we need
+      another factor that involves <m>x^2</m> but can never be <m>0</m>, like
+      <m>(x^2+1)</m> (or really <m>x^2 +</m> any positive number will work, because 
+      it takes something 0 or bigger and moves it upward!).  So adding that factor and 
+      the zeros with their multiplicities gives
+      <m>{f(x) = a(x+3)(x-5)(x+2)^2(x-3)^2(x-1)^3(x^2+1)}</m>.
+        Since
+      <m>{\displaystyle\lim_{x \to \infty} f(x) = -\infty}</m>, the right end points
+      down, which means <m>a</m> is any negative number.  One possibility is
+      <md>
+      <mrow>f(x) \amp = -(x+3)(x-5)(x+2)^2(x-3)^2(x-1)^3(x^2+1).</mrow>
+      </md></p>
+      </solution>
     </task>
   </activity>
 
@@ -397,6 +580,23 @@
           you determined the <m>t</m>-values at which these points occur.
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>Draw a picture!  This is a sine function and we can 
+      pick out the key properties.  
+      The midline is <m>y = 17</m>, the amplitude is <m>12</m>, and the period is
+      <m>\frac{2\pi}{3}</m>.  The sine graph is shifted over 2 to the right, which
+      means the anchor point <m>(2,17)</m> is on the midline.  It will be at the
+      highest point after a quarter of the period, a distance of
+      <m>\frac{2\pi}{12} = \frac{\pi}{6}</m> later.  So a maximum occurs at
+      <m>t = 2 + \frac{\pi}{6}</m>.  Its maximum value is the midline plus the
+      amplitude, <m>17 + 12 = 29</m>.  So the mass is at
+      <m>\left(2+\frac{\pi}{6},\, 29\right)</m> at one of its highest points.
+      Similarly, using three quarters of the period which is a distance 
+      of <m>\frac{\pi}{2}</m> and going that 
+      distance past the anchor point of <m>(2,17)</m>, a minimum occurs at
+      <m>\left(2+\frac{\pi}{2},\, 5\right)</m> using a similar 
+      argument as the max.</p>
+      </solution>
     </task>
 
     <task workspace="1in">
@@ -406,6 +606,20 @@
           23 inches from the floor.  Clearly show your work and thinking.
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>Plug in and solve for <m>t</m>:
+      <md>
+      <mrow>23 \amp = 12\sin(3(t-2)) + 17</mrow>
+      <mrow>6 \amp = 12\sin(3(t-2))</mrow>
+      <mrow>\frac{1}{2} \amp = \sin(3(t-2))</mrow>
+      <mrow>\arcsin\left(\frac{1}{2}\right) \amp = 3(t-2)</mrow>
+      <mrow>\frac{1}{3}\arcsin\left(\frac{1}{2}\right) \amp = t-2</mrow>
+      <mrow>t \amp = \frac{1}{3}\arcsin\left(\frac{1}{2}\right) + 2.</mrow>
+      </md>
+      We can go further if we want to: <m>\arcsin\left(\frac{1}{2}\right) = \frac{\pi}{6}</m>
+      from the unit circle, so <m>t = \frac{1}{3}\left(\frac{\pi}{6}\right) + 2 = 2 + \frac{\pi}{18}</m>
+      seconds.</p>
+      </solution>
     </task>
   </activity>
 
@@ -428,6 +642,10 @@
           problem.
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>On average between the 24th and 30th year, the fish population grows by
+      1.650 thousand fish per year.</p>
+      </solution>
     </task>
 
     <task workspace="2in">
@@ -438,6 +656,17 @@
           in order to write <m>t</m> as a function of <m>y</m>.
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>Multiply by <m>1+85e^{-0.07t}</m> on both sides to get
+      <md>
+      <mrow>y\left(1+85e^{-0.07t}\right) \amp = 350.2</mrow>
+      <mrow>1+85e^{-0.07t} \amp = \frac{350.2}{y}</mrow>
+      <mrow>85e^{-0.07t} \amp = \frac{350.2}{y} - 1</mrow>
+      <mrow>e^{-0.07t} \amp = \frac{1}{85}\left(\frac{350.2}{y}-1\right)</mrow>
+      <mrow>-0.07t \amp = \ln\left(\frac{1}{85}\left(\frac{350.2}{y}-1\right)\right)</mrow>
+      <mrow>t \amp = -\frac{1}{0.07}\ln\left(\frac{1}{85}\left(\frac{350.2}{y}-1\right)\right).</mrow>
+      </md></p>
+      </solution>
     </task>
 
     <task workspace="1.5in">
@@ -447,6 +676,13 @@
           fish?  (Find the exact, don't need to find approximate time unless it helps you.)
         </p>
       </statement>
+      <solution component="review-soln">
+      <p>Plug <m>y = 300</m> into the equation you just found for <m>t</m>:
+      <md>
+      <mrow>t \amp = -\frac{1}{0.07}\ln\left(\frac{1}{85}\left(\frac{350.2}{300}-1\right)\right),</mrow>
+      </md>
+      which will be about 89 years.</p>
+      </solution>
     </task>
   </activity>
 
@@ -461,6 +697,25 @@
         of <m>a</m>, <m>b</m>, and <m>k</m>.
       </p>
     </statement>
+    <solution component="review-soln">
+    <p>The long-term behavior is the horizontal asymptote, which is also
+    <m>a</m>, so <m>a = 7</m>.  So <m>h(x) = 7 - be^{kx}</m> (it does not matter
+    if we use <m>w(x)</m> or <m>h(x)</m>, it will just be a different sign for
+    <m>b</m> and we will just want to make sure we stay consistent).  Plugging in <m>(0,3)</m>:
+    <m>3 = 7 - be^0 = 7-b</m>, so <m>b = 4</m> and <m>h(x) = 7 - 4e^{kx}</m>.
+    Then using the point <m>(4,5)</m> gives
+    <md>
+    <mrow>5 \amp = 7 - 4e^{4k}</mrow>
+    <mrow>-2 \amp = -4e^{4k}</mrow>
+    <mrow>\frac{1}{2} \amp = e^{4k}</mrow>
+    <mrow>\ln\left(\frac{1}{2}\right) \amp = 4k</mrow>
+    <mrow>k \amp = \frac{1}{4}\ln\left(\frac{1}{2}\right).</mrow>
+    </md>
+    So
+    <md>
+    <mrow>h(x) \amp = 7 - 4e^{\frac{1}{4}\ln\left(\frac{1}{2}\right)x}.</mrow>
+    </md></p>
+    </solution>
   </activity>
 
   <activity workspace="1in">
@@ -479,6 +734,17 @@
 
         </p>
       </statement>
+      <solution component="review-soln">
+        <p>
+          A picture never hurts.  Draw a right triangle where the 
+          vertical side is the height of the tree branch <m>y</m> that 
+          we are looking for, the hypotenuse is the ladder which is 12, 
+          and the non-right angle on the ground is <m>75^\circ</m>. 
+          So <m>{\ds \sin(75^\circ) = \frac{y}{12}}</m> and thus the 
+          height you're looking for <m>y=12\sin(75^\circ)</m> (which 
+          is about 11.59 feet!)
+        </p>
+      </solution>
     </task>
     <task>
       <statement>
@@ -487,6 +753,14 @@
 
         </p>
       </statement>
+      <solution component="review-soln">
+        <p>
+          Call the horizontal distance <m>x</m> (or whatever you like), 
+          which will be adjacent to the angle <m>75^\circ</m>.  So 
+          <m>{\ds \cos(75^\circ) = \frac{x}{12}}</m> and so 
+          <m>x = 12 \cos(75^\circ)</m> which is about 3.11 feet.
+        </p>
+      </solution>
     </task>
     <task>
       <statement>
@@ -495,6 +769,15 @@
               What angle would the ladder make with the ground?  Is that considered safe?
         </p>
       </statement>
+      <solution component="review-soln">
+        <p>
+          So now the vertical leg opposite your angle is 10 feet, the 
+          hypotenuse is still 12, and you want the angle which I'll call <m>\theta</m>.  So 
+          <m>{\ds \sin(\theta) = \frac{10}{12}}</m> which means 
+          <m>\theta = \arcsin(\frac{10}{12})</m> which is about
+          <m>56.44^\circ</m>, so yes it would be considered safe.
+        </p>
+      </solution>
     </task>
   </activity>
 
